@@ -1,0 +1,88 @@
+.hero-section{
+    display: flex;
+    height: 720px;
+    margin-left: 112px;
+    .hero-sec-left{
+        display: flex;
+        justify-content: center;
+        text-align: left;
+        font-family: "Inter",sans-serif;
+        width: 640px;
+        flex-direction: column;
+        .hero-head{
+            width: 143px;
+             height: 26px;
+              padding-left: 12px;
+               padding-right: 12px;
+                padding-top: 4px; 
+                padding-bottom: 4px; 
+                mix-blend-mode: multiply;
+                 background: #F0ECF8;
+                  border-radius: 16px;
+                   justify-content: center;
+                    align-items: center; 
+                    gap: 8px;
+                     display: inline-flex; 
+                     color: #4B2E85;
+                      font-size: 12px;
+                       font-family: "Inter",sans-serif;
+                        font-weight: 500;
+                         line-height: 18px;
+                          word-wrap: break-word;
+        }
+        .hero-main-head{
+            margin-top: 4px;
+            color: black;
+font-size: 60px;
+font-family: "Inter",sans-serif;
+font-weight: 600;
+line-height: 72px;
+word-wrap: break-word;
+        }
+        .hero-para{
+            margin-top: 24px;
+            color: #8C8C8C;
+font-size: 20px;
+font-family: "Inter",sans-serif;
+font-weight: 400;
+line-height: 30px;
+word-wrap: break-word;
+        }
+        .input-field{
+            gap:12px;
+            display: flex;
+            margin-top: 36px;
+            .phone-input{
+                gap:6px;
+                display: flex;
+    flex-direction: column;
+                p{
+                    margin: 0;
+                    color: #667085;
+font-size: 14px;
+font-family: 'Inter',sans-serif;
+font-weight: 400;
+line-height: 20px;
+word-wrap: break-word;
+                }
+            }
+            button{
+                border-radius: 8px;
+                width: 127px;
+    height: 44px;
+    border: 1px #1C3879 solid;
+    background: #1C3879;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    font-family: 'Inter',sans-serif;
+    padding: 10px 18px;
+            }
+        }
+    }
+    .hero-sec-right {
+        align-items: center;
+        display: flex;
+    }
+}
