@@ -1,0 +1,29 @@
+import NispandLogo from "../../assets/Images/NispandLogo.png";
+import "./styles.scss";
+
+const Navbar = () => {
+  return (
+    <nav>
+      <div className="nav-container">
+        <div className="nav-wrapper">
+          <div className="nav-left-section">
+            <div className="nispandLogo">
+              <img src={NispandLogo} alt="Nispand Logo" />
+            </div>
+            <div className="nav-items">
+              <p className="nav-item">Home</p>
+              <p className="nav-item">About Us</p>
+              <p className="nav-item">Pricing</p>
+              <p className="nav-item">Business</p>
+            </div>
+          </div>
+          <div className="nav-right-section">
+            <button className="partner-login">Partner LogIn</button>
+            <button className="download-btn">Download Nispand</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  );
+};
+export default Navbar;

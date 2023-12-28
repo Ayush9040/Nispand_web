@@ -9,7 +9,7 @@ import Business from './pages/Business';
 function App() {
   return (
     <Router>
-      <div>
+      {/* <div>
         <nav>
           <ul>
             <li>
@@ -22,7 +22,7 @@ function App() {
               <Link to="/business">Business</Link>
             </li>
           </ul>
-        </nav>
+        </nav> */}
 
         {/* Replace 'Switch' with 'Routes' */}
         <Routes>
@@ -30,7 +30,7 @@ function App() {
           <Route path="/business" element={<Business />} />
           <Route path="/" element={<Home />} />
         </Routes>
-      </div>
+      {/* </div> */}
     </Router>
   );
 }
