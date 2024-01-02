@@ -12,6 +12,7 @@ import { useNavigate } from "react-router-dom";
 
 const FooterSection = () => {
   const navigate = useNavigate();
+  const currentYear = new Date().getFullYear();
 
   const handleNavigation = (num) => {
     switch (num) {
@@ -20,6 +21,14 @@ const FooterSection = () => {
         break;
       case 2:
         navigate("/business");
+        break;
+      case 3:
+        navigate("/privacy");
+        window.scrollTo(0, 0);
+        break;
+      case 4:
+        navigate("/terms");
+        window.scrollTo(0, 0);
         break;
       default:
     }
@@ -55,8 +64,12 @@ const FooterSection = () => {
           </div>
           <div className="headings">
             <div className="head">POLICIES</div>
-            <div className="sub-head">Terms and Conditions</div>
-            <div className="sub-head">Privacy Policy</div>
+            <div className="sub-head" onClick={() => handleNavigation(4)}>
+              Terms and Conditions
+            </div>
+            <div className="sub-head" onClick={() => handleNavigation(3)}>
+              Privacy Policy
+            </div>
             <div className="sub-head">Terms of Use</div>
           </div>
           <div className="buttons">
@@ -66,7 +79,7 @@ const FooterSection = () => {
         </div>
       </div>
       <div className="link-sec">
-        <div className="text">© 2077 Nispand All rights reserved.</div>
+        <div className="text">© {currentYear} Nispand All rights reserved.</div>
         <div className="social-icons">
           <img src={TwitterIcon} alt="Twitter Icon" />
           <img src={LinkedInIcon} alt="LinkedIn Icon" />

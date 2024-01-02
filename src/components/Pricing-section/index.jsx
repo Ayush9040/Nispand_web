@@ -6,7 +6,7 @@ const PricingSection = () => {
   return (
     <div className="pricing-sec" id="pricing">
       <div className="heading-sec">
-        <div className="head">Pricing Plan</div>
+        <div className="head">Pricing Plans</div>
         <div className="sub-head">Invest In Your Well-Being</div>
         <div className="para">
           Pricing That Fits Your Practice. Start with 7-Day Free Trial

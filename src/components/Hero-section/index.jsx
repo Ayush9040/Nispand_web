@@ -34,18 +34,18 @@ const HeroSection = () => {
                 <img src={NispandLogo} alt="Nispand Logo" />
               </div>
               <div className="nav-items">
-                <p className="nav-item" onClick={() => handleNavigation(1)}>
+                <div className="nav-item" onClick={() => handleNavigation(1)}>
                   Home
-                </p>
-                <p className="nav-item" onClick={() => handleNavigation(2)}>
+                </div>
+                <div className="nav-item" onClick={() => handleNavigation(2)}>
                   About Us
-                </p>
+                </div>
                 <Link to="pricing" smooth={true} duration={500}>
-                  <p className="nav-item">Pricing</p>
+                  <div className="nav-item">Pricing</div>
                 </Link>
-                <p className="nav-item" onClick={() => handleNavigation(3)}>
+                <div className="nav-item" onClick={() => handleNavigation(3)}>
                   Business
-                </p>
+                </div>
               </div>
             </div>
             <div className="nav-right-section">

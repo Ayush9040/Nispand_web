@@ -133,6 +133,7 @@
 .nav-container {
   padding: 1.25vw 5.556vw;
   position: relative;
+  border-bottom: 1px solid #f2f4f7;
   .nav-wrapper {
     padding: 0 2.222vw;
     justify-content: space-between;
@@ -164,6 +165,9 @@
           font-weight: 600;
           line-height: 1.667vw;
           word-wrap: break-word;
+          align-items: center;
+          display: flex;
+          height: 100%;
         }
       }
     }

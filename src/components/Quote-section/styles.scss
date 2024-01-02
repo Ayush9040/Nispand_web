@@ -41,4 +41,10 @@
       word-wrap: break-word;
     }
   }
+  .content-container.slide-left {
+    transform: translateX(-100%);
+  }
+  .content-container.slide-right {
+    transform: translateX(100%);
+  }
 }

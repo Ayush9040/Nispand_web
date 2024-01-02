@@ -1,6 +1,6 @@
 import "./styles.scss";
 import BusinessApp from "../../assets/Icons/BusinessApp.svg";
-import Com from "../../assets/Icons/com.svg";
+import Com from "../../assets/Icons/Com.png";
 
 const DestressSection = () => {
   return (
