@@ -1,0 +1,79 @@
+.footer-main-sec {
+  padding: 64px 112px 48px;
+  background-color: #f1f4f9;
+  gap: 134px;
+  display: flex;
+  .left-sec {
+    gap: 32px;
+    display: flex;
+    flex-direction: column;
+    width: 320px;
+    img {
+      width: 158.6px;
+      height: 40px;
+    }
+    .text {
+      color: #71717a;
+      font-size: 16px;
+      font-family: "Poppins", sans-serif;
+      font-weight: 400;
+      line-height: 26px;
+      word-wrap: break-word;
+    }
+  }
+  .right-sec {
+    display: flex;
+    gap: 32px;
+    .headings {
+      gap: 16px;
+      display: flex;
+      flex-direction: column;
+      width: 240px;
+      .head {
+        color: #262626;
+        font-size: 14px;
+        font-family: "Inter", sans-serif;
+        font-weight: 600;
+        line-height: 20px;
+        word-wrap: break-word;
+      }
+      .sub-head {
+        color: black;
+        font-size: 16px;
+        font-family: "Inter", sans-serif;
+        font-weight: 500;
+        line-height: 24px;
+        word-wrap: break-word;
+        cursor: pointer;
+      }
+    }
+    .buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 10.84px;
+      img {
+        cursor: pointer;
+      }
+    }
+  }
+}
+.link-sec {
+  padding: 48px 112px;
+  display: flex;
+  justify-content: space-between;
+  .text {
+    color: #1c3879;
+    font-size: 16px;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    line-height: 24px;
+    word-wrap: break-word;
+  }
+  .social-icons {
+    gap: 24px;
+    display: flex;
+    img {
+      cursor: pointer;
+    }
+  }
+}

@@ -1,0 +1,33 @@
+import "./styles.scss";
+import BusinessApp from "../../assets/Icons/BusinessApp.svg";
+import Com from "../../assets/Icons/com.svg";
+
+const DestressSection = () => {
+  return (
+    <div className="destress-sec">
+      <div className="bg">
+        <div className="destress-heading">
+          <div className="main-head">
+            Unlock Peak Performance With Nispand Business{" "}
+            <span className="destress">Destress</span>,{" "}
+            <span className="boost">Boost Productivity</span>, and{" "}
+            <span className="focus">Enhance Focus</span>
+          </div>
+          <div className="para">
+            Empower your organisation with the transformative power of
+            meditation and fitness through our 1000+ audio video libraries. We
+            offer science based meditation programs designed to enhance
+            productivity, well-being, and collaboration within your business
+            environment.
+          </div>
+          <button className="explore-btn">Explore More</button>
+        </div>
+        <div className="shadow">
+          <img className="business" src={BusinessApp} alt="Business App" />
+          <img className="com" src={Com} alt="Com" />
+        </div>
+      </div>
+    </div>
+  );
+};
+export default DestressSection;

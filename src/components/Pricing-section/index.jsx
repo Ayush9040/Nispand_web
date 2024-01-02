@@ -1,0 +1,119 @@
+import "./styles.scss";
+import CardIcon from "../../assets/Icons/CardIcon.svg";
+import CheckIcon from "../../assets/Icons/CheckIcon.svg";
+
+const PricingSection = () => {
+  return (
+    <div className="pricing-sec" id="pricing">
+      <div className="heading-sec">
+        <div className="head">Pricing Plan</div>
+        <div className="sub-head">Invest In Your Well-Being</div>
+        <div className="para">
+          Pricing That Fits Your Practice. Start with 7-Day Free Trial
+        </div>
+      </div>
+      <div className="card-container">
+        <div className="card">
+          <div className="header">
+            <img src={CardIcon} alt="Card Icon" />
+            <div className="head">Free Trial</div>
+            <div className="price">$0/mth</div>
+            <div className="desc">Upto 7 days from sign up date.</div>
+          </div>
+          <div className="card-content">
+            <div className="content-item">
+              <img src={CheckIcon} alt="Check Icon" />
+              <div className="text">Access to all basic features</div>
+            </div>
+            <div className="content-item">
+              <img src={CheckIcon} alt="Check Icon" />
+              <div className="text">View unlimited content</div>
+            </div>
+            <div className="content-item">
+              <img src={CheckIcon} alt="Check Icon" />
+              <div className="text">Access to personalised features</div>
+            </div>
+            <div className="content-item">
+              <img src={CheckIcon} alt="Check Icon" />
+              <div className="text">24x7 all round support via email</div>
+            </div>
+            <div className="content-item">
+              <img src={CheckIcon} alt="Check Icon" />
+              <div className="text">Join unlimited courses</div>
+            </div>
+          </div>
+          <div className="card-btn-container">
+            <button className="btn">7 Day Free Trial</button>
+          </div>
+        </div>
+        <div className="card1">
+          <div className="header">
+            <img src={CardIcon} alt="Card Icon" />
+            <div className="head">All-Access Pass</div>
+            <div className="price">$9/mth</div>
+            <div className="desc">Billed annually.</div>
+          </div>
+          <div className="card-content">
+            <div className="content-item">
+              <img src={CheckIcon} alt="Check Icon" />
+              <div className="text">Access to all basic features</div>
+            </div>
+            <div className="content-item">
+              <img src={CheckIcon} alt="Check Icon" />
+              <div className="text">View unlimited content</div>
+            </div>
+            <div className="content-item">
+              <img src={CheckIcon} alt="Check Icon" />
+              <div className="text">Access to personalised features</div>
+            </div>
+            <div className="content-item">
+              <img src={CheckIcon} alt="Check Icon" />
+              <div className="text">24x7 all round support via email</div>
+            </div>
+            <div className="content-item">
+              <img src={CheckIcon} alt="Check Icon" />
+              <div className="text">Join unlimited courses</div>
+            </div>
+          </div>
+          <div className="card-btn-container">
+            <button className="btn">Buy All-Access Pass</button>
+          </div>
+        </div>
+        <div className="card">
+          <div className="header">
+            <img src={CardIcon} alt="Card Icon" />
+            <div className="head">Nispand Business</div>
+            <div className="price">Get in touch</div>
+            <div className="desc">Billed annually.</div>
+          </div>
+          <div className="card-content">
+            <div className="content-item">
+              <img src={CheckIcon} alt="Check Icon" />
+              <div className="text">Upto 5 dependent account per user</div>
+            </div>
+            <div className="content-item">
+              <img src={CheckIcon} alt="Check Icon" />
+              <div className="text">Analytics and insights dashboard</div>
+            </div>
+            <div className="content-item">
+              <img src={CheckIcon} alt="Check Icon" />
+              <div className="text">Discounts on bulk users</div>
+            </div>
+            <div className="content-item">
+              <img src={CheckIcon} alt="Check Icon" />
+              <div className="text">Unlimited courses</div>
+            </div>
+            <div className="content-item">
+              <img src={CheckIcon} alt="Check Icon" />
+              <div className="text">Access to 24x7 personalised support</div>
+            </div>
+          </div>
+          <div className="card-btn-container">
+            <button className="btn">Contact Sales</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+export default PricingSection;
