@@ -1,0 +1,518 @@
+.about {
+    // padding: 3rem 6rem;
+    margin-top: 2rem;
+
+    .legacy {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 0rem 10rem;
+
+        .legacy-head {
+            padding: 0.5rem 1rem;
+            border: none;
+            background-color: #F9F5FF;
+            border-radius: 20%/50%;
+            color: #6941C6;
+            font-weight: 600;
+        }
+
+        h1 {
+            font-family: "Inter", sans-serif;
+            font-size: 4em;
+            font-weight: 600;
+            margin-top: 0.5rem;
+        }
+
+        .legacy-content {
+            padding: 0 6rem;
+            line-height: 2rem;
+            font-family: "Inter", sans-serif;
+            font-weight: 400;
+            font-size: 1.25em;
+            color: #667085;
+        }
+    }
+
+    .history {
+        display: flex;
+        background-color: #FAFAFA;
+        margin-top: 2rem;
+        padding: 4rem 12rem;
+        justify-content: space-between;
+
+        .history-desc {
+            width: 50%;
+
+            h4 {
+                color: #5A80D8;
+                font-family: "Inter", sans-serif;
+                font-size: 1em;
+                font-style: italic;
+                font-weight: 600;
+                line-height: 1.5rem;
+            }
+
+            p {
+                color: #0D0D0D;
+                font-family: "Inter", sans-serif;
+                font-size: 4em;
+                font-weight: 600;
+                line-height: 4rem;
+                letter-spacing: -0.96px;
+            }
+
+            .achievements {
+                display: grid;
+                grid-template-columns: 2fr 2fr;
+
+                .achievement-item {
+                    h1 {
+                        color: #1C3879;
+                        font-family: "Inter", sans-serif;
+                        font-size: 4em;
+                        font-weight: 600;
+                        line-height: 4.5rem;
+                        letter-spacing: -1.2px;
+                    }
+
+                    p {
+                        color: var(--Gray-900, #101828);
+                        font-family: "Inter", sans-serif;
+                        font-size: 1.25em;
+                        font-weight: 500;
+                        line-height: 2rem;
+                    }
+                }
+            }
+        }
+    }
+
+    .team {
+        margin-top: 2rem;
+        .team-headers {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            .team-head {
+                color: #101828;
+                font-family: "Inter", sans-serif;
+                font-size: 4em;
+                font-weight: 600;
+                line-height: 4rem;
+                letter-spacing: -0.96px;
+            }
+
+            .team-desc {
+                color: #8C8C8C;
+                text-align: center;
+                font-family: "Inter", sans-serif;
+                font-size: 1.2em;
+                font-weight: 400;
+                line-height: 1.5rem;
+                width: 40%
+            }
+        }
+
+        .team-imgs {
+            display: flex;
+            margin-top: 2rem;
+            justify-content: space-around;
+            padding: 0 6rem;
+
+            .team-img {
+                .team-name {
+                    color: #101828;
+                    font-family: "Inter", sans-serif;
+                    font-size: 1.3em;
+                    font-weight: 600;
+                    line-height: 2rem;
+                    margin-left: 0.5rem;
+                }
+
+                .team-designation {
+                    color: #6941C6;
+                    font-family: "Inter", sans-serif;
+                    font-size: 1em;
+                    font-weight: 400;
+                    line-height: 1.5rem;
+                    margin-left: 0.5rem;
+                }
+            }
+        }
+    }
+    bottom: 1rem;
+
+    .about-founder {
+        padding: 4rem 12rem;
+        display: flex;
+        justify-content: space-between;
+
+        .founder-info {
+            width: 45%;
+
+            .about-name {
+                color: #0D0D0D;
+                font-family: "Inter", sans-serif;
+                font-size: 2em;
+                font-weight: 500;
+                line-height: 1rem;
+            }
+
+            .about-desig {
+                color: #5A80D8;
+                // font-variant-numeric: lining-nums proportional-nums;
+                font-family: "Inter", sans-serif;
+                font-size: 0.75em;
+                font-weight: 600;
+                line-height: 1rem;
+                letter-spacing: 1.74px;
+                text-transform: uppercase;
+            }
+
+            .about-article {
+                color: #8C8C8C;
+                font-family: "Inter", sans-serif;
+                font-size: 1.25em;
+                font-weight: 400;
+                line-height: 2rem;
+            }
+        }
+
+        .founder-img {
+            position: relative;
+            display: inline-block;
+
+            .img{
+                display: block;
+                // box-shadow: inset 0px 5px 10px 0px rgba(0, 0, 0, 0.5);
+                // box-shadow: inset -6px -6px 10px 0 rgba(12, 12, 12, 0.5);
+                
+            }
+
+            p {
+                color: #FFF;
+                font-family: "Poppins", sans-serif;
+                font-size: 1em;
+                font-weight: 600;
+                line-height: 1rem;
+                letter-spacing: -0.5px;
+                position: absolute;
+                bottom: 3rem;
+                left: 2rem;
+                margin: 0;
+            }
+        }
+
+    }
+}
+
+@media (max-width: 1366px) {
+    .about{
+        .legacy {
+            padding: 0rem;
+        }
+        .history {
+            padding: 4rem 6rem;
+            img{
+                width: 55%;
+            }
+            .history-desc {
+                width: 40%;
+                h4 {
+                    font-size: 1em;
+                }
+                p {
+                    font-size: 2em;
+                    line-height: 3rem;
+                }
+                .achievements {
+                    .achievement-item {
+                        h1 {
+                            font-size: 3em;
+                        }
+                        p {
+                            font-size: 1.2em;
+                        }
+                    }
+                }
+            }
+        }
+        .team {
+            margin-top: 2rem;
+            .team-headers {
+                .team-head {
+                    font-size: 3em;
+                    line-height: 1rem;
+                }
+    
+                .team-desc {
+                    width: 70%
+                }
+            }
+    
+            .team-imgs {
+                padding: 0 5rem;
+            }
+        }
+        .about-founder {
+            padding: 4rem 6rem;
+        }
+    }   
+}
+
+@media (max-width: 1024px) {
+    .about{
+        .legacy {
+            padding: 0rem;
+    
+            .legacy-content {
+                padding: 0 4rem;
+            }
+        }
+        .history {
+            padding: 4rem 4rem;
+            .history-desc {
+                width: 40%;
+                h4 {
+                    font-size: 1em;
+                }
+                p {
+                    font-size: 2em;
+                    line-height: 3rem;
+                }
+                .achievements {
+                    .achievement-item {
+                        h1 {
+                            font-size: 3em;
+                        }
+                        p {
+                            font-size: 1.2em;
+                        }
+                    }
+                }
+            }
+        }
+        .team {
+            margin-top: 2rem;
+            .team-headers {
+                .team-head {
+                    font-size: 3.5em;
+                }
+    
+                .team-desc {
+                    width: 50%
+                }
+            }
+    
+            .team-imgs {
+                padding: 0 0 0 3rem;
+                .team-img {
+                    img{
+                        width: 90%
+                    }
+                }
+            }
+        }
+        .about-founder {
+            padding: 4rem 4rem;
+            .founder-info {
+                width: 45%;
+            }
+            .founder-img {
+                .img{
+                    width: 95%;
+                    margin: 1rem 3rem;
+                }
+                p {
+                    bottom: 3rem;
+                    left: 4rem;
+                }
+            }
+        }
+    }   
+}
+
+@media (max-width: 768px) {
+    .about{
+        .legacy {
+            padding: 0rem;
+            h1{
+                font-size: 3em;
+            }
+    
+    
+            .legacy-content {
+                padding: 0 2rem;
+            }
+        }
+        .history {
+            padding: 4rem 2rem;
+            .history-desc {
+                h4 {
+                    font-size: 1em;
+                }
+                p {
+                    font-size: 1.5em;
+                    line-height: 2rem;
+                }
+                .achievements {
+                    .achievement-item {
+                        h1 {
+                            font-size: 2em;
+                            line-height: 3rem;
+                        }
+                        p {
+                            font-size: 1.1em;
+                        }
+                    }
+                }
+            }
+        }
+        .team {
+            margin-top: 2rem;
+            .team-headers {
+                .team-head {
+                    font-size: 3em;
+                    line-height: 1rem;
+                }
+    
+                .team-desc {
+                    width: 70%
+                }
+            }
+    
+            .team-imgs {
+                padding: 0 2rem;
+                .team-img {
+                    img{
+                        width: 90%
+                    }
+                    .team-name {
+                        font-size: 1.1em;
+                        line-height: 1rem;
+                    }
+    
+                    .team-designation {
+                        line-height: 0.5rem;
+                    }
+                }
+                
+            }
+        }
+        .about-founder {
+            padding: 4rem 2rem;
+            flex-direction: column-reverse;
+            margin-top: 1rem;
+            .founder-info {
+                width: 100%;
+            }
+    
+            .founder-img {
+                .img{
+                    width: 85%;
+                }
+                p {
+                    left: 4rem;
+                }
+            }
+    
+        }
+    }   
+}
+
+@media (max-width: 580px) {
+    .about{
+        .legacy {
+            padding: 0rem;
+            h1{
+                font-size: 2.5em;
+            }
+           
+            .legacy-content {
+                padding: 0 2rem;
+                font-size: 16px;
+            }
+        }
+        .history {
+            padding: 1rem 1rem;
+            flex-direction: column-reverse;
+            align-items: center;
+            img{
+                width: 90%;
+            }
+            .history-desc {
+                width: 80%;
+                h4 {
+                    font-size: 1em;
+                }
+                p {
+                    font-size: 1.25em;
+                    line-height: 1.5rem;
+                }
+                .achievements {
+                    display: block;
+                    text-align: center;
+                    .achievement-item {
+                        h1 {
+                            font-size: 1.5em;
+                            line-height: 1rem;
+                        }
+                        p {
+                            font-size: 1.1em;
+                        }
+                    }
+                }
+            }
+        }
+        .team {
+            margin-top: 2rem;
+            .team-headers {
+                .team-head {
+                    font-size: 2em;
+                    line-height: 1rem;
+                }
+    
+                .team-desc {
+                    width: 80%;
+                    font-size: 1em;
+                }
+            }
+            bottom: 1rem;
+    
+            .team-imgs {
+                flex-direction: column;
+                padding: 0 0 0 3rem;
+    
+                .team-img {
+                    .team-designation {
+                        font-size: 0.8em;
+                    }
+                }
+            }
+        }
+        .about-founder {
+            padding: 2rem;
+            flex-direction: column;
+            margin-top: 1rem;
+            .founder-info {
+                width: 100%;
+            }
+    
+            .founder-img {
+                .img{
+                    width: 100%;
+                    margin: 0;
+                }
+                p {
+                    left: 2rem;
+                    bottom: 1rem;
+                }
+            }
+    
+        }
+    }   
+}
