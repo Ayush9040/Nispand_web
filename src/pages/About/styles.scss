@@ -127,7 +127,7 @@
                 .team-name {
                     color: #101828;
                     font-family: "Inter", sans-serif;
-                    font-size: 1.3em;
+                    font-size: 18px;
                     font-weight: 600;
                     line-height: 2rem;
                     margin-left: 0.5rem;
@@ -392,7 +392,7 @@
                         width: 90%
                     }
                     .team-name {
-                        font-size: 1.1em;
+                        // font-size: 1.1em;
                         line-height: 1rem;
                     }
     
@@ -450,19 +450,22 @@
                     font-size: 1em;
                 }
                 p {
-                    font-size: 1.25em;
-                    line-height: 1.5rem;
+                    font-size: 2em;
+                    line-height: 2rem;
                 }
                 .achievements {
                     display: block;
                     text-align: center;
+                    margin-top: 5rem;
                     .achievement-item {
+                        margin: 3.5rem 0 0 0;
                         h1 {
-                            font-size: 1.5em;
+                            font-size: 3em;
                             line-height: 1rem;
                         }
                         p {
                             font-size: 1.1em;
+                            // line-height: 2rem;
                         }
                     }
                 }
@@ -488,8 +491,11 @@
                 padding: 0 0 0 3rem;
     
                 .team-img {
+                    .team-name{
+                        font-size: 18px;
+                    }
                     .team-designation {
-                        font-size: 0.8em;
+                        font-size: 16px;
                     }
                 }
             }

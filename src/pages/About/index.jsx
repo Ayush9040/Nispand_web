@@ -49,20 +49,20 @@ const About = () => {
           <p>100 year old rich history on yoga education.</p>
           <div className="achievements">
             <div className="achievement-item">
-              <h1>400 +</h1>
-              <p>Courses Completed</p>
+              <h1>400+</h1>
+              <p>Courses completed</p>
             </div>
             <div className="achievement-item">
-              <h1>600 %</h1>
-              <p> Graduation Rate</p>
+              <h1>600%</h1>
+              <p> Graduation rate</p>
             </div>
             <div className="achievement-item">
               <h1>10k</h1>
               <p>Students</p>
             </div>
             <div className="achievement-item">
-              <h1>200 +</h1>
-              <p>5-Star Reviews</p>
+              <h1>200+</h1>
+              <p>5-star reviews</p>
             </div>
           </div>
         </div>
