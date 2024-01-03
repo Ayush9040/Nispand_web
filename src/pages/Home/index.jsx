@@ -6,7 +6,7 @@ import FeaturesSection from '../../components/Features-section';
 function Home() {
   return (
     <>
-    <Navbar />
+    {/* <Navbar /> */}
     <HeroSection />
     <FeaturesSection />
     </>

@@ -5,6 +5,7 @@ import { BrowserRouter as Router, Route, Routes, Link } from 'react-router-dom';
 import Home from './pages/Home';
 import About from './pages/About';
 import Business from './pages/Business';
+import Navbar from './components/Navbar';
 
 function App() {
   return (
@@ -25,6 +26,7 @@ function App() {
         </nav> */}
 
         {/* Replace 'Switch' with 'Routes' */}
+        <Navbar />
         <Routes>
           <Route path="/about" element={<About />} />
           <Route path="/business" element={<Business />} />
