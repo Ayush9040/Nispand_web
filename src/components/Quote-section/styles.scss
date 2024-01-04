@@ -1,0 +1,50 @@
+.quote-sec {
+  padding: 96px 128px;
+  background-color: #f9fafb;
+  display: flex;
+  gap: 93px;
+  align-items: center;
+  img {
+    width: 48px;
+    height: 48px;
+    cursor: pointer;
+  }
+  .content-container {
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    .para {
+      color: #101828;
+      font-size: 40px;
+      font-family: "Inter", sans-serif;
+      font-weight: 500;
+      line-height: 60px;
+      word-wrap: break-word;
+      margin-bottom: 32px;
+    }
+    .author {
+      color: #101828;
+      font-size: 18px;
+      font-family: "Inter", sans-serif;
+      font-weight: 500;
+      line-height: 28px;
+      word-wrap: break-word;
+    }
+    .founder {
+      color: #667085;
+      font-size: 16px;
+      font-family: "Inter", sans-serif;
+      font-weight: 400;
+      line-height: 24px;
+      word-wrap: break-word;
+    }
+  }
+  .content-container.slide-left {
+    transform: translateX(-100%);
+  }
+  .content-container.slide-right {
+    transform: translateX(100%);
+  }
+}

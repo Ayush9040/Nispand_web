@@ -1,15 +1,19 @@
-import React from 'react';
-import { BrowserRouter as Router, Route, Routes, Link } from 'react-router-dom';
+import React from "react";
+import { BrowserRouter as Router, Route, Routes, Link } from "react-router-dom";
 
 // Import your page components
-import Home from './pages/Home';
-import About from './pages/About';
-import Business from './pages/Business';
-import Navbar from './components/Navbar';
+import Home from "./pages/Home";
+import About from "./pages/About";
+import Business from "./pages/Business";
+import PrivacyPolicy from "./pages/PrivacyPolicy";
+import Terms from "./pages/TermsOfService";
+import Navbar from './components/Navbar/index'
 
 function App() {
   return (
-    <Router>
+    <>
+      <Navbar />
+      <Router>
       {/* <div>
         <nav>
           <ul>
@@ -25,15 +29,26 @@ function App() {
           </ul>
         </nav> */}
 
+      {/* Replace 'Switch' with 'Routes' */}
+      
+      <Routes>
+        <Route path="/about" element={<About />} />
+        <Route path="/business" element={<Business />} />
+        <Route path="/" element={<Home />} />
+        <Route path="/privacy" element={<PrivacyPolicy />} />
+        <Route path="/terms" element={<Terms />} />
+      </Routes>
         {/* Replace 'Switch' with 'Routes' */}
-        <Navbar />
+        {/* <Navbar />
         <Routes>
           <Route path="/about" element={<About />} />
           <Route path="/business" element={<Business />} />
           <Route path="/" element={<Home />} />
-        </Routes>
+        </Routes> */}
       {/* </div> */}
     </Router>
+    </>
+    
   );
 }
 
