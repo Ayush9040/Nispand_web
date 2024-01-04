@@ -7,10 +7,6 @@ import About from "./pages/About";
 import Business from "./pages/Business";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import Terms from "./pages/TermsOfService";
-import Home from './pages/Home';
-import About from './pages/About';
-import Business from './pages/Business';
-import Navbar from './components/Navbar';
 
 function App() {
   return (
