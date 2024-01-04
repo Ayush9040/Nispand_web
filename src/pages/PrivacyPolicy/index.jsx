@@ -6,10 +6,10 @@ import "bootstrap/dist/css/bootstrap.min.css";
 const PrivacyPolicy = () => {
   return (
     <>
-      <Navbar />
-      <div className="mt-5">
-        <div className="policy-gradient ">
-          <div className="container">
+      {/* <Navbar /> */}
+      {/* <div className="mt-5"> */}
+        <div className="policy-gradient mar">
+          <div className="container mt-5">
             <div className="text-center">
               <h2 className="header-text-policy heading-para">
                 Privacy Policy
@@ -278,7 +278,7 @@ const PrivacyPolicy = () => {
             </div>
           </div>
         </div>
-      </div>
+      {/* </div> */}
       <Footer />
     </>
   );

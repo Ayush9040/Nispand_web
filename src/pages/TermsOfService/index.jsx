@@ -5,9 +5,8 @@ import FooterBottom from "../../components/Footer-section";
 const TermsCondition = () => {
   return (
     <>
-      <NavbarComp />
       <div>
-        <div className="terms-gradient">
+        <div className="terms-gradient mar">
           <div className="mt-5 container text-center ">
             <h1 className="header-text heading-para pb-3 mb-0">
               Terms Of Service

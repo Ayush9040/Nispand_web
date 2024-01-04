@@ -7,10 +7,13 @@ import About from "./pages/About";
 import Business from "./pages/Business";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import Terms from "./pages/TermsOfService";
+import Navbar from './components/Navbar/index'
 
 function App() {
   return (
-    <Router>
+    <>
+      <Navbar />
+      <Router>
       {/* <div>
         <nav>
           <ul>
@@ -27,6 +30,7 @@ function App() {
         </nav> */}
 
       {/* Replace 'Switch' with 'Routes' */}
+      
       <Routes>
         <Route path="/about" element={<About />} />
         <Route path="/business" element={<Business />} />
@@ -43,6 +47,8 @@ function App() {
         </Routes> */}
       {/* </div> */}
     </Router>
+    </>
+    
   );
 }
 

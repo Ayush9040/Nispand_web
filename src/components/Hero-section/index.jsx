@@ -26,7 +26,7 @@ const HeroSection = () => {
 
   return (
     <div className="lines">
-      <nav>
+      {/* <nav>
         <div className="nav-container">
           <div className="nav-wrapper">
             <div className="nav-left-section">
@@ -54,7 +54,7 @@ const HeroSection = () => {
             </div>
           </div>
         </div>
-      </nav>
+      </nav> */}
       <div className="hero-section">
         <div className="hero-sec-left">
           <div className="hero-head">Welcome to Nispand</div>
