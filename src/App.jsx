@@ -4,7 +4,8 @@ import { BrowserRouter as Router, Route, Routes, Link } from 'react-router-dom';
 // Import your page components
 import Home from './pages/Home';
 import About from './pages/About';
-import Business from './pages/Business';
+import BusinessPage from './pages/BusinessPage/Business';
+
 
 function App() {
   return (
@@ -27,7 +28,7 @@ function App() {
         {/* Replace 'Switch' with 'Routes' */}
         <Routes>
           <Route path="/about" element={<About />} />
-          <Route path="/business" element={<Business />} />
+          <Route path="/business" element={<BusinessPage />} />
           <Route path="/" element={<Home />} />
         </Routes>
       {/* </div> */}

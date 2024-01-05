@@ -1,0 +1,34 @@
+.global_btn{
+    min-width: fit-content;
+    // height: 42px;
+    border: 1px solid #1C3879;
+    border-radius: 8px;
+    padding: 8px 19px;
+    margin-right: 12px;
+  }
+  
+  .highlighted{
+    color: #344054;
+  }
+  
+  .solid{
+    background-color:#1C3879 ;
+    color: #ffffff;
+  
+  }
+  
+  .btn_img{
+    width: 24px;
+    margin-right: 11px;
+  }
+  
+  .global_btn_text{
+    font-weight: 600;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    span{
+        margin-top: 2px;
+    }
+    
+  }

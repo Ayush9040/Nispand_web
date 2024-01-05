@@ -1,7 +1,9 @@
+import { useNavigate } from "react-router-dom";
 import NispandLogo from "../../assets/Images/NispandLogo.png";
 import "./styles.scss";
 
 const Navbar = () => {
+  const navigate = useNavigate()
   return (
     <nav>
       <div className="nav-container">
@@ -14,7 +16,7 @@ const Navbar = () => {
               <p className="nav-item">Home</p>
               <p className="nav-item">About Us</p>
               <p className="nav-item">Pricing</p>
-              <p className="nav-item">Business</p>
+              <p className="nav-item" onClick={()=>navigate('/business')} >Business</p>
             </div>
           </div>
           <div className="nav-right-section">
