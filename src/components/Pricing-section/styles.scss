@@ -1,5 +1,5 @@
 .pricing-sec {
-  padding: 96px;
+  padding: 6.667vw;
   background: white;
   z-index: 2;
   position: relative;
@@ -11,120 +11,124 @@
     align-items: center;
     .head {
       color: #5a80d8;
-      font-size: 14px;
+      font-size: 0.972vw;
       font-family: "Inter", sans-serif;
       font-weight: 600;
       text-transform: uppercase;
-      line-height: 20px;
-      letter-spacing: 2.8px;
+      line-height: 1.389vw;
+      letter-spacing: 0.194vw;
       word-wrap: break-word;
-      margin-bottom: 4px;
+      margin-bottom: 0.278vw;
     }
     .sub-head {
       color: black;
-      font-size: 36px;
+      font-size: 2.5vw;
       font-family: "Inter", sans-serif;
       font-weight: 600;
-      line-height: 60px;
+      line-height: 4.167vw;
       word-wrap: break-word;
-      margin-bottom: 20px;
+      margin-bottom: 1.389vw;
     }
     .para {
       color: #8c8c8c;
-      font-size: 20px;
+      font-size: 1.389vw;
       font-family: "Inter", sans-serif;
       font-weight: 400;
-      line-height: 30px;
+      line-height: 2.083vw;
       word-wrap: break-word;
-      margin-bottom: 60px;
+      margin-bottom: 4.167vw;
     }
   }
   .card-container {
-    padding: 16px;
+    padding: 1.111vw;
     display: flex;
-    gap: 32px;
+    gap: 2.222vw;
     .card {
       display: flex;
       flex-direction: column;
       border: 1px solid #eaecf0;
-      border-radius: 16px;
+      border-radius: 1.111vw;
       box-shadow: 0px 4px 6px -2px rgba(16, 24, 40, 0.03);
       .header {
         align-items: center;
         justify-content: center;
         display: flex;
         flex-direction: column;
-        padding: 32px 32px 0;
+        padding: 2.222vw 2.222vw 0;
         img {
-          width: 24px;
-          height: 24px;
-          margin-bottom: 20px;
+          width: 1.667vw;
+          height: 1.667vw;
+          margin-bottom: 1.389vw;
         }
         .head {
           color: #1c3879;
-          font-size: 20px;
+          font-size: 1.389vw;
           font-family: "Inter", sans-serif;
           font-weight: 600;
-          line-height: 30px;
+          line-height: 2.083vw;
           word-wrap: break-word;
-          margin-bottom: 8px;
+          margin-bottom: 0.556vw;
         }
         .price {
           color: #101828;
-          font-size: 48px;
+          font-size: 3.333vw;
           font-family: "Inter", sans-serif;
           font-weight: 600;
-          line-height: 60px;
+          line-height: 4.167vw;
           word-wrap: break-word;
-          margin-bottom: 8px;
+          margin-bottom: 0.556vw;
         }
         .desc {
           color: #8c8c8c;
-          font-size: 16px;
+          font-size: 1.111vw;
           font-family: "Inter", sans-serif;
           font-weight: 400;
-          line-height: 24px;
+          line-height: 1.667vw;
           word-wrap: break-word;
-          width: 320px;
+          width: 22.222vw;
           text-align: center;
         }
       }
       .card-content {
-        padding: 32px;
-        gap: 16px;
+        padding: 2.222vw;
+        gap: 1.111vw;
         display: flex;
         flex-direction: column;
         .content-item {
           display: flex;
-          gap: 12px;
+          gap: 0.833vw;
+          img {
+            width: 1.667vw;
+            height: 1.667vw;
+          }
           .text {
             color: #8c8c8c;
-            font-size: 16px;
+            font-size: 1.111vw;
             font-family: "Inter", sans-serif;
             font-weight: 400;
-            line-height: 24px;
+            line-height: 1.667vw;
             word-wrap: break-word;
           }
         }
       }
       .card-btn-container {
-        padding: 32px;
+        padding: 2.222vw;
         border-bottom-left-radius: 16px;
         border-bottom-right-radius: 16px;
         background: #f9fafb;
         .btn {
-          width: 320px;
-          height: 48px;
+          width: 22.222vw;
+          height: 3.333vw;
           border-radius: 8px;
           border: 1px solid #1c3879;
           box-shadow: 0px 1px 2px rgba(16, 24, 40, 0.05);
           background: #1c3879;
           color: white;
-          font-size: 16px;
+          font-size: 1.111vw;
           font-family: "Inter", sans-serif;
           font-weight: 500;
-          line-height: 24px;
-          padding: 12px 20px;
+          line-height: 1.667vw;
+          padding: 0.833vw 1.389vw;
         }
       }
     }
@@ -138,77 +142,81 @@
         justify-content: center;
         display: flex;
         flex-direction: column;
-        padding: 32px 32px 0;
+        padding: 2.222vw 2.222vw 0;
         img {
-          width: 24px;
-          height: 24px;
-          margin-bottom: 20px;
+          width: 1.667vw;
+          height: 1.667vw;
+          margin-bottom: 1.389vw;
         }
         .head {
           color: #1c3879;
-          font-size: 20px;
+          font-size: 1.389vw;
           font-family: "Inter", sans-serif;
           font-weight: 600;
-          line-height: 30px;
+          line-height: 2.083vw;
           word-wrap: break-word;
-          margin-bottom: 8px;
+          margin-bottom: 0.556vw;
         }
         .price {
           color: #101828;
-          font-size: 48px;
+          font-size: 3.333vw;
           font-family: "Inter", sans-serif;
           font-weight: 600;
-          line-height: 60px;
+          line-height: 4.167vw;
           word-wrap: break-word;
-          margin-bottom: 8px;
+          margin-bottom: 0.556vw;
         }
         .desc {
           color: #8c8c8c;
-          font-size: 16px;
+          font-size: 1.111vw;
           font-family: "Inter", sans-serif;
           font-weight: 400;
-          line-height: 24px;
+          line-height: 1.667vw;
           word-wrap: break-word;
-          width: 320px;
+          width: 22.222vw;
           text-align: center;
         }
       }
       .card-content {
-        padding: 32px;
-        gap: 16px;
+        padding: 2.222vw;
+        gap: 1.111vw;
         display: flex;
         flex-direction: column;
         .content-item {
           display: flex;
-          gap: 12px;
+          gap: 0.833vw;
+          img {
+            width: 1.667vw;
+            height: 1.667vw;
+          }
           .text {
             color: #8c8c8c;
-            font-size: 16px;
+            font-size: 1.111vw;
             font-family: "Inter", sans-serif;
             font-weight: 400;
-            line-height: 24px;
+            line-height: 1.667vw;
             word-wrap: break-word;
           }
         }
       }
       .card-btn-container {
-        padding: 32px;
+        padding: 2.222vw;
         border-bottom-left-radius: 16px;
         border-bottom-right-radius: 16px;
         background: #f9fafb;
         .btn {
-          width: 320px;
-          height: 48px;
+          width: 22.222vw;
+          height: 3.333vw;
           border-radius: 8px;
           border: 1px solid #1c3879;
           box-shadow: 0px 1px 2px rgba(16, 24, 40, 0.05);
           background: #1c3879;
           color: white;
-          font-size: 16px;
+          font-size: 1.111vw;
           font-family: "Inter", sans-serif;
           font-weight: 500;
-          line-height: 24px;
-          padding: 12px 20px;
+          line-height: 1.667vw;
+          padding: 0.833vw 1.389vw;
         }
       }
     }
@@ -231,6 +239,140 @@
       -webkit-mask-composite: xor;
       mask-composite: exclude;
       pointer-events: none;
+    }
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .pricing-sec {
+    padding: 17.067vw 4.267vw;
+    .heading-sec {
+      .sub-head {
+        font-size: 7.467vw;
+        line-height: 11.733vw;
+        margin-bottom: 4.267vw;
+      }
+      .head {
+        font-size: 3.733vw;
+        line-height: 5.333vw;
+        letter-spacing: 0.747vw;
+        margin-bottom: 5.333vw;
+      }
+      .para {
+        font-size: 4.8vw;
+        line-height: 7.467vw;
+        margin-bottom: 17.067vw;
+      }
+    }
+    .card-container {
+      flex-direction: column;
+      gap: 4.267vw;
+      .card {
+        border-radius: 7.467vw;
+        .header {
+          padding: 6.4vw 6.4vw 0;
+          img {
+            width: 10.667vw;
+            height: 10.667vw;
+            margin-bottom: 5.333vw;
+          }
+          .head {
+            font-size: 5.333vw;
+            line-height: 8vw;
+            margin-bottom: 2.133vw;
+          }
+          .price {
+            font-size: 9.6vw;
+            line-height: 11.733vw;
+            margin-bottom: 2.133vw;
+          }
+          .desc {
+            font-size: 4.267vw;
+            line-height: 6.4vw;
+            width: 100%;
+          }
+        }
+        .card-content {
+          padding: 8.533vw 6.4vw 6.4vw;
+          gap: 4.267vw;
+          .content-item {
+            gap: 3.2vw;
+            img {
+              width: 6.4vw;
+              height: 6.4vw;
+            }
+            .text {
+              font-size: 4.267vw;
+              line-height: 6.4vw;
+            }
+          }
+        }
+        .card-btn-container {
+          padding: 6.4vw 6.4vw 8.533vw;
+          border-bottom-left-radius: 7.467vw;
+          border-bottom-right-radius: 7.467vw;
+          .btn {
+            width: 78.667vw;
+            height: 12.8vw;
+            font-size: 4.267vw;
+            line-height: 6.4vw;
+            padding: 3.2vw 5.333vw;
+          }
+        }
+      }
+      .card1 {
+        border-radius: 7.467vw;
+        .header {
+          padding: 6.4vw 6.4vw 0;
+          img {
+            width: 10.667vw;
+            height: 10.667vw;
+            margin-bottom: 5.333vw;
+          }
+          .head {
+            font-size: 5.333vw;
+            line-height: 8vw;
+            margin-bottom: 2.133vw;
+          }
+          .price {
+            font-size: 9.6vw;
+            line-height: 11.733vw;
+            margin-bottom: 2.133vw;
+          }
+          .desc {
+            font-size: 4.267vw;
+            line-height: 6.4vw;
+            width: 100%;
+          }
+        }
+        .card-content {
+          padding: 8.533vw 6.4vw 6.4vw;
+          gap: 4.267vw;
+          .content-item {
+            gap: 3.2vw;
+            img {
+              width: 6.4vw;
+              height: 6.4vw;
+            }
+            .text {
+              font-size: 4.267vw;
+              line-height: 6.4vw;
+            }
+          }
+        }
+        .card-btn-container {
+          padding: 6.4vw 6.4vw 8.533vw;
+          border-bottom-left-radius: 7.467vw;
+          border-bottom-right-radius: 7.467vw;
+          .btn {
+            width: 78.667vw;
+            height: 12.8vw;
+            font-size: 4.267vw;
+            line-height: 6.4vw;
+            padding: 3.2vw 5.333vw;
+          }
+        }
+      }
     }
   }
 }

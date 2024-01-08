@@ -18,9 +18,11 @@ const FooterSection = () => {
     switch (num) {
       case 1:
         navigate("/about");
+        window.scrollTo(0, 0);
         break;
       case 2:
         navigate("/business");
+        window.scrollTo(0, 0);
         break;
       case 3:
         navigate("/privacy");
