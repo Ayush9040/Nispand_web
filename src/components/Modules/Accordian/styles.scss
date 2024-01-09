@@ -6,19 +6,19 @@
     .ques {
       display: flex;
       justify-content: space-between;
-      margin-top: 24px;
+      margin-top: 1.667vw;
       .accordian_ques {
         font-weight: 500;
-        font-size: 18px;
+        font-size: 1.25vw;
         cursor: pointer;
         color: #0d0d0d;
         font-family: "Inter", sans-serif;
-        line-height: 28px;
-        margin-bottom: 32px;
+        line-height: 1.944vw;
+        margin-bottom: 2.222vw;
       }
       .acc_arrow img {
-        width: 24px;
-        height: 24px;
+        width: 1.667vw;
+        height: 1.667vw;
         cursor: pointer;
       }
     }
@@ -28,13 +28,34 @@
       font-weight: 400;
       color: black;
       .accordian_ul {
-        font-size: 16px;
-        margin-bottom: 32px;
+        font-size: 1.111vw;
+        margin-bottom: 2.222vw;
         color: #8c8c8c;
         font-weight: 400;
         font-family: "Inter", sans-serif;
-        line-height: 24px;
+        line-height: 1.667vw;
         word-wrap: break-word;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .accordian_contanier .accordian_div {
+    .accordian_ans .accordian_ul {
+      font-size: 4.267vw;
+      margin-bottom: 8.533vw;
+      line-height: 6.4vw;
+    }
+    .ques {
+      .acc_arrow img {
+        width: 6.4vw;
+        height: 6.4vw;
+      }
+      .accordian_ques {
+        font-size: 4.8vw;
+        line-height: 7.467vw;
+        margin-bottom: 8.533vw;
       }
     }
   }

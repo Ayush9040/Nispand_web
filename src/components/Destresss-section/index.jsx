@@ -1,6 +1,7 @@
 import "./styles.scss";
 import BusinessApp from "../../assets/Icons/BusinessApp.svg";
 import Com from "../../assets/Icons/Com.png";
+import BusinessAppMob from "../../assets/Icons/mob-BusinessApp.svg";
 
 const DestressSection = () => {
   return (
@@ -24,6 +25,11 @@ const DestressSection = () => {
         </div>
         <div className="shadow">
           <img className="business" src={BusinessApp} alt="Business App" />
+          <img
+            className="business1"
+            src={BusinessAppMob}
+            alt="Mobile Business App"
+          />
           <img className="com" src={Com} alt="Com" />
         </div>
       </div>
