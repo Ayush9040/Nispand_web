@@ -1,11 +1,25 @@
 import { useNavigate } from "react-router-dom";
 import NispandLogo from "../../assets/Images/NispandLogo.png";
 import "./styles.scss";
+import React,{useState,useEffect} from "react";
 
 const Navbar = () => {
   const navigate = useNavigate()
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      const isScrolled = window.scrollY > 0;
+      setScrolled(isScrolled);
+    };
+
+    window.addEventListener('scroll', handleScroll);
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+    };
+  }, []);
   return (
-    <nav>
+    <nav className={`${scrolled ? 'scrolled' : ''}`}>
       <div className="nav-container">
         <div className="nav-wrapper">
           <div className="nav-left-section">
