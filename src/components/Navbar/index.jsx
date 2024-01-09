@@ -4,8 +4,16 @@ import React, { useState, useEffect } from "react";
 import { Link } from "react-scroll";
 import { useNavigate } from "react-router-dom";
 import Hamburger from "../../assets/Icons/Hamburger.svg";
+import closeIcon from "../../assets/Icons/CloseIcon.svg";
+import TwitterIcon from "../../assets/Icons/TwitterIcon.svg";
+import LinkedInIcon from "../../assets/Icons/LinkedInIcon.svg";
+import FacebookIcon from "../../assets/Icons/FacebookIcon.svg";
+import GithubIcon from "../../assets/Icons/GithubIcon.svg";
+import HandsIcon from "../../assets/Icons/HandsIcon.svg";
+import DribbleIcon from "../../assets/Icons/DribbleIcon.svg";
 
 const Navbar = () => {
+  const [isSidenavOpen, setIsSidenavOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const navigate = useNavigate();
 
@@ -17,6 +25,12 @@ const Navbar = () => {
     window.addEventListener("scroll", handleScroll);
     return () => {
       window.removeEventListener("scroll", handleScroll);
+      import("bootstrap/dist/js/bootstrap.bundle.min.js")
+        .then((bootstrap) => {})
+        .catch((error) => {
+          console.error("Error loading Bootstrap:", error);
+          console.log("Error loading Bootstrap:", error);
+        });
     };
   }, []);
 
@@ -31,8 +45,22 @@ const Navbar = () => {
       case 3:
         navigate("/business");
         break;
+      case 4:
+        navigate("/terms");
+        break;
+      case 5:
+        navigate("/privacy");
+        break;
       default:
     }
+  };
+
+  const handleMain = () => {
+    setIsSidenavOpen(false);
+  };
+
+  const handleToggleSidenav = () => {
+    setIsSidenavOpen(!isSidenavOpen);
   };
 
   return (
@@ -62,7 +90,178 @@ const Navbar = () => {
             <button className="partner-login">Partner LogIn</button>
             <button className="download-btn">Download Nispand</button>
           </div>
-          <img className="hamburger" src={Hamburger} alt="Hamburger icon" />
+          <img
+            className="hamburger"
+            src={Hamburger}
+            alt="Hamburger icon"
+            onClick={handleToggleSidenav}
+          />
+          {isSidenavOpen && (
+            <div
+              className={`sidenav ${isSidenavOpen ? "open" : ""}`}
+              style={{ width: "100%" }}
+            >
+              <div className="d-flex">
+                <div className="close-btn">
+                  <img
+                    src={closeIcon}
+                    className="close-icon"
+                    onClick={handleToggleSidenav}
+                    alt="Close Icon"
+                  />
+                </div>
+                <img src={NispandLogo} className="brandLogo1 margin-67" alt="Nispand Logo" />
+              </div>
+              <div className="accordian-bg">
+                <div className="accordion" id="accordionExample">
+                  <div className="accordion-item">
+                    <h2 className="accordion-header" id="headingOne">
+                      <button
+                        className="accordion-button"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne"
+                        aria-expanded="true"
+                        aria-controls="collapseOne"
+                      >
+                        Company
+                      </button>
+                    </h2>
+                    <div
+                      id="collapseOne"
+                      className="accordion-collapse collapse show"
+                      aria-labelledby="headingOne"
+                      data-bs-parent="#accordionExample"
+                    >
+                      <div className="accordion-body">
+                        <p>
+                          <Link
+                            to="home"
+                            smooth={true}
+                            duration={500}
+                            onClick={handleMain}
+                          >
+                            Home
+                          </Link>
+                        </p>
+                        <p>
+                          <Link
+                            to="about"
+                            smooth={true}
+                            duration={500}
+                            onClick={() => {
+                              handleMain();
+                              handleNavigation(2);
+                            }}
+                          >
+                            About Us
+                          </Link>
+                        </p>
+                        <p>
+                          <Link
+                            to="Metadata"
+                            smooth={true}
+                            duration={500}
+                            onClick={() => {
+                              handleMain();
+                              handleNavigation(3);
+                            }}
+                          >
+                            Nispand Business
+                          </Link>
+                        </p>
+                        <p>
+                          <Link
+                            to="Analytics"
+                            smooth={true}
+                            duration={500}
+                            onClick={handleMain}
+                          >
+                            Contact
+                          </Link>
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="accordion-item">
+                    <h2 className="accordion-header" id="headingTwo">
+                      <button
+                        className="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseTwo"
+                        aria-expanded="false"
+                        aria-controls="collapseTwo"
+                      >
+                        Policies
+                      </button>
+                    </h2>
+                    <div
+                      id="collapseTwo"
+                      className="accordion-collapse collapse"
+                      aria-labelledby="headingTwo"
+                      data-bs-parent="#accordionExample"
+                    >
+                      <div className="accordion-body">
+                        <p>
+                          <Link
+                            onClick={() => {
+                              handleMain();
+                              handleNavigation(4);
+                            }}
+                          >
+                            Terms and Conditions
+                          </Link>
+                        </p>
+                        <p>
+                          <Link
+                            onClick={() => {
+                              handleMain();
+                              handleNavigation(5);
+                            }}
+                          >
+                            Privacy Policy
+                          </Link>
+                        </p>
+                        <p>
+                          <Link
+                            to="contact"
+                            smooth={true}
+                            duration={500}
+                            onClick={handleMain}
+                          >
+                            Terms of Use
+                          </Link>
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="accordian5">
+                  <div>
+                    <div className="call-us">
+                      <div className="call-us1">
+                        <div className="call-us2">We are social</div>
+                      </div>
+                      <div className="d-flex pt-16">
+                        <img src={TwitterIcon} alt="Twitter Icon" />
+                        <img src={LinkedInIcon} alt="LinkedIn Icon" />
+                        <img src={FacebookIcon} alt="Facebook Icon" />
+                        <img src={GithubIcon} alt="Github Icon" />
+                        <img src={HandsIcon} alt="Hands Icon" />
+                        <img src={DribbleIcon} alt="Dribble Icon" />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="copyright-content1 p-24">
+                  Copyright 2023 © NGStreams. All right reserved.
+                </div>
+              </div>
+            </div>
+          )}
         </div>
       </div>
     </nav>
