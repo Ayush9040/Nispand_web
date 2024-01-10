@@ -69,7 +69,7 @@ const Navbar = () => {
       <div className="nav-container">
         <div className="nav-wrapper">
           <div className="nav-left-section">
-            <div className="nispandLogo">
+            <div className="nispandLogo" onClick={() => handleNavigation(1)}>
               <img src={NispandLogo} alt="Nispand Logo" />
             </div>
             <div className="nav-items">
@@ -88,7 +88,7 @@ const Navbar = () => {
             </div>
           </div>
           <div className="nav-right-section">
-            <button className="partner-login">Partner LogIn</button>
+            <button className="partner-login">Partner Login</button>
             <button className="download-btn">Download Nispand</button>
           </div>
           <img
