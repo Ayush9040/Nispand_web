@@ -143,6 +143,11 @@
         display: flex;
         flex-direction: column;
         padding: 2.222vw 2.222vw 0;
+        background: white;
+        z-index: 4;
+        margin: 3px 3px 0;
+        border-top-left-radius: 16px;
+        border-top-right-radius: 16px;
         img {
           width: 1.667vw;
           height: 1.667vw;
@@ -182,6 +187,9 @@
         gap: 1.111vw;
         display: flex;
         flex-direction: column;
+        background: white;
+        z-index: 4;
+        margin: 0 3px;
         .content-item {
           display: flex;
           gap: 0.833vw;
@@ -204,6 +212,8 @@
         border-bottom-left-radius: 16px;
         border-bottom-right-radius: 16px;
         background: #f9fafb;
+        z-index: 4;
+        margin: 0 3px 3px;
         .btn {
           width: 22.222vw;
           height: 3.333vw;
