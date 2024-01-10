@@ -1,5 +1,4 @@
 import "./styles.scss";
-import NavbarComp from "../../components/Navbar";
 import FooterBottom from "../../components/Footer-section";
 
 const TermsCondition = () => {

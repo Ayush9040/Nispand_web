@@ -11,11 +11,10 @@ import logo2 from "../../assets/Icons/Logomark2.svg";
 import logo3 from "../../assets/Icons/Logomark3.svg";
 import logo4 from "../../assets/Icons/Logomark4.svg";
 import meditation from "../../assets/Images/nisBusi.png";
-import zap from '../../assets/Icons/zap.svg'
-import mail from '../../assets/Icons/mail.svg'
+import zap from "../../assets/Icons/zap.svg";
+import mail from "../../assets/Icons/mail.svg";
 
-import barChart from '../../assets/Icons/bar-chart-2.svg'
-
+import barChart from "../../assets/Icons/bar-chart-2.svg";
 
 const BusinessPage = () => {
   return (
@@ -99,37 +98,123 @@ const BusinessPage = () => {
               </div>
             </div>
             <div className="customer_div">
-
               <div className="cust_sec">
                 <div className="cust_img">
-                  <div className="cust_circle"><img src={mail} alt="" /></div>
-                
+                  <div className="cust_circle">
+                    <img src={mail} alt="" />
+                  </div>
                 </div>
-                
                 <div className="cust_heading">24 x 7 Customer Support</div>
-                <div className="cust_sub_heading">Round-the-Clock Assistance for Exceptional Customer Care</div>{" "}
+                <div className="cust_sub_heading">
+                  Round-the-Clock Assistance for Exceptional Customer Care
+                </div>{" "}
               </div>
               <div className="cust_sec">
-              <div className="cust_img">
+                <div className="cust_img">
                   <div className="cust_circle">
-                  <img src={zap} alt="" />
+                    <img src={zap} alt="" />
                   </div>
-                 
                 </div>
-                
                 <div className="cust_heading">Dependent Accounts </div>
-                <div className="cust_sub_heading">We provide complimentary dependent accounts to prioritise the well-being of your employees' families.</div>{" "}
+                <div className="cust_sub_heading">
+                  We provide complimentary dependent accounts to prioritise the
+                  well-being of your employees' families.
+                </div>{" "}
               </div>
               <div className="cust_sec">
-              <div className="cust_img">
+                <div className="cust_img">
                   <div className="cust_circle">
-                  <img src={barChart} alt="" />
+                    <img src={barChart} alt="" />
                   </div>
-                  
                 </div>
-                
-                <div className="cust_heading">Manage Your Team With Insights</div>
-                <div className="cust_sub_heading">Empower your organisation with actionable real time insights on your employee’s well-being</div>{" "}
+                <div className="cust_heading">
+                  Manage Your Team With Insights
+                </div>
+                <div className="cust_sub_heading">
+                  Empower your organisation with actionable real time insights
+                  on your employee’s well-being
+                </div>{" "}
+              </div>
+            </div>
+          </div>
+          <div className="join_div">
+            <div className="cust_img">
+              <div className="cust_circle">
+                <img src={zap} alt="" />
+              </div>
+            </div>
+            <div className="join_heading">Join the movement</div>
+            <div className="join_subheading">
+              Everything you need to convert, engage, and retain more users.
+            </div>
+            <div className="count_sec">
+              <div>
+                <div className="join_num">100+</div>
+                <div className="join_num_text">Companies</div>
+              </div>
+              <div>
+                <div className="join_num">40K</div>
+                <div className="join_num_text">Total Employee Count</div>
+              </div>
+              <div>
+                <div className="join_num">50K</div>
+                <div className="join_num_text">minutes of mindfulness </div>
+              </div>
+            </div>
+          </div>
+          <div className="journey_div">
+            <div>
+              <div className="jour_heading">
+                Start your 30-day journey with us
+              </div>
+              <div className="jour_subheading">
+                Join over 100+ organisations already empowering their teams with
+                Nispand.
+              </div>
+            </div>
+            <CommonBtn text="Get started" btnType="solid" isColor="#1C3879" />
+          </div>
+          <div className="pricing_div">
+            <div className="price">PRICING</div>
+            <div className="price_heading">Estimate your cost</div>
+            <div className="price_subheading">
+              These estimates are tentative to help you get an organisation
+              level budget.
+            </div>
+            <div className="price_num_sec">
+              <div className="price_amt">
+                <div className="amt_div">
+                  <div className="amt">₹1000</div>
+                  <div className="amt_text">Charges per month</div>
+                </div>
+                <div className="line"></div>
+                <div className="amt_div">
+                  <div className="amt">₹3,096.00</div>
+                  <div className="amt_text">Estimated monthly cost</div>
+                </div>
+              </div>
+              <div className="progress_bar"></div>
+              <div className="employee_count_div">
+                <div className="emp_count_pp">
+                  <div className="emp_num"></div>
+                  <div className="emp_charge"></div>
+                </div>
+                <div className="emp_count_pp">
+                  <div className="emp_num"></div>
+                  <div className="emp_charge"></div>
+                </div>
+                <div className="emp_count_pp">
+                  <div className="emp_num"></div>
+                  <div className="emp_charge"></div>
+                </div>
+                <div className="emp_count_pp">
+                  <div className="emp_num"></div>
+                  <div className="emp_charge"></div>
+                </div>
+                <div className="emp_count_pp">
+                  <div className="emp_num"></div>
+                  <div className="emp_charge"></div>
+                </div>
               </div>
             </div>
           </div>

@@ -1,26 +1,26 @@
 $destressColor: rgba(68, 187, 255, 0.6);
 
 .destress-sec {
-  height: 1030px;
+  height: 71.528vw;
   background-color: #18181b;
   .bg {
     background: url("../../assets/Icons/background.svg") no-repeat;
     background-size: cover;
-    height: 1030px;
+    height: 71.528vw;
     .destress-heading {
-      padding: 106px 112px 0;
+      padding: 7.361vw 7.778vw 0;
       align-items: center;
       display: flex;
       flex-direction: column;
       .main-head {
         color: white;
-        font-size: 42px;
+        font-size: 2.917vw;
         font-family: "Inter", sans-serif;
         font-weight: 700;
-        line-height: 48px;
+        line-height: 3.333vw;
         word-wrap: break-word;
         text-align: center;
-        padding: 20px;
+        padding: 1.389vw;
         .destress {
           color: #44bcff;
         }
@@ -45,54 +45,59 @@ $destressColor: rgba(68, 187, 255, 0.6);
         }
       }
       .para {
-        padding: 16px 191px 32px;
+        padding: 1.111vw 13.264vw 2.222vw;
         color: #8c8c8c;
-        font-size: 16px;
+        font-size: 1.111vw;
         font-family: "Inter", sans-serif;
         font-weight: 500;
-        line-height: 26px;
+        line-height: 1.806vw;
         word-wrap: break-word;
         text-align: center;
       }
       .explore-btn {
-        border-radius: 10px;
-        width: 197px;
-        height: 55px;
+        border-radius: 0.694vw;
+        width: 13.681vw;
+        height: 3.819vw;
         border: 1px solid white;
-        padding: 16px;
+        padding: 1.111vw;
         background-color: transparent;
         color: white;
-        font-size: 18px;
+        font-size: 1.25vw;
         font-family: "Plus Jakarta Sans", sans-serif;
         font-weight: 700;
-        line-height: 24px;
-        margin-bottom: 77px;
+        line-height: 1.667vw;
+        margin-bottom: 5.347vw;
       }
     }
     .shadow {
       position: relative;
-      width: 981px;
-      height: 574px;
+      width: 68.125vw;
+      height: 39.861vw;
       .business {
         position: relative;
         z-index: 2;
-        left: 263px;
-        height: 530px;
+        left: 18.264vw;
+        height: 36.806vw;
+      }
+      .business1 {
+        display: none;
       }
       .com {
         position: absolute;
         z-index: 4;
-        bottom: 195px;
-        margin-left: 2px;
+        bottom: 13.542vw;
+        margin-left: 0.139vw;
+        width: 26.389vw;
+        height: 19.792vw;
       }
     }
     .shadow::after {
       content: "";
       position: absolute;
-      left: 233px;
-      bottom: 43px;
-      width: 981px;
-      height: 574px;
+      left: 16.181vw;
+      bottom: 2.986vw;
+      width: 68.125vw;
+      height: 39.861vw;
       background: linear-gradient(
         90deg,
         rgba(68, 188, 255, 0.3) 0%,
@@ -104,6 +109,93 @@ $destressColor: rgba(68, 187, 255, 0.6);
       box-shadow: 0px 0px 70px rgba(0, 0, 0, 0.3);
       filter: blur(70px);
       z-index: 1;
+    }
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .destress-sec {
+    height: 224.533vw;
+    .bg {
+      .shadow {
+        .business {
+          display: none;
+        }
+        .business1 {
+          position: relative;
+          display: flex;
+          left: 0;
+          z-index: 2;
+          width: 91.467vw;
+          height: 73.4vw;
+          top: 9.333vw;
+          margin: 0 4.267vw;
+        }
+        .com {
+          display: none;
+        }
+      }
+      .shadow::after {
+        left: 0;
+        bottom: 0;
+        width: 100vw;
+        top: 15vw;
+        height: 80vw;
+      }
+      .destress-heading {
+        padding: 10.667vw 4.267vw 0;
+        .explore-btn {
+          border-radius: 2.667vw;
+          width: 52.533vw;
+          height: 14.667vw;
+          padding: 4.267vw;
+          font-size: 4.8vw;
+          line-height: 6.4vw;
+          margin-bottom: 6.4vw;
+        }
+        .para {
+          padding: 4.267vw 4.267vw 6.4vw;
+          font-size: 4.267vw;
+          line-height: 6.933vw;
+        }
+        .main-head {
+          font-size: 7.467vw;
+          line-height: normal;
+          padding: 0;
+          .destress {
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            background-image: linear-gradient(
+              45deg,
+              #44bcff,
+              #44b0ff,
+              #ff44ec,
+              #ff44ec,
+              #ff675e
+            );
+          }
+          .boost {
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            background-image: linear-gradient(
+              45deg,
+              #ff44ec,
+              #ff44ec,
+              #44bcff,
+              #44b0ff,
+              #ff675e
+            );
+          }
+          .focus {
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            background-image: linear-gradient(45deg, #44bcff, #ff44ec, #ff44ec);
+          }
+        }
+      }
     }
   }
 }
