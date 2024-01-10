@@ -16,6 +16,7 @@ const Navbar = () => {
   const [isSidenavOpen, setIsSidenavOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const navigate = useNavigate();
+  const currentYear = new Date().getFullYear();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -257,7 +258,7 @@ const Navbar = () => {
                 </div>
 
                 <div className="copyright-content1 p-24">
-                  Copyright 2023 © NGStreams. All right reserved.
+                © {currentYear} Nispand All rights reserved.
                 </div>
               </div>
             </div>
