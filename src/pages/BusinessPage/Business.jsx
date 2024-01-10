@@ -196,24 +196,24 @@ const BusinessPage = () => {
               <div className="progress_bar"></div>
               <div className="employee_count_div">
                 <div className="emp_count_pp">
-                  <div className="emp_num"></div>
-                  <div className="emp_charge"></div>
+                  <div className="emp_num">0-500</div>
+                  <div className="emp_charge">₹1.44/charge</div>
                 </div>
                 <div className="emp_count_pp">
-                  <div className="emp_num"></div>
-                  <div className="emp_charge"></div>
+                  <div className="emp_num">501-1000</div>
+                  <div className="emp_charge">₹1.44/charge ₹1800 infrastructure fee</div>
                 </div>
                 <div className="emp_count_pp">
-                  <div className="emp_num"></div>
-                  <div className="emp_charge"></div>
+                  <div className="emp_num">1001-10000</div>
+                  <div className="emp_charge">₹1.44/charge</div>
                 </div>
                 <div className="emp_count_pp">
-                  <div className="emp_num"></div>
-                  <div className="emp_charge"></div>
+                  <div className="emp_num">10001-100000</div>
+                  <div className="emp_charge">₹1.44/charge</div>
                 </div>
                 <div className="emp_count_pp">
-                  <div className="emp_num"></div>
-                  <div className="emp_charge"></div>
+                  <div className="emp_num">100001-10000000</div>
+                  <div className="emp_charge">₹1.44/charge</div>
                 </div>
               </div>
             </div>
