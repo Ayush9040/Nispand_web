@@ -13,8 +13,9 @@ import logo4 from "../../assets/Icons/Logomark4.svg";
 import meditation from "../../assets/Images/nisBusi.png";
 import zap from "../../assets/Icons/zap.svg";
 import mail from "../../assets/Icons/mail.svg";
-
+import AvatarImage from "../../assets/Icons/AvatarImage.svg"
 import barChart from "../../assets/Icons/bar-chart-2.svg";
+import FooterSection from "../../components/Footer-section";
 
 const BusinessPage = () => {
   return (
@@ -46,12 +47,19 @@ const BusinessPage = () => {
               isColor="#1C3879"
             />
           </div>
+          <div className="busi_btn_div_2">
+            <CommonBtn
+              btnType="solid"
+              text="Sign up"
+              padding="16px 295px"
+              isColor="#1C3879"
+            />
+          </div>
           <div className="busi_img_sec">
             <div className="busi_img">
               <img src={businessImg} alt="businessImg" />
             </div>
-          </div>
-          <div className="logo_div">
+            <div className="logo_div">
             <div className="company">Join 4,000+ companies already growing</div>
             <div className="logo_sec">
               <div className="logo_text_div">
@@ -76,7 +84,10 @@ const BusinessPage = () => {
               </div>
             </div>
           </div>
+          </div>
+
           <div className="meditation_div">
+         
             <div className="medi_heading">
               Harnessing the Power of Meditation and Fitness
             </div>
@@ -201,7 +212,9 @@ const BusinessPage = () => {
                 </div>
                 <div className="emp_count_pp">
                   <div className="emp_num">501-1000</div>
-                  <div className="emp_charge">₹1.44/charge ₹1800 infrastructure fee</div>
+                  <div className="emp_charge">
+                    ₹1.44/charge <br /> ₹1800 infrastructure fee
+                  </div>
                 </div>
                 <div className="emp_count_pp">
                   <div className="emp_num">1001-10000</div>
@@ -215,9 +228,27 @@ const BusinessPage = () => {
                   <div className="emp_num">100001-10000000</div>
                   <div className="emp_charge">₹1.44/charge</div>
                 </div>
-              </div>
+              </div>             
             </div>
+              <div className="custom">Custom pricing is available for companies with large payments volume, high value transactions, or unique<br/> business models. Contact our <span>corporate team</span> to learn more.</div>
           </div>
+          <div className="ask-ques">
+                <div className="container">
+                  <img src={AvatarImage} alt="Avatar"></img>
+                  <div>
+                    <div className="heading">Still have questions?</div>
+                    <div className="sub-heading">
+                      Can’t find the answer you’re looking for? Please email to
+                      our support staff
+                    </div>
+                  </div>
+                  <button className="ques-btn">Get in touch</button>
+                </div>
+              </div>
+              <div className="foot_er">
+              <FooterSection/>
+              </div>
+              
         </section>
       </div>
     </>

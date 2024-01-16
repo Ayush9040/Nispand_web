@@ -1,11 +1,12 @@
 .business_page {
   padding-top: 10rem;
+  overflow: hidden;
 
   .business_welcome {
     display: flex;
     flex-direction: column;
     align-items: center;
-    align-self: stretch;
+    // align-self: stretch;
 
     .cust_img {
       .cust_circle {
@@ -57,15 +58,55 @@
       justify-content: center;
       margin-top: 48px;
     }
+    .busi_btn_div_2{
+      display: none;
+    }
 
     .busi_img_sec {
       margin-top: 68px;
       position: relative;
-      width: 1400px;
+      width: 73%;
       display: flex;
       justify-content: center;
       flex-direction: column;
-
+      .logo_div {
+        height: 350px;
+        width: 120%;
+        position: absolute;
+        z-index: 8;
+        right: -10%;
+        // left: 0%;
+        top:56%;
+        background-color: white;
+        .logo_sec {
+          display: flex;
+          justify-content: space-evenly;
+          margin-top: 2rem;
+  
+          .logo_text_div {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+  
+            .logo_text {
+              font-weight: 700;
+              font-size: 1.5rem;
+            }
+          }
+        }
+  
+        .company {
+          color: var(--Gray-500, #667085);
+          text-align: center;
+          font-family: "Inter", sans-serif;
+          font-size: 16px;
+          font-style: normal;
+          font-weight: 500;
+          line-height: 24px;
+          /* 150% */
+          margin-top: 8rem;
+        }
+      }
       .busi_img {
         border: solid black;
         border-width: 20px 12px;
@@ -85,8 +126,8 @@
     .busi_img_sec:after {
       content: "";
       position: absolute;
-      width: 1400px;
-      height: 700px;
+      width: 105%;
+      height: 720px;
       background: linear-gradient(
         90deg,
         rgba(68, 188, 255, 0.3) -0.55%,
@@ -101,43 +142,7 @@
       bottom: 40%;
     }
 
-    .logo_div {
-      height: 280px;
-      width: 100%;
-      position: absolute;
-      z-index: 4;
-      top: 140%;
-      background-color: white;
 
-      .logo_sec {
-        display: flex;
-        justify-content: space-evenly;
-        margin-top: 2rem;
-
-        .logo_text_div {
-          display: flex;
-          align-items: center;
-          gap: 1rem;
-
-          .logo_text {
-            font-weight: 700;
-            font-size: 1.5rem;
-          }
-        }
-      }
-
-      .company {
-        color: var(--Gray-500, #667085);
-        text-align: center;
-        font-family: "Inter", sans-serif;
-        font-size: 16px;
-        font-style: normal;
-        font-weight: 500;
-        line-height: 24px;
-        /* 150% */
-        margin-top: 8rem;
-      }
-    }
 
     .meditation_div {
       background: var(--Black-5, #0d0d0d);
@@ -151,6 +156,7 @@
       gap: 1rem;
       min-height: 100%;
       height: 100%;
+
 
       .medi_heading {
         color: var(--base-white, #fff);
@@ -344,33 +350,34 @@
       flex-direction: column;
       align-items: center;
       gap: 48px;
+      padding-top: 40px;
       // background: var(--Light-Color-Background-02, #fbfbfb);
-      background: rgb(143, 219, 219);
+      // background: rgb(143, 219, 219);
       .price {
         color: var(--Primary-Blue-Blue40, #5a80d8);
         text-align: center;
-        font-family: Inter;
+        font-family: "Inter", sans-serif;
         font-size: 16px;
         font-style: normal;
         font-weight: 600;
-        line-height: 24px; /* 150% */
+        line-height: 4px;
         letter-spacing: 3.2px;
         text-transform: uppercase;
       }
       .price_heading {
         color: var(--Gray-900, #101828);
         text-align: center;
-        font-family: Inter;
+        font-family: "Inter", sans-serif;
         font-size: 36px;
         font-style: normal;
         font-weight: 600;
-        line-height: 44px; /* 122.222% */
+        line-height: 4px;
         letter-spacing: -0.72px;
       }
       .price_subheading {
         color: var(--Gray-500, #667085);
         text-align: center;
-        font-family: Inter;
+        font-family: "Inter", sans-serif;
         font-size: 20px;
         font-style: normal;
         font-weight: 400;
@@ -387,11 +394,11 @@
         background: #fff;
         box-shadow: 0px 18px 36px -18px rgba(0, 0, 0, 0.3),
           0px 30px 60px -12px rgba(50, 50, 93, 0.25);
-          .progress_bar{
-            width: 70%;
-            height: 5px;
-            background: rgb(143, 219, 219);
-          }
+        .progress_bar {
+          width: 70%;
+          height: 5px;
+          background: rgb(143, 219, 219);
+        }
         .price_amt {
           display: flex;
           // width: 966px;
@@ -433,10 +440,539 @@
             flex-shrink: 0;
             background: #c4ccd8;
           }
-          
+        }
+        .employee_count_div {
+          display: flex;
+          gap: 80px;
+          padding: 30px;
+          color: #abb5c5;
+          text-align: center;
+          font-family: Inter;
+          font-size: 15px;
+          font-style: normal;
+          font-weight: 300;
+          line-height: normal;
+          letter-spacing: 0.2px;
         }
       }
-      
+      .custom {
+        color: #425466;
+        font-family: "Helvetica Neue", sans-serif;
+        font-size: 15px;
+        // font-style: normal;
+        font-weight: 100;
+        line-height: 24px; /* 160% */
+        letter-spacing: 0.2px;
+        text-align: left;
+        width: 70%;
+        span {
+          color: #96f;
+          font-family: "Helvetica Neue", sans-serif;
+          font-size: 15px;
+          // font-style: normal;
+          font-weight: 500;
+          line-height: 24px;
+          letter-spacing: 0.2px;
+        }
+      }
+    }
+    .ask-ques {
+      margin: 4.444vw 7.778vw 0 7.778vw;
+      .container {
+        padding: 6.222vw;
+        // background-color: #eaeffa;
+        background: var(--Gray-50, #f9fafb);
+        border-radius: 4.267vw;
+        gap: 2.222vw;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        width: 84.444vw;
+        img {
+          width: 8.333vw;
+          height: 3.194vw;
+        }
+        .heading {
+          color: #101828;
+          font-size: 1.389vw;
+          font-family: "Inter", sans-serif;
+          font-weight: 500;
+          line-height: 2.083vw;
+          word-wrap: break-word;
+        }
+        .sub-heading {
+          color: #667085;
+          font-size: 1.25vw;
+          font-family: "Inter", sans-serif;
+          font-weight: 400;
+          line-height: 1.944vw;
+          word-wrap: break-word;
+        }
+      }
+      .ques-btn {
+        width: 9.028vw;
+        height: 3.056vw;
+        border: 1px solid #1c3879;
+        border-radius: 8px;
+        background-color: #1c3879;
+        color: white;
+        font-size: 1.111vw;
+        font-weight: 600;
+        font-family: "Inter", sans-serif;
+        line-height: 1.667vw;
+        padding: 0.694vw 0.833vw;
+      }
     }
   }
 }
+@media (max-width: 1740px){
+  .business_page{
+    .business_welcome{
+      .busi_img_sec{
+        .logo_div{
+          width: 130%;
+          right: -18%;
+          // background-color: #c4ccd8;
+        }
+      }
+      .busi_img_sec:after{
+        width: 110%;
+      }
+    }
+  }
+}
+@media (max-width: 1640px){
+  .business_page{
+    .business_welcome{
+      .busi_img_sec{
+        margin-right: 8%;
+        .logo_div{
+          width: 130%;
+          right: -18%;
+          // background-color: #c4ccd8;
+        }
+      }
+      .busi_img_sec:after{
+        width: 115%;
+      }
+    }
+  }
+}
+@media (max-width: 1440px) {
+  .business_page{
+    .business_welcome{
+      .busi_img_sec{
+        margin-right: 20%;
+        .logo_div{
+          width: 143%;
+          left:-5% ;
+          
+        }
+      }
+      .busi_img_sec:after{
+        width: 129%;
+      }
+
+    
+      .ask-ques{
+        .container{
+          // width: 100%;
+          padding: 5%;
+          border-radius: 25px;
+        }
+      }
+      .foot_er{
+        margin-top: 6%;
+      }
+    }
+  }
+}
+@media (max-width: 1366px){
+  .business_page{
+    .business_welcome{
+      .busi_img_sec{
+        // width: 95%;
+        .busi_img{
+          width: 112%;
+          img{
+            width: 100%;
+          }
+        }
+
+        .logo_div{
+          width: 143%;
+          left:-8% ; 
+          height: 300px;
+        }
+      }
+      .busi_img_sec:after{
+        width: 130%;
+        height: 60%;
+      }
+      
+      .ask-ques{
+        .container{
+          // width: 100%;
+          padding: 5%;
+          border-radius: 25px;
+        }
+      }
+      .foot_er{
+        margin-top: 6%;
+      }
+    }
+  }
+}
+@media (max-width: 1124px){
+  .business_page{
+    .business_welcome{
+      .busi_img_sec{
+        width: 1000px;
+        
+        .busi_img {
+          width: 1000px;
+          left: 0%;
+          img {
+            width: 979px;
+          }
+        }
+      }
+      .busi_img_sec:after {
+        content: "";
+        width: 1100px;
+        height: 550px;
+        
+      }
+      .logo_div{
+        top: 119%;
+        height: 240px;
+        width: 95%;
+        .logo_sec {
+          margin-top: 1rem;
+  
+          .logo_text_div {
+            display: flex;
+            align-items: center;
+            gap: 0rem;
+  
+            .logo_text {
+              font-weight: 700;
+              font-size: 0.5rem;
+              margin-right: 10%;
+            }
+          }
+        }
+        .company {
+          color: var(--Gray-500, #667085);
+          text-align: center;
+          font-family: "Inter", sans-serif;
+          font-size: 16px;
+          font-style: normal;
+          font-weight: 500;
+          line-height: 24px;
+          
+          margin-top: 8rem;
+        }
+      }
+      .ask-ques{
+        .container{
+          // width: 100%;
+          padding: 5%;
+          border-radius: 25px;
+        }
+      }
+      .foot_er{
+        margin-top: 6%;
+      }
+    }
+  }
+}
+
+@media (max-width:768px){
+  
+  .business_page{
+    .business_welcome{
+      
+      .busi_img_sec{
+        width: 700px;
+        .busi_img {
+          width: 700px;
+          left: 0%;
+          img {
+            width: 675px;
+          }
+        }
+      }
+      .busi_img_sec:after {
+        content: "";
+        width: 690px;
+        height: 390px;
+      }
+      
+      .meditation_div {
+        // .logo_div{
+        //   top: 112%;
+        //   height: 130px;
+        //   width: 95%;
+        //   .logo_sec {
+        //     margin-top: 0.6rem;
+    
+        //     .logo_text_div {
+        //       display: flex;
+        //       align-items: center;
+        //       gap: 0rem;
+        //       img{
+        //         width: 35px;
+        //         height: 35px;
+        //       }
+    
+        //       .logo_text {
+        //         font-weight: 700;
+        //         font-size: 0.9rem;
+        //         margin-right: 10%;
+        //       }
+        //     }
+        //   }
+        //   .company {
+           
+        //     font-size: 14px;
+        //     font-style: normal;
+        //     font-weight: 500;
+        //     line-height: 15px;
+        //     /* 150% */
+        //     margin-top: 2rem;
+        //   }
+        // }
+        .medi_heading {
+          color: var(--base-white, #fff);
+          text-align: center;
+          font-family: "Inter", sans-serif;
+          font-size: 30px;
+          font-style: normal;
+          font-weight: 700;
+          line-height: 48px;
+          margin-top: 2rem;
+        }
+  
+        .medi_sub_heading {
+          font-size: 18px;
+          font-weight: 500;
+          line-height: 26px;
+          width: 80%;
+          margin-bottom: 1.5rem;
+        }
+  
+        .medi_img_sec {
+          // margin-top:3.5rem;
+          position: relative;
+          // width: 1400px;
+          height: 700px;
+          display: flex;
+          justify-content: center;
+          flex-direction: column;
+          z-index: 3;
+  
+          .medi_img {
+            z-index: 2;
+            position: relative;
+  
+            img {
+              height: 500px;
+              width: 700px;
+            }
+          }
+        }
+  
+        .medi_img_sec:after {
+          width: 780px;
+          height: 580px;
+        }
+  
+        .customer_div {
+          width: 80%;
+          
+
+          // margin: 3rem 0 7rem 0;
+  
+          .cust_sec {
+            text-align: center;
+            height: 245px;
+  
+            .cust_heading {
+              font-size: 18px;
+              .cust_sub_heading {
+                font-size: 8px;
+              }
+            }
+          }
+        }
+      }
+      .pricing_div {
+        display: flex;
+        width: 100%;
+        height: 648px;
+        flex-direction: column;
+        align-items: center;
+        gap: 48px;
+        padding-top: 40px;
+        // background: var(--Light-Color-Background-02, #fbfbfb);
+        // background: rgb(143, 219, 219);
+        .price {
+          color: var(--Primary-Blue-Blue40, #5a80d8);
+          text-align: center;
+          font-family: "Inter", sans-serif;
+          font-size: 16px;
+          font-style: normal;
+          font-weight: 600;
+          line-height: 4px;
+          letter-spacing: 3.2px;
+          text-transform: uppercase;
+        }
+        .price_heading {
+          color: var(--Gray-900, #101828);
+          text-align: center;
+          font-family: "Inter", sans-serif;
+          font-size: 36px;
+          font-style: normal;
+          font-weight: 600;
+          line-height: 4px;
+          letter-spacing: -0.72px;
+        }
+        .price_subheading {
+          color: var(--Gray-500, #667085);
+          text-align: center;
+          font-family: "Inter", sans-serif;
+          font-size: 20px;
+          font-style: normal;
+          font-weight: 400;
+          line-height: 30px; /* 150% */
+        }
+        .price_num_sec {
+          width: 70%;
+          height: 50%;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          flex-direction: column;
+          border-radius: 8px;
+          background: #fff;
+          box-shadow: 0px 18px 36px -18px rgba(0, 0, 0, 0.3),
+            0px 30px 60px -12px rgba(50, 50, 93, 0.25);
+          .progress_bar {
+            width: 70%;
+            height: 5px;
+            background: rgb(143, 219, 219);
+          }
+          .price_amt {
+            display: flex;
+            // width: 966px;
+            padding: 0px 248.23px 0px 248.22px;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 78px;
+            margin: 2.5rem;
+            .amt_div {
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              gap: 12px;
+              .amt {
+                font-size: 22px;
+              }
+              .amt_text {
+                font-size: 10px;
+              }
+            }
+  
+            .line {
+              width: 1px;
+              height: 66px;
+              flex-shrink: 0;
+              background: #c4ccd8;
+            }
+          }
+          .employee_count_div {
+            gap: 20px;
+            font-size: 9px;
+            
+          }
+        }
+        .custom {
+          color: #425466;
+          font-family: "Helvetica Neue", sans-serif;
+          font-size: 10px;
+          // font-style: normal;
+          font-weight: 100;
+          line-height: 24px; /* 160% */
+          letter-spacing: 0.2px;
+          text-align: left;
+          width: 70%;
+          span {
+            color: #96f;
+            font-family: "Helvetica Neue", sans-serif;
+            font-size: 10px;
+            // font-style: normal;
+            font-weight: 500;
+            line-height: 24px;
+            letter-spacing: 0.2px;
+          }
+        }
+      }
+      .ask-ques {
+        margin: 4.444vw 7.778vw 0 7.778vw;
+        .container {
+          padding: 6.222vw;
+          // background-color: #eaeffa;
+          background: var(--Gray-50, #f9fafb);
+          border-radius: 4.267vw;
+          gap: 2.222vw;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          text-align: center;
+          width: 84.444vw;
+          img {
+            width: 8.333vw;
+            height: 3.194vw;
+          }
+          .heading {
+            color: #101828;
+            font-size: 1.389vw;
+            font-family: "Inter", sans-serif;
+            font-weight: 500;
+            line-height: 2.083vw;
+            word-wrap: break-word;
+          }
+          .sub-heading {
+            color: #667085;
+            font-size: 1.25vw;
+            font-family: "Inter", sans-serif;
+            font-weight: 400;
+            line-height: 1.944vw;
+            word-wrap: break-word;
+          }
+        }
+        .ques-btn {
+          width: 9.028vw;
+          height: 3.056vw;
+          border: 1px solid #1c3879;
+          border-radius: 8px;
+          background-color: #1c3879;
+          color: white;
+          font-size: 1.111vw;
+          font-weight: 600;
+          font-family: "Inter", sans-serif;
+          line-height: 1.667vw;
+          padding: 0.694vw 0.833vw;
+        }
+      }
+      .foot_er{
+        margin-top: 6%;
+      }
+    }
+  }
+}
+
