@@ -21,7 +21,9 @@ const DestressSection = () => {
             productivity, well-being, and collaboration within your business
             environment.
           </div>
+          <a href="https://business.nispand.com/auth/login" target="_blank">
           <button className="explore-btn">Explore More</button>
+          </a>
         </div>
         <div className="shadow">
           <img className="business" src={BusinessApp} alt="Business App" />

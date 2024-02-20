@@ -6,7 +6,7 @@ import mobHeroScreen from "../../assets/Icons/mob-heroScreen.svg";
 
 const HeroSection = () => {
   return (
-    <div className="lines">
+    <div className="lines" id="home">
       <div className="hero-section">
         <div className="hero-sec-left">
           <div className="hero-head">Welcome to Nispand</div>
