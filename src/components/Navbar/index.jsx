@@ -1,8 +1,8 @@
+import { useNavigate } from "react-router-dom";
 import NispandLogo from "../../assets/Images/NispandLogo.png";
 import "./styles.scss";
 import React, { useState, useEffect } from "react";
 import { Link } from "react-scroll";
-import { useNavigate } from "react-router-dom";
 import Hamburger from "../../assets/Icons/Hamburger.svg";
 import closeIcon from "../../assets/Icons/CloseIcon.svg";
 import TwitterIcon from "../../assets/Icons/TwitterIcon.svg";
@@ -69,8 +69,10 @@ const Navbar = () => {
       <div className="nav-container">
         <div className="nav-wrapper">
           <div className="nav-left-section">
-            <div className="nispandLogo" onClick={() => handleNavigation(1)}>
-              <img src={NispandLogo} alt="Nispand Logo" />
+
+            <div className="nispandLogo">
+              <img src={NispandLogo} alt="Nispand Logo" onClick={() => handleNavigation(1)} />
+
             </div>
             <div className="nav-items">
               <div className="nav-item" onClick={() => handleNavigation(1)}>

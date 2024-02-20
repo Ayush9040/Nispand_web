@@ -17,7 +17,7 @@ function Home() {
       <PricingSection />
       <QuoteSection />
       <FAQSection />
-      <FooterSection />
+      {/* <FooterSection /> */}
     </>
   );
 }
