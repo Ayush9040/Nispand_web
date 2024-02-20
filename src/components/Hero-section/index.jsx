@@ -27,7 +27,7 @@ const HeroSection = () => {
             <button>Try for Free</button>
           </div>
         </div>
-        <img src={mobHeroScreen} alt="Mobile Hero Screen" />
+        <img className="mobHeroScreen" src={mobHeroScreen} alt="Mobile Hero Screen" />
         <div className="hero-sec-right">
           <div
             className="shadow"

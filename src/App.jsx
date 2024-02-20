@@ -7,6 +7,8 @@ import BusinessPage from "./pages/BusinessPage/Business";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import Terms from "./pages/TermsOfService";
 import Navbar from "./components/Navbar/index";
+import { Footer } from "antd/es/layout/layout";
+import FooterSection from "./components/Footer-section";
 
 function App() {
   return (
@@ -19,6 +21,7 @@ function App() {
         <Route path="/privacy" element={<PrivacyPolicy />} />
         <Route path="/terms" element={<Terms />} />
       </Routes>
+      <FooterSection />
     </Router>
   );
 }

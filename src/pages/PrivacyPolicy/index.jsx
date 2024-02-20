@@ -1,5 +1,5 @@
 import "./styles.scss";
-import Footer from "../../components/Footer-section";
+// import Footer from "../../components/Footer-section";
 import "bootstrap/dist/css/bootstrap.min.css";
 
 const PrivacyPolicy = () => {
@@ -272,7 +272,7 @@ const PrivacyPolicy = () => {
         </div>
       </div>
       {/* </div> */}
-      <Footer />
+      {/* <Footer /> */}
     </>
   );
 };
