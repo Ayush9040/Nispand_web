@@ -1412,7 +1412,7 @@
         }
 
         .price_heading {
-          font-size: 36px;
+          font-size: 30px;
           line-height: 4px;
           letter-spacing: -0.72px;
         }
@@ -1420,19 +1420,15 @@
         .price_subheading {
           font-size: 14px;
           line-height: 20px;
+          width: 50%;
         }
 
         .price_num_sec {
           width: 80%;
-          height: 50%;
+          height: 73%;
           display: flex;
           justify-content: center;
           align-items: center;
-          flex-direction: column;
-          border-radius: 8px;
-          background: #fff;
-          box-shadow: 0px 18px 36px -18px rgba(0, 0, 0, 0.3),
-            0px 30px 60px -12px rgba(50, 50, 93, 0.25);
 
           .progress_bar {
             width: 80%;
@@ -1444,12 +1440,8 @@
 
           .price_amt {
             display: flex;
-            // width: 966px;
-            padding: 0px 248.23px 0px 248.22px;
-            justify-content: center;
-            align-items: flex-start;
-            gap: 78px;
-            margin: 2.5rem;
+            gap: 20px;
+            margin: 1.5rem;
 
             .amt_div {
               display: flex;
@@ -1477,7 +1469,7 @@
           .employee_count_div {
             gap: 20px;
             font-size: 9px;
-
+            flex-direction: column;
           }
         }
 
