@@ -11,6 +11,7 @@ import logo1 from "../../assets/Icons/Logomark1.svg";
 import logo2 from "../../assets/Icons/Logomark2.svg";
 import logo3 from "../../assets/Icons/Logomark3.svg";
 import logo4 from "../../assets/Icons/Logomark4.svg";
+import logo5 from "../../assets/Icons/Logomark5.svg";
 import meditation from "../../assets/Images/nisBusi.png";
 import zap from "../../assets/Icons/zap.svg";
 import mail from "../../assets/Icons/mail.svg";
@@ -197,6 +198,10 @@ const BusinessPage = () => {
                   <img src={logo4} alt="logo4" />
                   <div className="logo_text">Quotient</div>
                 </div>
+                <div className="logo_text_div">
+                  <img src={logo5} alt="logo5" />
+                  <div className="logo_text">Hourglass</div>
+                </div>
               </div>
             </div>
           </div>
@@ -302,7 +307,7 @@ const BusinessPage = () => {
             <CommonBtn text="Get started" btnType="solid" isColor="#1C3879"   />
             </div>
             <div className="btn-holderMob">
-            <CommonBtnMob text="Get started" btnType="solid" isColor="#1C3879"  />
+            <CommonBtnMob text="Get started" btnType="solid" isColor="#1C3879" padding="18px 158px"  />
 
             </div>
           </div>

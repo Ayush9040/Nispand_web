@@ -559,10 +559,11 @@
   }
 }
 
-@media (max-width: 1740px) {
+@media (max-width: 1728px) {
   .business_page {
     .business_welcome {
       .busi_img_sec {
+        width: 80%;
         .logo_div {
           width: 130%;
           right: -18%;
@@ -1256,22 +1257,24 @@
         }
 
         .logo_div {
-          height: 127px;
+          height: 180px;
           width: 144%;
           position: absolute;
           z-index: 8;
           right: -10%;
           // left: 0%;
-          top: 58%;
+          top: 65%;
           background-color: white;
 
           .logo_sec {
-            display: flex;
-            justify-content: space-evenly;
-            margin-top: 2rem;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+      gap: 10px; 
+      margin: 2rem;
+      margin-left: 8rem;
 
             .logo_text_div {
-              gap: 0rem;
+              gap: 1rem;
 
               img {
                 height: 2rem;
@@ -1299,6 +1302,7 @@
       }
 
       .meditation_div {
+        margin-top: 0;
         .medi_heading {
           font-size: 16px;
           font-weight: 700;
@@ -1372,6 +1376,11 @@
         }
         .btn-holder{
           display: none;
+        }
+
+        .btn-holderMob{
+          display: block;
+          margin-top: 1rem;
         }
       }
 
