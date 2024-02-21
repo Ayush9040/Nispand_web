@@ -7,7 +7,7 @@ import BusinessPage from "./pages/BusinessPage/Business";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import Terms from "./pages/TermsOfService";
 import Navbar from "./components/Navbar/index";
-import { Footer } from "antd/es/layout/layout";
+import ContactUs from "./pages/ContactUs";
 import FooterSection from "./components/Footer-section";
 
 function App() {
@@ -18,8 +18,10 @@ function App() {
         <Route path="/about" element={<About />} />
         <Route path="/business" element={<BusinessPage />} />
         <Route path="/" element={<Home />} />
+        <Route path="/home" element={<Home />} />
         <Route path="/privacy" element={<PrivacyPolicy />} />
         <Route path="/terms" element={<Terms />} />
+        <Route path="/contact" element={<ContactUs />} />
       </Routes>
       <FooterSection />
     </Router>
