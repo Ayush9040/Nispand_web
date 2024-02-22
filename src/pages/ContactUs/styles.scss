@@ -79,6 +79,11 @@
       .name::placeholder {
         color: #d0d5dd;
       }
+      input[type="number"]::-webkit-inner-spin-button,
+      input[type="number"]::-webkit-outer-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+      }
       .email {
         width: 33.333vw;
       }
