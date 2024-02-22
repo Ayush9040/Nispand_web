@@ -9,6 +9,7 @@ import Terms from "./pages/TermsOfService";
 import Navbar from "./components/Navbar/index";
 import { Footer } from "antd/es/layout/layout";
 import FooterSection from "./components/Footer-section";
+import Blog from './pages/Blog'
 
 function App() {
   return (
@@ -20,6 +21,7 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/privacy" element={<PrivacyPolicy />} />
         <Route path="/terms" element={<Terms />} />
+        <Route path="/blog" element={<Blog />} />
       </Routes>
       <FooterSection />
     </Router>
