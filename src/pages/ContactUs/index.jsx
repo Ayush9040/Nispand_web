@@ -1,28 +1,35 @@
 import "./styles.scss";
 import { useState } from "react";
-
 const ContactUs = () => {
-  const [firstname, setFirstName] = useState("");
-  const [lastname, setLastName] = useState("");
-  const [email, setEmail] = useState("");
-  const [phone, setPhone] = useState("");
-  const [textArea, setTextArea] = useState("");
-
-  const handleSubmit = async (e) => {
-    // e.preventDefault();
-    if (
-      firstname === "" ||
-      lastname === "" ||
-      email === "" ||
-      phone === "" ||
-      textArea === ""
-    ) {
+  const [formData, setFormData] = useState({
+    firstname: "",
+    lastname: "",
+    email: "",
+    phone: "",
+    textArea: "",
+  });
+  const handleChange = (e) => {
+    const { name, value } = e.target;
+    setFormData((prevData) => ({
+      ...prevData,
+      [name]: value,
+    }));
+  };
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    if (Object.values(formData).some((value) => value === "")) {
       alert("Please enter all details.");
       return;
     }
-    console.log(firstname + lastname + email + phone + textArea);
+    console.log(formData);
+    setFormData({
+      firstname: "",
+      lastname: "",
+      email: "",
+      phone: "",
+      textArea: "",
+    });
   };
-
   return (
     <div className="wrapper">
       <div className="text-container">
@@ -41,8 +48,9 @@ const ContactUs = () => {
             type="text"
             placeholder="First Name"
             className="name"
-            value={firstname}
-            onChange={(e) => setFirstName(e.target.value)}
+            name="firstname"
+            value={formData.firstname}
+            onChange={handleChange}
             required
           />
         </p>
@@ -50,10 +58,11 @@ const ContactUs = () => {
           Last name
           <input
             type="text"
+            name="lastname"
             placeholder="Last Name"
             className="name"
-            value={lastname}
-            onChange={(e) => setLastName(e.target.value)}
+            value={formData.lastname}
+            onChange={handleChange}
             required
           />
         </p>
@@ -61,21 +70,23 @@ const ContactUs = () => {
           Email
           <input
             type="email"
+            name="email"
             placeholder="Enter your Email"
             className="name email"
+            value={formData.email}
+            onChange={handleChange}
             required
-            value={email}
-            onChange={(e) => setEmail(e.target.value)}
           />
         </p>
         <p className="phone-container email-container name-container">
           Phone number
           <input
             type="number"
+            name="phone"
             placeholder="Enter your Phone number"
             className="name email"
-            value={phone}
-            onChange={(e) => setPhone(e.target.value)}
+            value={formData.phone}
+            onChange={handleChange}
             required
           />
         </p>
@@ -83,9 +94,10 @@ const ContactUs = () => {
           Message
           <textarea
             type="text"
+            name="textArea"
             className="name email area"
-            value={textArea}
-            onChange={(e) => setTextArea(e.target.value)}
+            value={formData.textArea}
+            onChange={handleChange}
             required
           ></textarea>
         </p>
@@ -96,5 +108,4 @@ const ContactUs = () => {
     </div>
   );
 };
-
 export default ContactUs;
