@@ -32,6 +32,10 @@ const FooterSection = () => {
         navigate("/terms");
         window.scrollTo(0, 0);
         break;
+      case 5:
+        navigate("/contact");
+        window.scrollTo(0, 0);
+        break;
       default:
     }
   };
@@ -62,7 +66,9 @@ const FooterSection = () => {
             <div className="sub-head" onClick={() => handleNavigation(2)}>
               Nispand Business
             </div>
-            <div className="sub-head">Contact</div>
+            <div className="sub-head" onClick={() => handleNavigation(5)}>
+            Contact
+            </div>
           </div>
           <div className="headings">
             <div className="head">POLICIES</div>
