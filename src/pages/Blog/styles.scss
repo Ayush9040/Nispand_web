@@ -1,6 +1,52 @@
 .blog-wrapper{
+    padding-top: 5rem;
     img{
         width: 100%;
         margin-top: 5rem;
+    }
+    .head-container{
+        background-image: url('../../assets/Icons/BlogImage.svg');
+        align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 360px;
+    gap: 4px;
+        .main-head{
+            font-family: "Inter",sans-serif;
+font-size: 48px;
+font-weight: 600;
+line-height: 58px;
+text-align: left;
+color: #FFFFFF;
+        }
+        .sub-head{
+            font-family: "Inter",sans-serif;
+font-size: 26px;
+font-weight: 600;
+line-height: 31px;
+text-align: left;
+color: #FFFFFF;
+        }
+    }
+    .posts-sec{
+        margin: 6rem 158px;
+        gap: 16px;
+        display: flex;
+        flex-direction: column;
+        .heading{
+            font-family: "Inter",sans-serif;
+font-size: 40px;
+font-weight: 600;
+line-height: 48px;
+text-align: left;
+        }
+        hr{
+            opacity: 70%;
+            border: 1px solid #bcbcbc;
+            margin: 0;
+
+        }
+        
     }
 }
