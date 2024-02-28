@@ -1139,7 +1139,7 @@
 
           .employee_count_div {
             gap: 20px;
-            font-size: 9px;
+            font-size: 12px;
 
           }
         }
@@ -1489,7 +1489,7 @@
 
           .employee_count_div {
             gap: 20px;
-            font-size: 9px;
+            font-size: 12px;
             flex-direction: column;
           }
         }
@@ -1535,40 +1535,40 @@
           width: 84.444vw;
 
           img {
-            width: 8.333vw;
-            height: 3.194vw;
+            width: 20.333vw;
+            height: 10.194vw;
           }
 
           .heading {
             color: #101828;
-            font-size: 1.389vw;
+            font-size: 3.389vw;
             font-family: "Inter", sans-serif;
             font-weight: 500;
-            line-height: 2.083vw;
+            line-height: 6.083vw;
             word-wrap: break-word;
           }
 
           .sub-heading {
             color: #667085;
-            font-size: 1.25vw;
+            font-size: 2.25vw;
             font-family: "Inter", sans-serif;
             font-weight: 400;
-            line-height: 1.944vw;
+            line-height: 3.944vw;
             word-wrap: break-word;
           }
         }
 
         .ques-btn {
-          width: 9.028vw;
-          height: 3.056vw;
+          width: 26.028vw;
+          height: 12.056vw;
           border: 1px solid #1c3879;
           border-radius: 8px;
           background-color: #1c3879;
           color: white;
-          font-size: 1.111vw;
+          font-size: 3.111vw;
           font-weight: 600;
           font-family: "Inter", sans-serif;
-          line-height: 1.667vw;
+          line-height: 4.667vw;
           padding: 0.694vw 0.833vw;
         }
       }
