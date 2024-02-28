@@ -602,11 +602,14 @@
   .business_page {
     .business_welcome {
       .busi_img_sec {
-        margin-right: 26%;
+        margin-right: 14%;
 
         .logo_div {
           width: 143%;
           left: -3%;
+          .logo_sec {
+            margin-right: 15rem;
+        }
 
         }
       }
@@ -657,7 +660,7 @@
 
         // width: 95%;
         .busi_img {
-          width: 128%;
+          width: 108%;
 
           img {
             width: 100%;
@@ -667,12 +670,13 @@
         .logo_div {
           width: 143%;
           left: -2%;
-          height: 306px;
+          height: 323px;
+          margin-left: -17px;
         }
       }
 
       .busi_img_sec:after {
-        width: 140%;
+        width: 118%;
         height: 60%;
       }
 
@@ -819,15 +823,23 @@
 @media (max-width: 1024px) {
   .business_page {
     .business_welcome {
+      .meditation_div {
+        margin-top: -3rem;
+      }
       .busi_img_sec {
         width: 740px;
-
+        .logo_div {
+          margin-left: -56px;
+          .logo_sec {
+            margin-right: 4rem;
+        }
+      }
         .busi_img {
-          width: 1000px;
+          width:875px;;
           left: 0%;
 
           img {
-            width: 979px;
+            width: 850px;
           }
         }
       }
