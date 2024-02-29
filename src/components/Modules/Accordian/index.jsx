@@ -4,15 +4,21 @@ import arrow from "../../../assets/Icons/plus-circle.svg";
 import arrow1 from "../../../assets/Icons/minus-circle.svg";
 
 const Accordian = ({ data, sliderVal = 0, setSliderVal }) => {
-  const [hidden, setHidden] = useState();
+  const [openItem, setOpenItem] = useState(null);
 
   useEffect(() => {
-    setHidden(sliderVal);
+    setOpenItem(sliderVal);
   }, [sliderVal]);
+
+  const handleToggle = (itemId) => {
+    setSliderVal && setSliderVal(itemId);
+    setOpenItem((prevOpenItem) => (prevOpenItem === itemId ? null : itemId));
+  };
 
   return (
     <div className="accordian_contanier">
       {data.map((item, idx) => {
+        const isOpen = openItem === (item.id || item["_id"]);
         return (
           <Fragment key={idx}>
             <div
@@ -22,32 +28,18 @@ const Accordian = ({ data, sliderVal = 0, setSliderVal }) => {
               <div className="ques">
                 <div
                   className="accordian_ques"
-                  onClick={() => {
-                    setSliderVal && setSliderVal(item.id || item["_id"]);
-                    setHidden(item.id || item["_id"]);
-                  }}
+                  onClick={() => handleToggle(item.id || item["_id"])}
                 >
                   {item.ques || item.questions}
                 </div>
                 <span
                   className={
-                    hidden === (item.id || item["_id"]) ||
-                    sliderVal === (item.id || item["_id"])
-                      ? "acc_arrow open"
-                      : "acc_arrow"
+                    isOpen ? "acc_arrow open" : "acc_arrow"
                   }
-                  onClick={() => {
-                    setSliderVal && setSliderVal(item.id || item["_id"]);
-                    setHidden(item.id || item["_id"]);
-                  }}
+                  onClick={() => handleToggle(item.id || item["_id"])}
                 >
                   <img
-                    src={
-                      hidden === (item.id || item["_id"]) ||
-                      sliderVal === (item.id || item["_id"])
-                        ? arrow1
-                        : arrow
-                    }
+                    src={isOpen ? arrow1 : arrow}
                     alt="arrow"
                   />
                 </span>
@@ -56,22 +48,16 @@ const Accordian = ({ data, sliderVal = 0, setSliderVal }) => {
                 <p
                   className="accordian_ans"
                   style={
-                    hidden === (item.id || item["_id"]) ||
-                    sliderVal === (item.id || item["_id"])
-                      ? { height: "auto" }
-                      : {}
+                    isOpen ? { height: "auto" } : {}
                   }
                 >
-                  {" "}
                   {item.ans || item.answer}
                 </p>
               ) : (
                 <div
                   className="accordian_ans"
                   style={
-                    hidden === item.id || sliderVal === item.id
-                      ? { height: "auto" }
-                      : {}
+                    isOpen ? { height: "auto" } : {}
                   }
                 >
                   {item.ans.map((points, i) => (

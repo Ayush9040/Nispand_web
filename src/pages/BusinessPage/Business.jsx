@@ -18,14 +18,20 @@ import mail from "../../assets/Icons/mail.svg";
 import AvatarImage from "../../assets/Icons/AvatarImage.svg"
 import barChart from "../../assets/Icons/bar-chart-2.svg";
 import FooterSection from "../../components/Footer-section";
+import { useNavigate } from "react-router-dom";
 
 const BusinessPage = () => {
 
   const [selectedRange, setSelectedRange] = useState(0);
+  const navigate = useNavigate()
 
   const handleRangeChange = (event) => {
     const value = parseInt(event.target.value, 10);
     setSelectedRange(value);
+  };
+
+  const btnAction = () => {
+    window.location.href = "https://business.nispand.com/auth/login";
   };
 
 
@@ -161,6 +167,7 @@ const BusinessPage = () => {
               text="Sign up"
               padding="16px 28px"
               isColor="#1C3879"
+              btnAction={btnAction}
             />
           </div>
           <div className="busi_btn_div_2">
@@ -222,6 +229,7 @@ const BusinessPage = () => {
               isColor="#0d0d0d"
               btnBorder="1px solid #fff"
               padding="16px 28px"
+              btnAction={btnAction}
             />
             <div className="medi_img_sec">
               <div className="medi_img">
@@ -304,10 +312,10 @@ const BusinessPage = () => {
               </div>
             </div>
             <div className="btn-holder">
-            <CommonBtn text="Get started" btnType="solid" isColor="#1C3879"   />
+              <CommonBtn text="Get started" btnType="solid" isColor="#1C3879" btnAction={btnAction} />
             </div>
             <div className="btn-holderMob">
-            <CommonBtnMob text="Get started" btnType="solid" isColor="#1C3879" padding="18px 158px"  />
+              <CommonBtnMob text="Get started" btnType="solid" isColor="#1C3879" padding="18px 158px" btnAction={btnAction} />
 
             </div>
           </div>
@@ -347,7 +355,9 @@ const BusinessPage = () => {
                   our support staff
                 </div>
               </div>
-              <button className="ques-btn">Get in touch</button>
+              <button className="ques-btn" onClick={() => navigate("/contact")}>
+                Get in touch
+              </button>
             </div>
           </div>
           {/* <div className="foot_er">
