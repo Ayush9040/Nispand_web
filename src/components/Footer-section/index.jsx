@@ -89,9 +89,9 @@ const FooterSection = () => {
       <div className="link-sec">
         <div className="text">© {currentYear} Nispand All rights reserved.</div>
         <div className="social-icons">
-          <img src={TwitterIcon} alt="Twitter Icon" />
-          <img src={LinkedInIcon} alt="LinkedIn Icon" />
-          <img src={FacebookIcon} alt="Facebook Icon" />
+          <img src={TwitterIcon} alt="Twitter Icon" onClick={()=>window.open("https://twitter.com/NispandApp", "_blank")} />
+          <img src={LinkedInIcon} alt="LinkedIn Icon" onClick={()=>window.open("https://www.linkedin.com/company/nispand/about/", "_blank")}/>
+          <img src={FacebookIcon} alt="Facebook Icon" onClick={()=>window.open("https://www.facebook.com/Nispand.TheYogaInstitute", "_blank")}/>
           <img src={GithubIcon} alt="Github Icon" />
           <img src={HandsIcon} alt="Hands Icon" />
           <img src={DribbleIcon} alt="Dribble Icon" />

@@ -1,8 +1,8 @@
-import { useNavigate } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import NispandLogo from "../../assets/Images/NispandLogo.png";
 import "./styles.scss";
 import React, { useState, useEffect } from "react";
-import { Link } from "react-scroll";
+import { Link as ScrollLink } from "react-scroll";
 import Hamburger from "../../assets/Icons/Hamburger.svg";
 import closeIcon from "../../assets/Icons/CloseIcon.svg";
 import TwitterIcon from "../../assets/Icons/TwitterIcon.svg";
@@ -16,7 +16,9 @@ const Navbar = () => {
   const [isSidenavOpen, setIsSidenavOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const navigate = useNavigate();
+  const location = useLocation();
   const currentYear = new Date().getFullYear();
+  const [activeNavItem, setActiveNavItem] = useState(1);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -27,7 +29,7 @@ const Navbar = () => {
     return () => {
       window.removeEventListener("scroll", handleScroll);
       import("bootstrap/dist/js/bootstrap.bundle.min.js")
-        .then((bootstrap) => {})
+        .then((bootstrap) => { })
         .catch((error) => {
           console.error("Error loading Bootstrap:", error);
           console.log("Error loading Bootstrap:", error);
@@ -52,6 +54,9 @@ const Navbar = () => {
       case 5:
         navigate("/privacy");
         break;
+      case 6:
+        navigate("/#pricing");
+        break;
       default:
     }
   };
@@ -75,16 +80,29 @@ const Navbar = () => {
 
             </div>
             <div className="nav-items">
-              <div className="nav-item" onClick={() => handleNavigation(1)}>
+              <div className={`nav-item ${location.pathname === "/" ? "nav-item-active" : ""
+                }`} onClick={() => handleNavigation(1)}>
                 Home
               </div>
-              <div className="nav-item" onClick={() => handleNavigation(2)}>
+              <div className={`nav-item ${location.pathname === "/about" ? "nav-item-active" : ""
+                }`} onClick={() => handleNavigation(2)}>
                 About Us
               </div>
-              <Link to="pricing" smooth={true} duration={500}>
-                <div className="nav-item">Pricing</div>
-              </Link>
-              <div className="nav-item" onClick={() => handleNavigation(3)}>
+              <ScrollLink
+                to="pricing" 
+                smooth={true}
+                duration={500}
+                onClick={() => {
+                  handleNavigation(6);
+                }}
+                className="nav-item"
+                style={{textDecoration: "none"}}
+              >
+                Pricing
+              </ScrollLink>
+
+              <div className={`nav-item ${location.pathname === "/business" ? "nav-item-active" : ""
+                }`} onClick={() => handleNavigation(3)}>
                 Business
               </div>
             </div>
@@ -138,17 +156,17 @@ const Navbar = () => {
                     >
                       <div className="accordion-body">
                         <p>
-                          <Link
+                          <ScrollLink
                             to="home"
                             smooth={true}
                             duration={500}
                             onClick={handleMain}
                           >
                             Home
-                          </Link>
+                          </ScrollLink>
                         </p>
                         <p>
-                          <Link
+                          <ScrollLink
                             to="about"
                             smooth={true}
                             duration={500}
@@ -158,10 +176,10 @@ const Navbar = () => {
                             }}
                           >
                             About Us
-                          </Link>
+                          </ScrollLink>
                         </p>
                         <p>
-                          <Link
+                          <ScrollLink
                             to="Metadata"
                             smooth={true}
                             duration={500}
@@ -171,17 +189,17 @@ const Navbar = () => {
                             }}
                           >
                             Nispand Business
-                          </Link>
+                          </ScrollLink>
                         </p>
                         <p>
-                          <Link
+                          <ScrollLink
                             to="Analytics"
                             smooth={true}
                             duration={500}
                             onClick={handleMain}
                           >
                             Contact
-                          </Link>
+                          </ScrollLink>
                         </p>
                       </div>
                     </div>
@@ -208,34 +226,34 @@ const Navbar = () => {
                     >
                       <div className="accordion-body">
                         <p>
-                          <Link
+                          <ScrollLink
                             onClick={() => {
                               handleMain();
                               handleNavigation(4);
                             }}
                           >
                             Terms and Conditions
-                          </Link>
+                          </ScrollLink>
                         </p>
                         <p>
-                          <Link
+                          <ScrollLink
                             onClick={() => {
                               handleMain();
                               handleNavigation(5);
                             }}
                           >
                             Privacy Policy
-                          </Link>
+                          </ScrollLink>
                         </p>
                         <p>
-                          <Link
+                          <ScrollLink
                             to="contact"
                             smooth={true}
                             duration={500}
                             onClick={handleMain}
                           >
                             Terms of Use
-                          </Link>
+                          </ScrollLink>
                         </p>
                       </div>
                     </div>
@@ -249,7 +267,7 @@ const Navbar = () => {
                       </div>
                       <div className="d-flex pt-16">
                         <img src={TwitterIcon} alt="Twitter Icon" />
-                        <img src={LinkedInIcon} alt="LinkedIn Icon" />
+                        <img src={LinkedInIcon} alt="LinkedInIcon Icon" />
                         <img src={FacebookIcon} alt="Facebook Icon" />
                         <img src={GithubIcon} alt="Github Icon" />
                         <img src={HandsIcon} alt="Hands Icon" />
@@ -260,7 +278,7 @@ const Navbar = () => {
                 </div>
 
                 <div className="copyright-content1 p-24">
-                © {currentYear} Nispand All rights reserved.
+                  © {currentYear} Nispand All rights reserved.
                 </div>
               </div>
             </div>
