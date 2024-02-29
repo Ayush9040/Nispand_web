@@ -10,7 +10,7 @@ import Navbar from "./components/Navbar/index";
 import { Footer } from "antd/es/layout/layout";
 import FooterSection from "./components/Footer-section";
 import Blog from './pages/Blog'
-
+import DetailedBlogPage from './pages/DetailedBlogPage'
 function App() {
   return (
     <Router>
@@ -22,6 +22,7 @@ function App() {
         <Route path="/privacy" element={<PrivacyPolicy />} />
         <Route path="/terms" element={<Terms />} />
         <Route path="/blog" element={<Blog />} />
+        <Route path="/item" element={<DetailedBlogPage />} />
       </Routes>
       <FooterSection />
     </Router>

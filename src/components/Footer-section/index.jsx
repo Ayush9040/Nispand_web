@@ -32,6 +32,10 @@ const FooterSection = () => {
         navigate("/terms");
         window.scrollTo(0, 0);
         break;
+        case 5:
+        navigate("/blog");
+        window.scrollTo(0, 0);
+        break;
       default:
     }
   };
@@ -55,6 +59,9 @@ const FooterSection = () => {
             <div className="head">COMPANY</div>
             <div className="sub-head" onClick={handleScrollToTop}>
               Home
+            </div>
+            <div className="sub-head" onClick={() => handleNavigation(5)}>
+              Blogs
             </div>
             <div className="sub-head" onClick={() => handleNavigation(1)}>
               About Us
