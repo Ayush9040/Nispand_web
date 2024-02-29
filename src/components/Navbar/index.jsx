@@ -40,7 +40,14 @@ const Navbar = () => {
   const handleNavigation = (num) => {
     switch (num) {
       case 1:
-        navigate("/");
+        if (location.pathname === "/") {
+          // If on the home page, scroll to the top
+          window.scrollTo({ top: 0, behavior: "smooth" });
+          navigate("/")
+        } else {
+          // Otherwise, navigate to the home page
+          navigate("/");
+        }
         break;
       case 2:
         navigate("/about");
@@ -95,7 +102,8 @@ const Navbar = () => {
                 onClick={() => {
                   handleNavigation(6);
                 }}
-                className="nav-item"
+                className={`nav-item ${location.pathname === "/#pricing" ? "nav-item-active" : ""
+                }`}
                 style={{textDecoration: "none"}}
               >
                 Pricing
@@ -108,7 +116,9 @@ const Navbar = () => {
             </div>
           </div>
           <div className="nav-right-section">
-            <button className="partner-login">Partner Login</button>
+          <a style={{textDecoration: "none"}} href="https://business.nispand.com/auth/login" target="_blank">
+          <button className="partner-login">Partner Login</button>
+          </a>
             <button className="download-btn">Download Nispand</button>
           </div>
           <img
