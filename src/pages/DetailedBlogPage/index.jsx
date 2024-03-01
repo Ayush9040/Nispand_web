@@ -2,6 +2,7 @@ import './styles.scss';
 import { useLocation } from 'react-router-dom';
 import React, { useEffect, useState } from 'react';
 import axios from "axios";
+import { useNavigate } from 'react-router-dom';
 
 const DetailedBlogPage = () => {
   const location = useLocation();
@@ -11,7 +12,34 @@ const DetailedBlogPage = () => {
   const [spanContents, setSpanContents] = useState([]);
   const [numbers, setNumbers] = useState([]);
   const [clickedIndex, setClickedIndex] = useState(null);
+  const navigate = useNavigate();
 
+  const fetchDataAndNavigate = async (itemId) => {
+    try {
+      const authToken = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1NzJhZmI0YmIzOWIzMDAxMjNhNjI3MiIsImlhdCI6MTY3MjIxMjY4MywiZXhwIjoxNzEzNzI0MjAwMDAwfQ.ROBLysO0IfoOGGr9TjoiGlDng42BOpE4gG97Cn-Bpxs";
+      console.log(itemId)
+      const response3 = await axios.get(`https://back-end-preprod.nispand.com/v2/blogs/getById/${itemId}`, {
+        headers: {
+          Authorization: `Bearer ${authToken}`,
+        },
+      });
+
+      // Set the fetched data
+      console.log(response3.data.data.altTag)
+      navigate('/item', {
+        state: {
+          altTag: response3.data.data.altTag,
+          coverImage: response3.data.data.coverImage,
+          content: response3.data.data.content,
+        },
+      })
+
+      // // Navigate to another page
+      // history.push('/another-page');
+    } catch (error) {
+      console.error('Error fetching data:', error);
+    }
+  };
   const removeHtmlTags = (htmlString) => {
     const tempElement = document.createElement("div");
     tempElement.innerHTML = htmlString;
@@ -106,7 +134,7 @@ const DetailedBlogPage = () => {
           <div className='head'>Related Blog</div>
           <div className="daily-blogs">
             {data1.slice(0, 4).map((item) => (
-              <div className="blogs-sec" key={item._id}  >
+              <div className="blogs-sec" key={item._id} onClick={() => fetchDataAndNavigate(item._id)} >
                 <img
                   src={item.coverImage}
                   alt="Featured images"
