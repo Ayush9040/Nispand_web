@@ -128,19 +128,19 @@ const BusinessPage = () => {
       {
         label: "501-1000",
         charge: "₹1.296/charge",
-        fee: "₹1800 infrastructure fee",
+        
       },
       { label: "1001-5000", charge: "₹1.152/charge" },
       { label: "5001-50,000", charge: "₹1.008/charge" },
       { label: "50,000+", charge: "₹1.44/charge" },
     ];
-
+    // {fee: "₹1800 infrastructure fee"}
 
     return ranges.map((range, index) => (
       <div className="emp_count_pp" key={index}>
         <div className="emp_num">{range?.label}</div>
         <div className="emp_charge">{range?.charge}</div>
-        <div className="fee">{range?.fee}</div>
+        {/* <div className="fee">{range?.fee}</div> */}
       </div>
     ));
   };
@@ -361,7 +361,10 @@ const BusinessPage = () => {
                 <option value="5" />
               </datalist>
 
-              <div className="employee_count_div">{renderEmployeeCount()}</div>
+              <div className="employee_count_div">{renderEmployeeCount()}
+              {/* <p>₹1800 infrastructure fee</p> */}
+              </div>
+              <p className="employee_count_div" style={{padding: "2px"}}>₹1800 infrastructure fee</p>
             </div>
             <div className="custom">
               Custom pricing is available for companies with large payments

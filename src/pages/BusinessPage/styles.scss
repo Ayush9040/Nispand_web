@@ -412,12 +412,18 @@
         box-shadow: 0px 18px 36px -18px rgba(0, 0, 0, 0.3),
           0px 30px 60px -12px rgba(50, 50, 93, 0.25);
 
-        .progress_bar {
-          width: 71%;
-          height: 5px;
-          background: rgb(143, 219, 219);
-        }
+          
+          .progress_bar {
+            width: 71%;
+            height: 5px;
+            background: rgb(143, 219, 219);
+            .progress_bar__thumb[data-lower] {
+              background: url("../../assets/Icons/input-thumb.svg")   
+              }
+          }
 
+          
+          
         .price_amt {
           display: flex;
           // width: 966px;
@@ -1491,6 +1497,13 @@
             gap: 20px;
             font-size: 12px;
             flex-direction: column;
+
+            .emp_count_pp{
+              display: flex;
+              justify-content: space-between;
+              margin-right: 12px;
+              column-gap: 15px;
+            }
           }
         }
 
