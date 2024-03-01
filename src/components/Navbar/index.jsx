@@ -61,8 +61,11 @@ const Navbar = () => {
       case 5:
         navigate("/privacy");
         break;
+        case 7:
+        navigate("/blog");
       case 6:
         navigate("/#pricing");
+
         break;
       default:
     }
@@ -90,6 +93,10 @@ const Navbar = () => {
               <div className={`nav-item ${location.pathname === "/" ? "nav-item-active" : ""
                 }`} onClick={() => handleNavigation(1)}>
                 Home
+              </div>
+              <div className={`nav-item ${location.pathname === "/" ? "nav-item-active" : ""
+                }`} onClick={() => handleNavigation(7)}>
+                Blogs
               </div>
               <div className={`nav-item ${location.pathname === "/about" ? "nav-item-active" : ""
                 }`} onClick={() => handleNavigation(2)}>

@@ -1,0 +1,388 @@
+.blog-wrapper {
+  padding-top: 5rem;
+
+  img {
+    width: 100%;
+    margin-top: 5rem;
+  }
+
+  .head-container {
+    background-image: url("../../assets/Icons/BlogImage.svg");
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 25vw;
+    gap: 0.278vw;
+    background-size: cover;
+
+    .main-head {
+      font-family: "Inter", sans-serif;
+      font-size: 3.333vw;
+      font-weight: 600;
+      line-height: 4.028vw;
+      text-align: left;
+      color: #ffffff;
+    }
+
+    .sub-head {
+      font-family: "Inter", sans-serif;
+      font-size: 1.806vw;
+      font-weight: 600;
+      line-height: 2.153vw;
+      text-align: left;
+      color: #ffffff;
+    }
+  }
+
+  .posts-sec {
+    margin: 6rem 10.972vw;
+    display: flex;
+    flex-direction: column;
+
+    .featured-posts {
+      display: flex;
+      gap: 1.667vw;
+      cursor: pointer;
+
+      .cover-image {
+        border-radius: 0.833vw;
+        width: 38.194vw;
+        height: 14.583vw;
+        object-fit: cover;
+        margin-top: 3.472vw;
+      }
+
+      .feature-head {
+        margin: 1.389vw 0 0;
+        font-family: "Inter", sans-serif;
+        font-size: 1.389vw;
+        font-weight: 600;
+        line-height: 1.667vw;
+        text-align: left;
+      }
+
+      .main-content {
+        margin-top: 1.111vw;
+        overflow-y: hidden;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+        white-space: normal;
+        margin-right: 0.694vw;
+        font-family: "Inter", sans-serif;
+        font-size: 1.25vw;
+        font-weight: 400;
+        line-height: 1.528vw;
+        text-align: left;
+        color: #8c8c8c;
+      }
+
+      .date {
+        margin-top: 1.111vw;
+        font-family: "Inter", sans-serif;
+        font-size: 1.25vw;
+        font-weight: 400;
+        line-height: 1.528vw;
+        text-align: left;
+        color: #8c8c8c;
+      }
+    }
+
+    .heading1 {
+      font-family: "Inter", sans-serif;
+      font-size: 2.778vw;
+      font-weight: 600;
+      line-height: 3.333vw;
+      text-align: left;
+    }
+
+    hr {
+      opacity: 70%;
+      border: 1px solid #bcbcbc;
+      margin: 0;
+      margin-top: 1.111vw;
+    }
+  }
+
+  .post-and-popular {
+    display: flex;
+    margin: 6rem 10.972vw;
+
+    .posts-sec {
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      width: 50%;
+      margin-right: 2.639vw;
+
+      .daily-blogs {
+        flex-direction: column;
+
+        .blogs-sec {
+          flex-direction: row;
+          display: flex;
+          gap: 1.25vw;
+          height: 13.75vw;
+          cursor: pointer;
+
+          .cover-image {
+            border-radius: 0.833vw;
+            width: 14.792vw;
+            height: 10.278vw;
+            margin-top: 3.472vw;
+          }
+
+          .content1 {
+            gap: 1.111vw;
+            display: flex;
+            flex-direction: column;
+            margin-top: 3.472vw;
+            width: 100%;
+
+            .feature-head {
+              font-family: "Inter", sans-serif;
+              font-size: 1.111vw;
+              font-weight: 600;
+              line-height: 1.319vw;
+              text-align: left;
+              color: #0d0d0d;
+            }
+
+            .date {
+              font-family: "Inter", sans-serif;
+              font-size: 0.833vw;
+              font-weight: 400;
+              line-height: 1.042vw;
+              text-align: left;
+            }
+
+            .main-content {
+              overflow-y: hidden;
+              display: -webkit-box;
+              -webkit-box-orient: vertical;
+              -webkit-line-clamp: 3;
+              white-space: normal;
+              margin-right: 0.694vw;
+              font-family: "Inter", sans-serif;
+              color: #8c8c8c;
+              font-size: 0.972vw;
+              font-weight: 400;
+              line-height: 1.181vw;
+              text-align: left;
+              overflow-x: hidden;
+            }
+          }
+
+          .content {
+            gap: 1.111vw;
+            display: flex;
+            flex-direction: column;
+            margin-top: 3.472vw;
+            width: 22.986vw;
+
+            .feature-head {
+              font-family: "Inter", sans-serif;
+              font-size: 1.111vw;
+              font-weight: 600;
+              line-height: 1.319vw;
+              text-align: left;
+              color: #0d0d0d;
+            }
+
+            .date {
+              font-family: "Inter", sans-serif;
+              font-size: 0.833vw;
+              font-weight: 400;
+              line-height: 1.042vw;
+              text-align: left;
+            }
+
+            .main-content {
+              overflow-y: hidden;
+              display: -webkit-box;
+              -webkit-box-orient: vertical;
+              -webkit-line-clamp: 3;
+              white-space: normal;
+              margin-right: 0.694vw;
+              font-family: "Inter", sans-serif;
+              color: #8c8c8c;
+              font-size: 0.972vw;
+              font-weight: 400;
+              line-height: 1.181vw;
+              text-align: left;
+              overflow-x: hidden;
+            }
+          }
+        }
+      }
+
+      .heading1 {
+        font-family: "Inter", sans-serif;
+        font-size: 2.778vw;
+        font-weight: 600;
+        line-height: 3.333vw;
+        text-align: left;
+      }
+
+      hr {
+        opacity: 70%;
+        border: 1px solid #bcbcbc;
+        margin: 0;
+        margin-top: 1.111vw;
+      }
+    }
+  }
+
+  .see-more-btn {
+    margin-left: 10.972vw;
+    width: 7.917vw;
+    height: 2.778vw;
+    border-radius: 0.556vw;
+    padding: 0.694vw 1.736vw;
+    border: 1px solid #1c3879;
+    background-color: #1c3879;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-size: 0.903vw;
+    line-height: 1.389vw;
+    color: white;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .blog-wrapper {
+    .post-and-popular {
+      margin: 3rem 4.071vw;
+      flex-direction: column;
+      gap: 3rem;
+
+      .posts-sec {
+        width: 100%;
+        margin-right: 0;
+
+        .heading1 {
+          font-size: 6.107vw;
+          line-height: 7.392vw;
+        }
+
+        hr {
+          margin-top: 3.053vw;
+        }
+
+        .daily-blogs .blogs-sec {
+          gap: 4.58vw;
+          height: 36.132vw;
+
+          .content1 {
+            gap: 3.053vw;
+            margin-top: 5.089vw;
+
+            .feature-head {
+              font-size: 4.071vw;
+              line-height: 6.107vw;
+            }
+
+            .date {
+              display: none;
+            }
+
+            .main-content {
+              -webkit-line-clamp: 3;
+              font-size: 3.562vw;
+              line-height: 5.089vw;
+            }
+          }
+
+          .cover-image {
+            border-radius: 1.018vw;
+            width: 26.972vw;
+            height: 17.812vw;
+            margin-top: 7.125vw;
+            object-fit: cover;
+          }
+
+          .content {
+            gap: 2.036vw;
+            margin-top: 7.125vw;
+            width: 100%;
+
+            .feature-head {
+              font-size: 3.562vw;
+              line-height: 5.089vw;
+            }
+
+            .main-content {
+              display: none;
+            }
+
+            .date {
+              font-size: 3.053vw;
+              line-height: 3.695vw;
+            }
+          }
+        }
+      }
+    }
+
+    .posts-sec {
+      margin: 3rem 4.071vw;
+
+      .heading1 {
+        font-size: 6.107vw;
+        line-height: 7.392vw;
+      }
+
+      hr {
+        margin-top: 3.053vw;
+      }
+
+      .featured-posts {
+        flex-direction: column;
+        gap: 8.906vw;
+
+        .cover-image {
+          border-radius: 1.018vw;
+          width: 100%;
+          height: 100%;
+          margin-top: 7.125vw;
+        }
+
+        .feature-head {
+          margin: 5.089vw 0 0;
+          font-size: 5.089vw;
+          line-height: 6.158vw;
+        }
+
+        .main-content {
+          display: none;
+        }
+
+        .date {
+          margin-top: 2.036vw;
+          font-size: 3.562vw;
+          line-height: 4.31vw;
+        }
+      }
+    }
+
+    .head-container {
+      background-image: url("../../assets/Icons/BlogsImagePhone.svg");
+      height: 45.802vw;
+
+      .main-head {
+        font-size: 6.107vw;
+        line-height: 7.392vw;
+      }
+
+      .sub-head {
+        font-size: 4.071vw;
+        line-height: 4.926vw;
+      }
+    }
+
+    .see-more-btn {
+      display: none;
+    }
+  }
+}
