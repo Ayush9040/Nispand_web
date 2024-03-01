@@ -2,7 +2,7 @@
 import React, { useState } from "react";
 import CommonBtn from "../../components/CommonBtn";
 import CommonBtnMob from "../../components/CommonBtnMob";
-import Navbar from "../../components/Navbar";
+// import Navbar from "../../components/Navbar";
 import "./styles.scss";
 import playBtn from "../../assets/Icons/play-circle.svg";
 import businessImg from "../../assets/Images/highlight1.png";
@@ -15,15 +15,14 @@ import logo5 from "../../assets/Icons/Logomark5.svg";
 import meditation from "../../assets/Images/nisBusi.png";
 import zap from "../../assets/Icons/zap.svg";
 import mail from "../../assets/Icons/mail.svg";
-import AvatarImage from "../../assets/Icons/AvatarImage.svg"
+import AvatarImage from "../../assets/Icons/AvatarImage.svg";
 import barChart from "../../assets/Icons/bar-chart-2.svg";
-import FooterSection from "../../components/Footer-section";
+// import FooterSection from "../../components/Footer-section";
 import { useNavigate } from "react-router-dom";
 
 const BusinessPage = () => {
-
   const [selectedRange, setSelectedRange] = useState(0);
-  const navigate = useNavigate()
+  const navigate = useNavigate();
 
   const handleRangeChange = (event) => {
     const value = parseInt(event.target.value, 10);
@@ -33,7 +32,6 @@ const BusinessPage = () => {
   const btnAction = () => {
     window.location.href = "https://business.nispand.com/auth/login";
   };
-
 
   const renderCharges = () => {
     switch (selectedRange) {
@@ -50,7 +48,7 @@ const BusinessPage = () => {
               <div className="amt_text">Estimated monthly cost</div>
             </div>
           </>
-        )
+        );
       case 2:
         return (
           <>
@@ -126,17 +124,22 @@ const BusinessPage = () => {
 
   const renderEmployeeCount = () => {
     const ranges = [
-      { label: '0-500', charge: '₹1.44/charge' },
-      { label: '501-1000', charge: '₹1.296/charge', fee: '₹1800 infrastructure fee' },
-      { label: '1001-5000', charge: '₹1.152/charge' },
-      { label: '5001-50,000', charge: '₹1.008/charge' },
-      { label: '50,000+', charge: '₹1.44/charge' },
+      { label: "0-500", charge: "₹1.44/charge" },
+      {
+        label: "501-1000",
+        charge: "₹1.296/charge",
+        fee: "₹1800 infrastructure fee",
+      },
+      { label: "1001-5000", charge: "₹1.152/charge" },
+      { label: "5001-50,000", charge: "₹1.008/charge" },
+      { label: "50,000+", charge: "₹1.44/charge" },
     ];
+
 
     return ranges.map((range, index) => (
       <div className="emp_count_pp" key={index}>
-        <div className="emp_num">{range.label}</div>
-        <div className="emp_charge">{range.charge}</div>
+        <div className="emp_num">{range?.label}</div>
+        <div className="emp_charge">{range?.charge}</div>
         <div className="fee">{range?.fee}</div>
       </div>
     ));
@@ -183,7 +186,9 @@ const BusinessPage = () => {
               <img src={businessImg} alt="businessImg" />
             </div>
             <div className="logo_div">
-              <div className="company">Join 4,000+ companies already growing</div>
+              <div className="company">
+                Join 4,000+ companies already growing
+              </div>
               <div className="logo_sec">
                 <div className="logo_text_div">
                   <img src={logo} alt="logo" />
@@ -214,7 +219,6 @@ const BusinessPage = () => {
           </div>
 
           <div className="meditation_div">
-
             <div className="medi_heading">
               Harnessing the Power of Meditation and Fitness
             </div>
@@ -312,11 +316,21 @@ const BusinessPage = () => {
               </div>
             </div>
             <div className="btn-holder">
-              <CommonBtn text="Get started" btnType="solid" isColor="#1C3879" btnAction={btnAction} />
+              <CommonBtn
+                text="Get started"
+                btnType="solid"
+                isColor="#1C3879"
+                btnAction={btnAction}
+              />
             </div>
             <div className="btn-holderMob">
-              <CommonBtnMob text="Get started" btnType="solid" isColor="#1C3879" padding="18px 158px" btnAction={btnAction} />
-
+              <CommonBtnMob
+                text="Get started"
+                btnType="solid"
+                isColor="#1C3879"
+                padding="18px 158px"
+                btnAction={btnAction}
+              />
             </div>
           </div>
           <div className="pricing_div">
@@ -327,9 +341,7 @@ const BusinessPage = () => {
               level budget.
             </div>
             <div className="price_num_sec">
-              <div className="price_amt">
-                {renderCharges()}
-              </div>
+              <div className="price_amt">{renderCharges()}</div>
               <input
                 type="range"
                 min="0"
@@ -338,12 +350,25 @@ const BusinessPage = () => {
                 value={selectedRange}
                 onChange={handleRangeChange}
                 className="progress_bar"
-              ></input>
-              <div className="employee_count_div">
-                {renderEmployeeCount()}
-              </div>
+                list="steplist"
+              />
+              <datalist id="steplist">
+                <option value="0" />
+                <option value="1" />
+                <option value="2" />
+                <option value="3" />
+                <option value="4" />
+                <option value="5" />
+              </datalist>
+
+              <div className="employee_count_div">{renderEmployeeCount()}</div>
             </div>
-            <div className="custom">Custom pricing is available for companies with large payments volume, high value transactions, or unique<br /> business models. Contact our <span>corporate team</span> to learn more.</div>
+            <div className="custom">
+              Custom pricing is available for companies with large payments
+              volume, high value transactions, or unique
+              <br /> business models. Contact our <span>corporate team</span> to
+              learn more.
+            </div>
           </div>
           <div className="ask-ques">
             <div className="container">
@@ -351,8 +376,8 @@ const BusinessPage = () => {
               <div>
                 <div className="heading">Still have questions?</div>
                 <div className="sub-heading">
-                  Can’t find the answer you’re looking for? Please email to
-                  our support staff
+                  Can’t find the answer you’re looking for? Please email to our
+                  support staff
                 </div>
               </div>
               <button className="ques-btn" onClick={() => navigate("/contact")}>
@@ -363,7 +388,6 @@ const BusinessPage = () => {
           {/* <div className="foot_er">
             <FooterSection />
           </div> */}
-
         </section>
       </div>
     </>
