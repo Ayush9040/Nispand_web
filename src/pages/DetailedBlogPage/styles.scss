@@ -1,20 +1,20 @@
 .details-container {
     padding: 3vw 8.556vw;
     display: flex;
-    gap: 65px;
+    gap: 4.514vw;
 
     .left-sec {
         padding-top: 8rem;
-        width: 251px;
+        width: 17.431vw;
 
         .span-content {
             font-family: "Inter", sans-serif;
-            font-size: 24px;
+            font-size: 1.667vw;
             font-weight: 400;
-            line-height: 28px;
+            line-height: 1.944vw;
             text-align: left;
             color: #8C8C8C;
-            margin-bottom: 20px;
+            margin-bottom: 1.389vw;
         }
         .clicked {
             color: #1C3879!important;
@@ -22,50 +22,50 @@
 
         .head {
             font-family: "Inter", sans-serif;
-            font-size: 24px;
+            font-size: 1.667vw;
             font-weight: 600;
-            line-height: 28px;
+            line-height: 1.944vw;
             text-align: left;
             color: #1C3879;
-            margin-bottom: 30px;
+            margin-bottom: 2.083vw;
         }
     }
 
     .right-sec {
-        width: 771px;
+        width: 53.542vw;
 
         .heading {
             padding-top: 8rem;
             font-family: "Inter", sans-serif;
-            font-size: 26px;
+            font-size: 1.806vw;
             font-weight: 600;
-            line-height: 31px;
+            line-height: 2.153vw;
             text-align: left;
-            margin-bottom: 42px;
+            margin-bottom: 2.917vw;
         }
 
         .detailed-image {
-            width: 771px;
-            height: 374px;
-            border-radius: 4px;
-            margin-bottom: 42px;
+            width: 53.542vw;
+            height: 25.972vw;
+            border-radius: 0.278vw;
+            margin-bottom: 2.917vw;
         }
 
         .blog-content {
             font-family: "Inter", sans-serif;
-            font-size: 20px;
+            font-size: 1.389vw;
             font-weight: 500;
-            line-height: 30px;
+            line-height: 2.083vw;
             letter-spacing: 0em;
             text-align: left;
             color: #8C8C8C;
-            padding-bottom: 44px;
+            padding-bottom: 3.056vw;
             border-bottom: 3px solid #8C8C8C;
             h2{
                 font-family: "Inter",sans-serif;
-font-size: 20px;
+font-size: 1.389vw;
 font-weight: 500;
-line-height: 30px;
+line-height: 2.083vw;
 text-align: left;
 color: #0D0D0D;
             }
@@ -76,13 +76,13 @@ color: #0D0D0D;
 
         .related-blog {
             font-family: "Inter", sans-serif;
-            font-size: 30px;
+            font-size: 2.083vw;
             font-weight: 600;
-            line-height: 36px;
+            line-height: 2.5vw;
             text-align: left;
             color: #0D0D0D;
-            margin-top: 32px;
-            margin-bottom: 40px;
+            margin-top: 2.222vw;
+            margin-bottom: 2.778vw;
 
             .daily-blogs {
                 flex-direction: column;
@@ -164,6 +164,7 @@ color: #0D0D0D;
                             font-weight: 400;
                             line-height: 1.042vw;
                             text-align: left;
+                            color: #8C8C8C;
                         }
 
                         .main-content {
@@ -186,4 +187,73 @@ color: #0D0D0D;
             }
         }
     }
+}
+
+@media screen and (max-width:393px){
+    .details-container{ 
+        padding: 16px;
+        width: 100%;
+        .left-sec {
+        display: none;       
+        }
+    .right-sec {
+        width: 100%;
+        .related-blog {
+            font-family: "Inter", sans-serif;
+            font-size: 2.083vw;
+            font-weight: 600;
+            line-height: 2.5vw;
+            text-align: left;
+            color: #0D0D0D;
+            margin-top: 28px;
+            margin-bottom: 28px;
+            .daily-blogs .blogs-sec {
+                height: 23.75vw;
+                .content {
+                    gap: 8px;
+                    margin-top: 24px;
+                    width: 100%;
+                    .feature-head {
+                        font-size: 14px;
+                        line-height: 20px;
+                    }
+                    .main-content{
+                        display: none;
+                    }
+                    .date {
+                        font-size: 12px;
+                        line-height: 14.52px;
+                    }
+                }
+                .cover-image {
+                    border-radius: 4px;
+                    width: 106px;
+                    height: 70px;
+                    margin-top: 24px;
+                }
+            }
+            .head{
+font-size: 24px;
+line-height: 29px;
+            }
+        }
+        .blog-content {
+            font-size: 14px;
+            line-height: 20px;
+            padding-bottom: 28px;
+        }
+        .heading {
+            padding-top: 6rem;
+            font-size: 16px;
+            line-height: 24px;
+            margin-bottom: 20px;
+        }
+        .detailed-image {
+            width: 100%;
+            height: 160px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+        }
+    }
+}
 }
