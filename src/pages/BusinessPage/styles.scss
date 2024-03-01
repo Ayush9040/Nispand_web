@@ -602,11 +602,14 @@
   .business_page {
     .business_welcome {
       .busi_img_sec {
-        margin-right: 26%;
+        margin-right: 14%;
 
         .logo_div {
           width: 143%;
           left: -3%;
+          .logo_sec {
+            margin-right: 15rem;
+        }
 
         }
       }
@@ -657,7 +660,7 @@
 
         // width: 95%;
         .busi_img {
-          width: 128%;
+          width: 108%;
 
           img {
             width: 100%;
@@ -667,12 +670,13 @@
         .logo_div {
           width: 143%;
           left: -2%;
-          height: 306px;
+          height: 323px;
+          margin-left: -17px;
         }
       }
 
       .busi_img_sec:after {
-        width: 140%;
+        width: 118%;
         height: 60%;
       }
 
@@ -819,15 +823,23 @@
 @media (max-width: 1024px) {
   .business_page {
     .business_welcome {
+      .meditation_div {
+        margin-top: -3rem;
+      }
       .busi_img_sec {
         width: 740px;
-
+        .logo_div {
+          margin-left: -56px;
+          .logo_sec {
+            margin-right: 4rem;
+        }
+      }
         .busi_img {
-          width: 1000px;
+          width:875px;;
           left: 0%;
 
           img {
-            width: 979px;
+            width: 850px;
           }
         }
       }
@@ -1127,7 +1139,7 @@
 
           .employee_count_div {
             gap: 20px;
-            font-size: 9px;
+            font-size: 12px;
 
           }
         }
@@ -1249,7 +1261,7 @@
 
         .busi_img {
           width: 475px;
-          left: 18%;
+          left: 10%;
 
           img {
             width: 453px;
@@ -1477,7 +1489,7 @@
 
           .employee_count_div {
             gap: 20px;
-            font-size: 9px;
+            font-size: 12px;
             flex-direction: column;
           }
         }
@@ -1488,7 +1500,7 @@
           font-size: 10px;
           // font-style: normal;
           font-weight: 100;
-          line-height: 24px;
+          line-height: 14px;
           /* 160% */
           letter-spacing: 0.2px;
           text-align: left;
@@ -1507,7 +1519,7 @@
       }
 
       .ask-ques {
-        margin: 4.444vw 7.778vw 0 7.778vw;
+        margin: 22.444vw 7.778vw 0 7.778vw;
 
         .container {
           padding: 6.222vw;
@@ -1523,40 +1535,40 @@
           width: 84.444vw;
 
           img {
-            width: 8.333vw;
-            height: 3.194vw;
+            width: 20.333vw;
+            height: 10.194vw;
           }
 
           .heading {
             color: #101828;
-            font-size: 1.389vw;
+            font-size: 3.389vw;
             font-family: "Inter", sans-serif;
             font-weight: 500;
-            line-height: 2.083vw;
+            line-height: 6.083vw;
             word-wrap: break-word;
           }
 
           .sub-heading {
             color: #667085;
-            font-size: 1.25vw;
+            font-size: 2.25vw;
             font-family: "Inter", sans-serif;
             font-weight: 400;
-            line-height: 1.944vw;
+            line-height: 3.944vw;
             word-wrap: break-word;
           }
         }
 
         .ques-btn {
-          width: 9.028vw;
-          height: 3.056vw;
+          width: 26.028vw;
+          height: 12.056vw;
           border: 1px solid #1c3879;
           border-radius: 8px;
           background-color: #1c3879;
           color: white;
-          font-size: 1.111vw;
+          font-size: 3.111vw;
           font-weight: 600;
           font-family: "Inter", sans-serif;
-          line-height: 1.667vw;
+          line-height: 4.667vw;
           padding: 0.694vw 0.833vw;
         }
       }

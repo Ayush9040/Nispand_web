@@ -1,10 +1,15 @@
 import "./styles.scss";
 import CardIcon from "../../assets/Icons/CardIcon.svg";
 import CheckIcon from "../../assets/Icons/CheckIcon.svg";
+import { useNavigate } from "react-router-dom";
+import { useRef } from "react";
 
 const PricingSection = () => {
+  const navigate = useNavigate();
+  const pricingSectionRef = useRef(null);
+
   return (
-    <div className="pricing-sec" id="pricing">
+    <div className="pricing-sec" id="pricing" ref={pricingSectionRef}>
       <div className="heading-sec">
         <div className="head">Pricing Plans</div>
         <div className="sub-head">Invest In Your Well-Being</div>
@@ -43,10 +48,12 @@ const PricingSection = () => {
             </div>
           </div>
           <div className="card-btn-container">
-            <button className="btn">7 Day Free Trial</button>
+          <a href="https://business.nispand.com/auth/login" target="_blank">
+          <button className="btn">7 Day Free Trial</button>
+          </a>
           </div>
         </div>
-        <div className="card1">
+        <div className="card">
           <div className="header">
             <img src={CardIcon} alt="Card Icon" />
             <div className="head">All-Access Pass</div>
@@ -76,7 +83,10 @@ const PricingSection = () => {
             </div>
           </div>
           <div className="card-btn-container">
-            <button className="btn">Buy All-Access Pass</button>
+          <a href="https://business.nispand.com/auth/login" target="_blank">
+          <button className="btn">Buy All-Access Pass</button>
+          </a>
+            
           </div>
         </div>
         <div className="card">
@@ -109,7 +119,9 @@ const PricingSection = () => {
             </div>
           </div>
           <div className="card-btn-container">
-            <button className="btn">Contact Sales</button>
+            <button className="btn" onClick={() => navigate("/contact")}>
+              Contact Sales
+            </button>
           </div>
         </div>
       </div>

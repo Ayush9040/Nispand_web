@@ -1,8 +1,10 @@
 import "./styles.scss";
 import Accordian from "../Modules/Accordian";
 import AvatarImage from "../../assets/Icons/AvatarImage.svg";
+import { useNavigate } from "react-router-dom";
 
 const FAQSection = () => {
+  const navigate = useNavigate();
   const faqData = [
     {
       id: 1,
@@ -80,7 +82,9 @@ const FAQSection = () => {
               support staff
             </div>
           </div>
-          <button className="ques-btn">Get in touch</button>
+          <button className="ques-btn" onClick={() => navigate("/contact")}>
+          Get in touch
+            </button>
         </div>
       </div>
     </div>
