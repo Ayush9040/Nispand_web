@@ -29,7 +29,7 @@ const Navbar = () => {
     return () => {
       window.removeEventListener("scroll", handleScroll);
       import("bootstrap/dist/js/bootstrap.bundle.min.js")
-        .then((bootstrap) => { })
+        .then((bootstrap) => {})
         .catch((error) => {
           console.error("Error loading Bootstrap:", error);
           console.log("Error loading Bootstrap:", error);
@@ -43,7 +43,7 @@ const Navbar = () => {
         if (location.pathname === "/") {
           // If on the home page, scroll to the top
           window.scrollTo({ top: 0, behavior: "smooth" });
-          navigate("/")
+          navigate("/");
         } else {
           // Otherwise, navigate to the home page
           navigate("/");
@@ -61,11 +61,11 @@ const Navbar = () => {
       case 5:
         navigate("/privacy");
         break;
-        case 7:
-        navigate("/blog");
       case 6:
         navigate("/#pricing");
-
+        break;
+      case 7:
+        navigate("/blog");
         break;
       default:
     }
@@ -84,48 +84,71 @@ const Navbar = () => {
       <div className="nav-container">
         <div className="nav-wrapper">
           <div className="nav-left-section">
-
             <div className="nispandLogo">
-              <img src={NispandLogo} alt="Nispand Logo" onClick={() => handleNavigation(1)} />
-
+              <img
+                src={NispandLogo}
+                alt="Nispand Logo"
+                onClick={() => handleNavigation(1)}
+              />
             </div>
             <div className="nav-items">
-              <div className={`nav-item ${location.pathname === "/" ? "nav-item-active" : ""
-                }`} onClick={() => handleNavigation(1)}>
+              <div
+                className={`nav-item ${
+                  location.pathname === "/" ? "nav-item-active" : ""
+                }`}
+                onClick={() => handleNavigation(1)}
+              >
                 Home
               </div>
-              <div className={`nav-item ${location.pathname === "/" ? "nav-item-active" : ""
-                }`} onClick={() => handleNavigation(7)}>
+              <div
+                className={`nav-item ${
+                  location.pathname === "/blog" ? "nav-item-active" : ""
+                }`}
+                onClick={() => handleNavigation(7)}
+              >
                 Blogs
               </div>
-              <div className={`nav-item ${location.pathname === "/about" ? "nav-item-active" : ""
-                }`} onClick={() => handleNavigation(2)}>
+              <div
+                className={`nav-item ${
+                  location.pathname === "/about" ? "nav-item-active" : ""
+                }`}
+                onClick={() => handleNavigation(2)}
+              >
                 About Us
               </div>
               <ScrollLink
-                to="pricing" 
+                to="pricing"
                 smooth={true}
                 duration={500}
                 onClick={() => {
                   handleNavigation(6);
                 }}
-                className={`nav-item ${location.pathname === "/#pricing" ? "nav-item-active" : ""
+                className={`nav-item ${
+                  location.pathname === "/#pricing" ? "nav-item-active" : ""
                 }`}
-                style={{textDecoration: "none"}}
+                style={{ textDecoration: "none" }}
               >
                 Pricing
               </ScrollLink>
 
-              <div className={`nav-item ${location.pathname === "/business" ? "nav-item-active" : ""
-                }`} onClick={() => handleNavigation(3)}>
+              <div
+                className={`nav-item ${
+                  location.pathname === "/business" ? "nav-item-active" : ""
+                }`}
+                onClick={() => handleNavigation(3)}
+              >
                 Business
               </div>
             </div>
           </div>
           <div className="nav-right-section">
-          <a style={{textDecoration: "none"}} href="https://business.nispand.com/auth/login" target="_blank">
-          <button className="partner-login">Partner Login</button>
-          </a>
+            <a
+              style={{ textDecoration: "none" }}
+              href="https://business.nispand.com/auth/login"
+              target="_blank"
+            >
+              <button className="partner-login">Partner Login</button>
+            </a>
             <button className="download-btn">Download Nispand</button>
           </div>
           <img
@@ -148,7 +171,11 @@ const Navbar = () => {
                     alt="Close Icon"
                   />
                 </div>
-                <img src={NispandLogo} className="brandLogo1 margin-67" alt="Nispand Logo" />
+                <img
+                  src={NispandLogo}
+                  className="brandLogo1 margin-67"
+                  alt="Nispand Logo"
+                />
               </div>
               <div className="accordian-bg">
                 <div className="accordion" id="accordionExample">
