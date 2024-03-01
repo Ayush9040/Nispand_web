@@ -52,6 +52,9 @@ const Navbar = () => {
       case 5:
         navigate("/privacy");
         break;
+        case 6:
+        navigate("/blog");
+        break;
       default:
     }
   };
@@ -77,6 +80,9 @@ const Navbar = () => {
             <div className="nav-items">
               <div className="nav-item" onClick={() => handleNavigation(1)}>
                 Home
+              </div>
+              <div className="nav-item" onClick={() => handleNavigation(6)}>
+                Blogs
               </div>
               <div className="nav-item" onClick={() => handleNavigation(2)}>
                 About Us

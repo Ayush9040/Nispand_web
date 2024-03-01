@@ -1,10 +1,156 @@
-
-    .heading {
+.details-container{
+    padding: 3vw 8.556vw;
+    display: flex;
+    gap: 65px;
+    .left-sec{
         padding-top: 8rem;
-        font-family: "Inter",sans-serif;
-font-size: 26px;
-font-weight: 600;
-line-height: 31px;
+        width: 251px;
+        .span-content{
+            font-family: "Inter",sans-serif;
+font-size: 24px;
+font-weight: 400;
+line-height: 28px;
 text-align: left;
-margin: 0 5rem;
+color: #8C8C8C;
+margin-bottom: 20px;
+        }
+        .head{
+            font-family: "Inter",sans-serif;
+font-size: 24px;
+font-weight: 600;
+line-height: 28px;
+text-align: left;
+color: #1C3879;
+margin-bottom: 30px;
+        }
     }
+    .right-sec{
+        width: 771px;
+        .heading {
+            padding-top: 8rem;
+            font-family: "Inter",sans-serif;
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 31px;
+    text-align: left;
+    margin-bottom: 42px;
+        }
+        .detailed-image{
+            width: 771px;
+            height: 374px;
+            border-radius: 4px;
+            margin-bottom: 42px;
+        }
+        .blog-content{
+            font-family: "Inter",sans-serif;
+font-size: 20px;
+font-weight: 500;
+line-height: 30px;
+letter-spacing: 0em;
+text-align: left;
+color: #8C8C8C;
+padding-bottom: 44px;
+border-bottom: 3px solid #8C8C8C;
+        }
+         .related-blog{
+            font-family: "Inter",sans-serif;
+font-size: 30px;
+font-weight: 600;
+line-height: 36px;
+text-align: left;
+color: #0D0D0D;
+margin-top: 32px;
+margin-bottom: 40px;
+.daily-blogs {
+    flex-direction: column;
+    .blogs-sec {
+      flex-direction: row;
+      display: flex;
+      gap: 1.25vw;
+      height: 13.75vw;
+      cursor: pointer;
+      .cover-image {
+        border-radius: 0.833vw;
+        width: 14.792vw;
+        height: 10.278vw;
+        margin-top: 3.472vw;
+      }
+      .content1 {
+        gap: 1.111vw;
+        display: flex;
+        flex-direction: column;
+        margin-top: 3.472vw;
+        width: 100%;
+        .feature-head {
+          font-family: "Inter", sans-serif;
+          font-size: 1.111vw;
+          font-weight: 600;
+          line-height: 1.319vw;
+          text-align: left;
+          color: #0d0d0d;
+        }
+        .date {
+          font-family: "Inter", sans-serif;
+          font-size: 0.833vw;
+          font-weight: 400;
+          line-height: 1.042vw;
+          text-align: left;
+        }
+        .main-content {
+          overflow-y: hidden;
+          display: -webkit-box;
+          -webkit-box-orient: vertical;
+          -webkit-line-clamp: 3;
+          white-space: normal;
+          margin-right: 0.694vw;
+          font-family: "Inter", sans-serif;
+          color: #8c8c8c;
+          font-size: 0.972vw;
+          font-weight: 400;
+          line-height: 1.181vw;
+          text-align: left;
+          overflow-x: hidden;
+        }
+      }
+      .content {
+        gap: 1.111vw;
+        display: flex;
+        flex-direction: column;
+        margin-top: 3.472vw;
+        width: 22.986vw;
+        .feature-head {
+          font-family: "Inter", sans-serif;
+          font-size: 1.111vw;
+          font-weight: 600;
+          line-height: 1.319vw;
+          text-align: left;
+          color: #0d0d0d;
+        }
+        .date {
+          font-family: "Inter", sans-serif;
+          font-size: 0.833vw;
+          font-weight: 400;
+          line-height: 1.042vw;
+          text-align: left;
+        }
+        .main-content {
+          overflow-y: hidden;
+          display: -webkit-box;
+          -webkit-box-orient: vertical;
+          -webkit-line-clamp: 3;
+          white-space: normal;
+          margin-right: 0.694vw;
+          font-family: "Inter", sans-serif;
+          color: #8c8c8c;
+          font-size: 0.972vw;
+          font-weight: 400;
+          line-height: 1.181vw;
+          text-align: left;
+          overflow-x: hidden;
+        }
+      }
+    }
+  }
+         }
+    }
+}

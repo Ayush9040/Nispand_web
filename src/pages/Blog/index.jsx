@@ -6,7 +6,6 @@ import { Link, useNavigate } from 'react-router-dom';
 const Blog = () => {
   const [data, setData] = useState([]);
   const [data1, setData1] = useState([]);
-  const [data2, setData2] = useState([]);
   const [visibleItems, setVisibleItems] = useState(4);
   const navigate=useNavigate();
   const formatDate = (dateString) => {
@@ -34,7 +33,13 @@ const Blog = () => {
       
       // Set the fetched data
       console.log(response3.data.data.altTag)
-      navigate('/item', { state: { altTag: response3.data.data.altTag } })
+      navigate('/item', {
+        state: {
+          altTag: response3.data.data.altTag,
+          coverImage: response3.data.data.coverImage,
+          content: response3.data.data.content,
+        },
+      })
 
       // // Navigate to another page
       // history.push('/another-page');
@@ -74,7 +79,7 @@ const Blog = () => {
         <div className="sub-head">Yoga insights, inspiration and wisdom</div>
       </div>
       <div className="posts-sec">
-        <div className="heading">Featured posts</div>
+        <div className="heading1">Featured posts</div>
         <hr />
         <div className="featured-posts">
           {data.map((item) => (
@@ -93,7 +98,7 @@ const Blog = () => {
       </div>
       <div className="post-and-popular">
         <div className="posts-sec">
-          <div className="heading">Daily Blog</div>
+          <div className="heading1">Daily Blog</div>
           <hr />
           <div className="daily-blogs">
             {data1.slice(0, visibleItems).map((item) => (
@@ -115,7 +120,7 @@ const Blog = () => {
           </div>
         </div>
         <div className="posts-sec">
-          <div className="heading">Most Popular</div>
+          <div className="heading1">Most Popular</div>
           <hr />
           <div className="daily-blogs">
             {data1
