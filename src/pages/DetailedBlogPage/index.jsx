@@ -23,8 +23,6 @@ const DetailedBlogPage = () => {
           Authorization: `Bearer ${authToken}`,
         },
       });
-
-      // Set the fetched data
       console.log(response3.data.data.altTag)
       navigate('/item', {
         state: {
@@ -33,9 +31,7 @@ const DetailedBlogPage = () => {
           content: response3.data.data.content,
         },
       })
-
-      // // Navigate to another page
-      // history.push('/another-page');
+ window.scrollTo(0, 0);
     } catch (error) {
       console.error('Error fetching data:', error);
     }
@@ -57,19 +53,19 @@ const DetailedBlogPage = () => {
   };
   const scrollToContent = (number, index) => {
     const elements = document.getElementsByClassName('blog-content');
+    console.log(elements)
     setClickedIndex(index);
     for (let element of elements) {
       if (element.innerText.includes(number)) {
+        console.log(number)
         element.scrollIntoView({ behavior: 'smooth' });
-        break; // Stop searching after scrolling to the first matching element
+        break;
       }
     }
   };
   useEffect(() => {
     const parser = new DOMParser();
     const doc = parser.parseFromString(content, 'text/html');
-
-    // Remove 'style' attributes from all elements
     const removeStyles = (element) => {
       if (element.hasAttribute('style')) {
         element.removeAttribute('style');
