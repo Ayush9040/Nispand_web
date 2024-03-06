@@ -1,6 +1,5 @@
 .policy-section {
-  margin: 2rem 7.778vw;
-  padding: 13rem 0 0;
+  padding: 15.417vw 7.778vw 0;
   gap: 4.514vw;
   display: flex;
   .left-sec {
@@ -33,7 +32,7 @@
     .head {
       font-family: "Inter", sans-serif;
       font-size: 3.333vw;
-      font-weight: 600;
+      font-weight: 500;
       line-height: 2.778vw;
       text-align: left;
       margin-bottom: 2.778vw;
@@ -49,4 +48,25 @@
       color: #8c8c8c;
     }
   }
+}
+
+@media screen and (max-width: 600px) {
+  .policy-section {
+    padding: 32.417vw 4.071vw 0;
+    .left-sec {
+       display: none; 
+  }
+  .right-sec {
+    .head {
+    font-size: 6.107vw;
+    line-height: 7.392vw;
+    margin-bottom: 6.616vw;
+}
+.text {
+  margin-bottom: 8.667vw;
+  font-size: 4.071vw;
+  line-height: 7.125vw;
+}
+  }
+}
 }
