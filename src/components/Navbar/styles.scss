@@ -4,7 +4,7 @@ nav {
   width: 100vw;
   position: fixed;
   transition: background-color 0.3s ease;
-  height: 80px;
+  height: auto;
 }
 
 nav.scrolled {
