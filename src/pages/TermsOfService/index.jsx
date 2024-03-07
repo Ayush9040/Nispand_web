@@ -140,6 +140,7 @@ const PrivacyPolicy = () => {
           Any claim relating to Nispand shall be governed by the laws of [Your
           Country] without regard to its conflict of law provisions.
         </div>
+        
         <div className="head1" id="Other information">
           Other information
         </div>
