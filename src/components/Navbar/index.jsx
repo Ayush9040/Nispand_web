@@ -79,6 +79,9 @@ const Navbar = () => {
     setIsSidenavOpen(!isSidenavOpen);
   };
 
+  const handleButtonClick = () => {
+    window.location.href = "https://play.google.com/store/apps/details?id=com.nispand.com&hl=en_IN&gl=US";
+  };
   return (
     <nav className={`${scrolled ? "scrolled" : ""}`}>
       <div className="nav-container">
@@ -149,7 +152,7 @@ const Navbar = () => {
             >
               <button className="partner-login">Partner Login</button>
             </a>
-            <button className="download-btn">Download Nispand</button>
+            <button className="download-btn" onClick={handleButtonClick}>Download Nispand</button>
           </div>
           <img
             className="hamburger"
