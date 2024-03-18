@@ -475,12 +475,19 @@
           display: flex;
           gap: 80px;
           padding: 30px;
-          color: #abb5c5;
+          color: #0d0d0d;
           text-align: center;
           font-family: "Inter", sans-serif;
           font-size: 15px;
-          font-weight: 300;
+          font-weight: 400;
           letter-spacing: 0.2px;
+          .emp_num{
+            color: #abb5c5;
+          }
+          .emp_charge{
+            margin-top: 5px;
+            font-weight: 400;
+          }
         }
       }
 
@@ -1503,6 +1510,9 @@
               justify-content: space-between;
               margin-right: 12px;
               column-gap: 15px;
+              .emp_charge{
+                font-weight: 500;
+              }
             }
           }
         }

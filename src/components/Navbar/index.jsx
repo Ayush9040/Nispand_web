@@ -1,4 +1,4 @@
-import { Link, useLocation, useNavigate } from "react-router-dom";
+import {  useLocation, useNavigate } from "react-router-dom";
 import NispandLogo from "../../assets/Images/NispandLogo.png";
 import "./styles.scss";
 import React, { useState, useEffect } from "react";
@@ -18,7 +18,7 @@ const Navbar = () => {
   const navigate = useNavigate();
   const location = useLocation();
   const currentYear = new Date().getFullYear();
-  const [activeNavItem, setActiveNavItem] = useState(1);
+  // const [activeNavItem, setActiveNavItem] = useState(1);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -41,11 +41,9 @@ const Navbar = () => {
     switch (num) {
       case 1:
         if (location.pathname === "/") {
-          // If on the home page, scroll to the top
           window.scrollTo({ top: 0, behavior: "smooth" });
           navigate("/");
         } else {
-          // Otherwise, navigate to the home page
           navigate("/");
         }
         break;
@@ -80,8 +78,20 @@ const Navbar = () => {
   };
 
   const handleButtonClick = () => {
-    window.location.href = "https://play.google.com/store/apps/details?id=com.nispand.com&hl=en_IN&gl=US";
+    const userAgent = navigator.userAgent || navigator.vendor || window.opera;
+    
+    if (/android/i.test(userAgent)) {
+      window.location.href = "https://play.google.com/store/apps/details?id=com.nispand.com&hl=en_IN&gl=US";
+    } else if (/iPad|iPhone|iPod/i.test(userAgent)) {
+      window.location.href = "https://apps.apple.com/in/app/nispand-meditation-and-sleep/id1609608907";
+    } else if (/Macintosh|Mac OS X/i.test(userAgent)) {
+      window.location.href = "https://apps.apple.com/in/app/nispand-meditation-and-sleep/id1609608907";
+    } else {
+      window.location.href = "https://play.google.com/store/apps/details?id=com.nispand.com&hl=en_IN&gl=US";
+    }
   };
+  
+  
   return (
     <nav className={`${scrolled ? "scrolled" : ""}`}>
       <div className="nav-container">
@@ -103,14 +113,14 @@ const Navbar = () => {
               >
                 Home
               </div>
-              <div
+              {/* <div
                 className={`nav-item ${
                   location.pathname === "/blog" ? "nav-item-active" : ""
                 }`}
                 onClick={() => handleNavigation(7)}
               >
                 Blogs
-              </div>
+              </div> */}
               <div
                 className={`nav-item ${
                   location.pathname === "/about" ? "nav-item-active" : ""
@@ -149,6 +159,7 @@ const Navbar = () => {
               style={{ textDecoration: "none" }}
               href="https://business.nispand.com/auth/login"
               target="_blank"
+              rel="noopener noreferrer"
             >
               <button className="partner-login">Partner Login</button>
             </a>

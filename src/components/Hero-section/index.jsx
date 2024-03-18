@@ -1,13 +1,11 @@
 import "./styles.scss";
 import iphoneScreen from "../../assets/Icons/iphoneScreen.svg";
 import "react-phone-input-2/lib/style.css";
+import PhoneInput from "react-phone-input-2";
 import mobHeroScreen from "../../assets/Icons/mob-heroScreen.svg";
-import CustomPhoneInput from "../CustomPhoneInput";
+// import CustomPhoneInput from '../CustomPhoneInput'
 
 const HeroSection = () => {
-  const handleButtonClick = () => {
-    window.location.href = "https://www.nispand.com/free-trial";
-  };
   return (
     <div className="lines" id="home">
       <div className="hero-section">
@@ -24,17 +22,15 @@ const HeroSection = () => {
           </div>
           <div className="input-field">
             <div className="phone-input">
-              <CustomPhoneInput />
+              
+              <PhoneInput country={"in"} countryCodeEditable={true} placeholder="Enter your phone number with country code"/>
+              {/* <CustomPhoneInput /> */}
               <p>Enter your phone number with country code</p>
             </div>
-            <button onClick={handleButtonClick}>Try for Free</button>
+            <button>Try for Free</button>
           </div>
         </div>
-        <img
-          className="mobHeroScreen"
-          src={mobHeroScreen}
-          alt="Mobile Hero Screen"
-        />
+        <img className="mobHeroScreen" src={mobHeroScreen} alt="Mobile Hero Screen" />
         <div className="hero-sec-right">
           <div
             className="shadow"

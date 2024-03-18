@@ -63,9 +63,9 @@ const FooterSection = () => {
             <div className="sub-head" onClick={handleScrollToTop}>
               Home
             </div>
-            <div className="sub-head" onClick={() => handleNavigation(6)}>
+            {/* <div className="sub-head" onClick={() => handleNavigation(6)}>
               Blogs
-            </div>
+            </div> */}
             <div className="sub-head" onClick={() => handleNavigation(1)}>
               About Us
             </div>

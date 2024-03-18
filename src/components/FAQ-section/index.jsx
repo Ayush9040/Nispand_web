@@ -64,7 +64,7 @@ const FAQSection = () => {
   return (
     <div className="faq-sec">
       <div className="header">
-        <div className="heading">Frequently asked questions</div>
+        <div className="heading">Frequently Asked Questions</div>
         <div className="sub-heading">
           Everything you need to know about the product and billing.
         </div>

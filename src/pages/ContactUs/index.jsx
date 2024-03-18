@@ -1,5 +1,6 @@
 import "./styles.scss";
 import { useState } from "react";
+
 const ContactUs = () => {
   const [formData, setFormData] = useState({
     firstname: "",
@@ -8,17 +9,58 @@ const ContactUs = () => {
     phone: "",
     textArea: "",
   });
+
+  const [errors, setErrors] = useState({
+    firstname: false,
+    lastname: false,
+    email: false,
+    phone: false,
+    textArea: false,
+  });
+
   const handleChange = (e) => {
     const { name, value } = e.target;
+    let error = false;
+
+    switch (name) {
+      case "firstname":
+      case "lastname":
+        if (value.trim().length < 2) {
+          error = "Incorrect Name";
+        }
+        break;
+      case "phone":
+        if (!/^\d{10}$/.test(value)) {
+          error = "Incorrect Phone";
+        }
+        break;
+      case "email":
+        if (!/\S+@\S+\.\S+/.test(value)) {
+          error = "Incorrect Email";
+        }
+        break;
+      case "textArea":
+        if (value.trim().split(/\s+/).length < 30) {
+          error = "Message must contain at least 30 words";
+        }
+        break;
+      default:
+        break;
+    }
+
     setFormData((prevData) => ({
       ...prevData,
       [name]: value,
     }));
+    setErrors((prevErrors) => ({
+      ...prevErrors,
+      [name]: error,
+    }));
   };
+
   const handleSubmit = (e) => {
     e.preventDefault();
-    if (Object.values(formData).some((value) => value === "")) {
-      alert("Please enter all details.");
+    if (Object.values(errors).some((error) => error)) {
       return;
     }
     console.log(formData);
@@ -29,7 +71,15 @@ const ContactUs = () => {
       phone: "",
       textArea: "",
     });
+    setErrors({
+      firstname: false,
+      lastname: false,
+      email: false,
+      phone: false,
+      textArea: false,
+    });
   };
+
   return (
     <div className="wrapper">
       <div className="text-container">
@@ -41,9 +91,9 @@ const ContactUs = () => {
           We’d love to hear from you. Please fill out this form.
         </div>
       </div>
-      <form className="form-container">
-        <p className="name-container">
-          First name
+      <form className="form-container" onSubmit={handleSubmit}>
+        <p className={`name-container${errors.firstname ? ' error' : ''}`}>
+          First name *
           <input
             type="text"
             placeholder="First Name"
@@ -53,9 +103,10 @@ const ContactUs = () => {
             onChange={handleChange}
             required
           />
+          {errors.firstname && <span className="error-msg" style={{ color: 'red', fontWeight: 'bold', fontSize: '12px' }}>{errors.firstname}</span>}
         </p>
-        <p className="name-container">
-          Last name
+        <p className={`name-container${errors.lastname ? ' error' : ''}`}>
+          Last name *
           <input
             type="text"
             name="lastname"
@@ -65,9 +116,10 @@ const ContactUs = () => {
             onChange={handleChange}
             required
           />
+          {errors.lastname && <span className="error-msg" style={{ color: 'red', fontWeight: 'bold', fontSize: '12px' }}>{errors.lastname}</span>}
         </p>
-        <p className="email-container name-container">
-          Email
+        <p className={`email-container name-container${errors.email ? ' error' : ''}`}>
+          Email *
           <input
             type="email"
             name="email"
@@ -77,11 +129,12 @@ const ContactUs = () => {
             onChange={handleChange}
             required
           />
+          {errors.email && <span className="error-msg" style={{ color: 'red', fontWeight: 'bold', fontSize: '12px' }}>{errors.email}</span>}
         </p>
-        <p className="phone-container email-container name-container">
-          Phone number
+        <p className={`phone-container email-container name-container${errors.phone ? ' error' : ''}`}>
+          Phone number *
           <input
-            type="number"
+            type="text"
             name="phone"
             placeholder="Enter your Phone number"
             className="name email"
@@ -89,9 +142,10 @@ const ContactUs = () => {
             onChange={handleChange}
             required
           />
+          {errors.phone && <span className="error-msg" style={{ color: 'red', fontWeight: 'bold', fontSize: '12px' }}>{errors.phone}</span>}
         </p>
-        <p className="message-container email-container name-container">
-          Message
+        <p className={`message-container email-container name-container${errors.textArea ? ' error' : ''}`}>
+          Message *
           <textarea
             type="text"
             name="textArea"
@@ -100,12 +154,14 @@ const ContactUs = () => {
             onChange={handleChange}
             required
           ></textarea>
+          {errors.textArea && <span className="error-msg" style={{ color: 'red', fontWeight: 'bold', fontSize: '12px' }}>{errors.textArea}</span>}
         </p>
-        <button className="btn" type="submit" onClick={handleSubmit}>
+        <button className="btn" type="submit">
           Send message
         </button>
       </form>
     </div>
   );
 };
+
 export default ContactUs;

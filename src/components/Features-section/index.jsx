@@ -17,8 +17,7 @@ const FeaturesSection = () => {
             <div className="heading">Features</div>
             <div className="sub-head">Unlock Yourself</div>
             <div className="para">
-              Embrace the power of Nispand on your fingertips and embark on your
-              journey of self-discovery today
+              Embrace the power of Nispand on your fingertips and embark on your journey of self-discovery today
             </div>
           </div>
         </div>

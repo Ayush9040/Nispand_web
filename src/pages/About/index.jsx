@@ -25,6 +25,10 @@ const imgData = [
   },
 ];
 
+const readMoreClick = () => {
+  window.location.href = "https://theyogainstitute.org/our-legacy/shree-yogendra-ji";
+};
+
 const About = () => {
   return (
     <div className="about">
@@ -131,9 +135,9 @@ const About = () => {
             connection with one’s true nature, and his well- researched
             techniques have inspired inception of the Nispand App.
           </p>
-          <div className="read-more-btn">
-            <div className="text">Read More</div>
-            <img src={ArrowIcon} alt="arrow icon" />
+          <div className="read-more-btn" style={{ cursor: 'pointer'}} >
+            <p className="text" onClick={readMoreClick}>Read More</p>
+            <img src={ArrowIcon} alt="arrow icon" onClick={readMoreClick} />
           </div>
         </div>
         <div className="founder-img">
