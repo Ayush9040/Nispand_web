@@ -1,0 +1,26 @@
+.phone-cont {
+  display: flex;
+  .phone-code {
+    width: 6.165vw;
+    height: 3.142vw;
+    font-family: "Inter", sans-serif;
+    font-size: 1.198vw;
+    font-weight: 400;
+    line-height: 1.796vw;
+    padding: 0.749vw 0.898vw;
+    border-top-left-radius: 0.449vw;
+    border-bottom-left-radius: 0.449vw;
+    border: 1px solid #667085;
+  }
+  .input-cont {
+    width: 18.787vw;
+    height: 2.888vw;
+    font-family: "Inter", sans-serif;
+    font-size: 1.198vw;
+    font-weight: 400;
+    line-height: 1.796vw;
+    border-top-right-radius:0.449vw;
+    border-bottom-right-radius:0.449vw;
+    border: 1px solid #667085;
+  }
+}
