@@ -42,7 +42,33 @@
       margin-bottom: 1.5rem;
     }
 
+    .busi_heading-mob {
+      display: none;
+      color: var(--Light-Color-Text-02, #0d0d0d);
+      text-align: center;
+      font-family: "Inter", sans-serif;
+      font-size: 60px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: 72px;
+      letter-spacing: -1.2px;
+      margin-top: 2.5rem;
+      margin-bottom: 1.5rem;
+    }
+
     .busi_sub_heading {
+      color: var(--Light-Color-Text-06, #8c8c8c);
+      text-align: center;
+      font-family: "Inter", sans-serif;
+      font-size: 20px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 30px;
+      /* 150% */
+    }
+
+    .busi_sub_heading-mob {
+      display: none;
       color: var(--Light-Color-Text-06, #8c8c8c);
       text-align: center;
       font-family: "Inter", sans-serif;
@@ -57,6 +83,13 @@
       display: flex;
       justify-content: center;
       margin-top: 48px;
+    }
+
+    .busi_btn_div-mob {
+      display: none;
+      justify-content: center;
+      margin-top: 48px;
+
     }
 
     .busi_btn_div_2 {
@@ -78,7 +111,7 @@
         z-index: 8;
         right: -10%;
         // left: 0%;
-        top: 56%;
+        top: 56.8%;
         background-color: white;
 
         .logo_sec {
@@ -119,10 +152,10 @@
         margin-top: 65px;
         z-index: 2;
         position: relative;
-        left: 5%;
+        // left: 5%;
 
         img {
-          width: 1230px;
+          width: 100%;
         }
       }
     }
@@ -179,7 +212,7 @@
         font-style: normal;
         font-weight: 500;
         line-height: 26px;
-        width: 36%;
+        width: 44%;
         margin-bottom: 1.5rem;
       }
 
@@ -417,6 +450,7 @@
             width: 71%;
             height: 5px;
             background: rgb(143, 219, 219);
+            cursor: pointer;
             .progress_bar__thumb[data-lower] {
               background: url("../../assets/Icons/input-thumb.svg")   
               }
@@ -1249,16 +1283,29 @@
     padding-top: 4rem;
 
     .business_welcome {
-
+      margin-top: 4rem;
       .busi_heading {
         font-size: 30px;
+        display: none;
+      }
+      .busi_heading-mob{
+        display: block;
+        line-height: 50px;
+        font-size: 50px;
       }
 
       .busi_sub_heading {
         font-size: 12px;
+        display: none;
+      }
+      .busi_sub_heading-mob{
+        display: block;
+        line-height: 28px;
+        width: 80%;
       }
 
       .busi_btn_div {
+        display: none;
         .demo-btn {
           height: 5px;
         }
@@ -1266,6 +1313,10 @@
         .signup-btn {
           height: 5px;
         }
+      }
+
+      .busi_btn_div-mob{
+        display: flex;
       }
 
       .busi_img_sec {
@@ -1277,7 +1328,7 @@
           left: 10%;
 
           img {
-            width: 453px;
+            width: 475px;
           }
         }
 

@@ -1,5 +1,7 @@
 import "./styles.scss";
 import { useState } from "react";
+import { ToastContainer, toast } from 'react-toastify';
+import 'react-toastify/dist/ReactToastify.css';
 
 const ContactUs = () => {
   const [formData, setFormData] = useState({
@@ -58,9 +60,13 @@ const ContactUs = () => {
     }));
   };
 
+  const notify = () => toast.success("We will contact you soon!");
+  const notifyError = () => toast.error("Please enter all fields correctly")
+
   const handleSubmit = (e) => {
     e.preventDefault();
     if (Object.values(errors).some((error) => error)) {
+      notifyError()
       return;
     }
     console.log(formData);
@@ -78,6 +84,7 @@ const ContactUs = () => {
       phone: false,
       textArea: false,
     });
+    notify()
   };
 
   return (
@@ -159,6 +166,7 @@ const ContactUs = () => {
         <button className="btn" type="submit">
           Send message
         </button>
+        <ToastContainer />
       </form>
     </div>
   );

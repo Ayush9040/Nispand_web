@@ -33,16 +33,13 @@ const Blog = () => {
 
       // Set the fetched data
       console.log(response3.data.data.altTag)
-      navigate('/item', {
+      navigate(`/blog/${itemId}`, {
         state: {
-          altTag: response3.data.data.altTag,
+          altTag: response3.data.data.title,
           coverImage: response3.data.data.coverImage,
           content: response3.data.data.content,
         },
       })
-
-      // // Navigate to another page
-      // history.push('/another-page');
     } catch (error) {
       console.error('Error fetching data:', error);
     }

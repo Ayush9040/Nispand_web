@@ -39,19 +39,23 @@ const FooterSection = () => {
         navigate("/contact");
         // window.scrollTo(0, 0);
         break;
+      case 7:
+        navigate("/");
+        // window.scrollTo(0, 0);
+        break;
       default:
     }
   };
 
-  const handleScrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: "smooth", duration: 1000 });
-  };
+  // const handleScrollToTop = () => {
+  //   window.scrollTo({ top: 0, behavior: "smooth", duration: 1000 });
+  // };
 
   return (
     <div>
       <div className="footer-main-sec">
         <div className="left-sec">
-          <img src={NispandLogo} alt="Nispand Logo" />
+          <img src={NispandLogo} alt="Nispand Logo" onClick={()=>handleNavigation(7)}/>
           <div className="text">
             Join Nispand and begin your transformative journey towards
             self-awareness, mindfulness, and personal growth.
@@ -60,7 +64,7 @@ const FooterSection = () => {
         <div className="right-sec">
           <div className="headings">
             <div className="head">COMPANY</div>
-            <div className="sub-head" onClick={handleScrollToTop}>
+            <div className="sub-head" onClick={()=>handleNavigation(7)}>
               Home
             </div>
             {/* <div className="sub-head" onClick={() => handleNavigation(6)}>
@@ -87,8 +91,8 @@ const FooterSection = () => {
             <div className="sub-head">Terms of Use</div>
           </div>
           <div className="buttons">
-            <img src={AppStore} alt="App Store Logo" />
-            <img src={PlayStore} alt="Play Store Logo" />
+            <img src={AppStore} alt="App Store Logo" onClick={()=>window.open("https://apps.apple.com/in/app/nispand-meditation-and-sleep/id1609608907")}/>
+            <img src={PlayStore} alt="Play Store Logo" onClick={()=>window.open("https://play.google.com/store/apps/details?id=com.nispand.com&hl=en_IN&gl=US")}/>
           </div>
         </div>
       </div>
