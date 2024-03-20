@@ -13,25 +13,24 @@ const DetailedBlogPage = () => {
   const [numbers, setNumbers] = useState([]);
   const [clickedIndex, setClickedIndex] = useState(null);
   const navigate = useNavigate();
+  const [blogById, setBlogById] = useState([])
+  const [blogData, setBlogData] = useState([]);
 
   const fetchDataAndNavigate = async (itemId) => {
     try {
-      const authToken = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY1NzJhZmI0YmIzOWIzMDAxMjNhNjI3MiIsImlhdCI6MTY3MjIxMjY4MywiZXhwIjoxNzEzNzI0MjAwMDAwfQ.ROBLysO0IfoOGGr9TjoiGlDng42BOpE4gG97Cn-Bpxs";
-      console.log(itemId)
-      const response3 = await axios.get(`https://back-end-preprod.nispand.com/v2/blogs/getById/${itemId}`, {
-        headers: {
-          Authorization: `Bearer ${authToken}`,
-        },
-      });
-      console.log(response3.data.data.altTag)
-      navigate('/item', {
+      console.log(itemId);
+      const response3 = await axios.get(`https://back-end-preprod.nispand.com/v2/blogs/getById/${itemId}`);
+      console.log(response3, 'title');
+      setBlogById(response3)
+      console.log(blogById, 'byid')
+      navigate(`/blog/${itemId}`, {
         state: {
-          altTag: response3.data.data.altTag,
+          altTag: response3.data.data.title,
           coverImage: response3.data.data.coverImage,
           content: response3.data.data.content,
         },
-      })
- window.scrollTo(0, 0);
+      });
+      window.scrollTo(0, 0);
     } catch (error) {
       console.error('Error fetching data:', error);
     }
@@ -104,6 +103,7 @@ const DetailedBlogPage = () => {
     };
 
     fetchData();
+    console.log(data1, 'data1')
     extractSpanContents(doc.body);
     removeStyles(doc.body);
 
@@ -122,7 +122,10 @@ const DetailedBlogPage = () => {
         ))}
       </div>
       <div className='right-sec'>
-        <div className='heading'>{altTag}</div>
+        <div style={{display: 'flex', justifyContent: 'space-between'}}>
+        <p className='heading'>{altTag}</p>
+        <p className='heading-btn' onClick={()=>(navigate('/blog'))}>Go Back</p>
+        </div>
         <img src={coverImage} className='detailed-image' />
         {/* <div className='content'>{removeHtmlTags(content)}</div> */}
         <div className='blog-content' dangerouslySetInnerHTML={{ __html: sanitizedContent }} />

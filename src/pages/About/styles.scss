@@ -30,6 +30,7 @@
       font-weight: 400;
       font-size: 1.25em;
       color: #667085;
+      text-align: justify;
     }
   }
 
@@ -513,8 +514,13 @@
         padding: 0 0 0 3rem;
 
         .team-img {
+          img{
+
+            margin: 16px 0;
+          }
           .team-name {
             font-size: 18px;
+            
           }
           .team-designation {
             font-size: 16px;
@@ -528,6 +534,11 @@
       margin-top: 1rem;
       .founder-info {
         width: 100%;
+        .read-more-btn{
+          .text{
+            font-size: 3vw;
+          }
+        }
       }
 
       .founder-img {

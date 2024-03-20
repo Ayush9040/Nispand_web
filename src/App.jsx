@@ -33,7 +33,7 @@ function App() {
         <Route path="/privacy" element={<PrivacyPolicy />} />
         <Route path="/terms" element={<Terms />} />
         <Route path="/blog" element={<Blog />} />
-        <Route path="/item" element={<DetailedBlogPage />} />
+        <Route path="/blog/*" element={<DetailedBlogPage />} />
         <Route path="/contact" element={<ContactUs />} />
       </Routes>
       <FooterSection />

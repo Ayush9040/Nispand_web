@@ -65,6 +65,9 @@ const Navbar = () => {
       case 7:
         navigate("/blog");
         break;
+        case 8:
+        navigate("/contact");
+        break;
       default:
     }
   };
@@ -254,7 +257,10 @@ const Navbar = () => {
                             to="Analytics"
                             smooth={true}
                             duration={500}
-                            onClick={handleMain}
+                            onClick={() => {
+                              handleMain();
+                              handleNavigation(8);
+                            }}
                           >
                             Contact
                           </ScrollLink>

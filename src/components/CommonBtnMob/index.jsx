@@ -1,14 +1,14 @@
 import React from "react";
 import "./styles.scss";
 
-const CommonBtn = ({ text, btnType, icon, isColor, btnBorder, btnAction, padding }) => {
+const CommonBtnMob = ({ text, btnType, icon, isColor, btnBorder, btnAction, padding, width, alignContent }) => {
   return (
     <>
       <button
         className={
           btnType === "solid" ? "global_btn solid" : "global_btn highlighted"
         }
-        style={{ background: isColor, border: btnBorder , padding : padding}}
+        style={{ background: isColor, border: btnBorder , padding : padding, width : width, alignContent : alignContent , display: "flex", justifyContent: "center"}}
         onClick={btnAction}
       >
         <div className="global_btn_text">
@@ -20,4 +20,4 @@ const CommonBtn = ({ text, btnType, icon, isColor, btnBorder, btnAction, padding
   );
 };
 
-export default CommonBtn;
+export default CommonBtnMob;

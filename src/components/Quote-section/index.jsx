@@ -1,6 +1,8 @@
 import "./styles.scss";
 import ChevronRight from "../../assets/Icons/chevronRight.svg";
 import ChevronLeft from "../../assets/Icons/chevronLeft.svg";
+import ChevronRightMob from "../../assets/Icons/chevronRightMob.svg";
+import ChevronLeftMob from "../../assets/Icons/chevronLeftMob.svg";
 import React, { useState } from "react";
 
 const QuoteSection = () => {
@@ -26,8 +28,6 @@ const QuoteSection = () => {
     },
   ];
 
-  const currentTestimonial = testimonials[currentTestimonialIndex];
-
   const handleChevronLeftClick = () => {
     setCurrentTestimonialIndex((prevIndex) =>
       prevIndex === 0 ? testimonials.length - 1 : prevIndex - 1
@@ -45,18 +45,26 @@ const QuoteSection = () => {
       <img
         src={ChevronLeft}
         alt="Chevron Left"
+        className="chevron-left"
         onClick={handleChevronLeftClick}
       />
       <div className="content-container">
-        <div className="para">{currentTestimonial.content}</div>
-        <div className="author">{currentTestimonial.author}</div>
-        <div className="founder">{currentTestimonial.founder}</div>
+        <div className="para">{testimonials[currentTestimonialIndex].content}</div>
+        <div className="author">{testimonials[currentTestimonialIndex].author}</div>
+        <div className="founder">{testimonials[currentTestimonialIndex].founder}</div>
       </div>
       <img
         src={ChevronRight}
         alt="Chevron Right"
+        className="chevron-right"
         onClick={handleChevronRightClick}
       />
+      {/* <img
+        src={ChevronRight}
+        alt="Chevron Right Mob"
+        className="chevron-right"
+        onClick={handleChevronRightClick}
+      /> */}
     </div>
   );
 };

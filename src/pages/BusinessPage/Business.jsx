@@ -149,10 +149,15 @@ const BusinessPage = () => {
       <div className="business_page">
         <section className="business_welcome">
           <div className="busi_heading">Welcome to Nispand Business</div>
+          <div className="busi_heading-mob">Beautiful analytics to grow smarter</div>
           <div className="busi_sub_heading">
             Unlock Peak Performance: Destress, Boost Productivity, and Enhance
             Focus.
           </div>
+          <div className="busi_sub_heading-mob">
+          Powerful, self-serve product and growth analytics to help you convert, engage, and retain more users. Trusted by over 4,000 startups.
+          </div>
+          
           <div className="busi_sub_heading">
             Trusted by premier institutions and fortune 500 companies
           </div>
@@ -171,6 +176,17 @@ const BusinessPage = () => {
               padding="16px 28px"
               isColor="#1C3879"
               btnAction={btnAction}
+            />
+          </div>
+          <div className="busi_btn_div-mob">
+          <CommonBtnMob
+              btnType="solid"
+              text="Sign up"
+              padding="16px 28px"
+              isColor="#7F56D9"
+              btnAction={btnAction}
+              width="400px"
+              alignContent="center"
             />
           </div>
           <div className="busi_btn_div_2">
@@ -350,16 +366,15 @@ const BusinessPage = () => {
                 value={selectedRange}
                 onChange={handleRangeChange}
                 className="progress_bar"
-                list="steplist"
-              />
-              <datalist id="steplist">
-                <option value="0" />
-                <option value="1" />
-                <option value="2" />
-                <option value="3" />
-                <option value="4" />
-                <option value="5" />
-              </datalist>
+              ></input>
+              {/* <datalist className="datalist" id="steplist">
+                <option className="datalist-options" value="0" />
+                <option className="datalist-options" value="1" />
+                <option className="datalist-options" value="2" />
+                <option className="datalist-options" value="3" />
+                <option className="datalist-options" value="4" />
+                <option className="datalist-options" value="5" />
+              </datalist> */}
 
               <div className="employee_count_div">{renderEmployeeCount()}
               {/* <p>₹1800 infrastructure fee</p> */}

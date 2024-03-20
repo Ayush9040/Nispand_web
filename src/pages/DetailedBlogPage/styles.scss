@@ -9,12 +9,13 @@
 
         .span-content {
             font-family: "Inter", sans-serif;
-            font-size: 1.667vw;
+            font-size: 1.267vw;
             font-weight: 400;
             line-height: 1.944vw;
             text-align: left;
             color: #8C8C8C;
             margin-bottom: 1.389vw;
+            cursor: pointer;
         }
         .clicked {
             color: #1C3879!important;
@@ -22,7 +23,7 @@
 
         .head {
             font-family: "Inter", sans-serif;
-            font-size: 1.667vw;
+            font-size: 1.267vw;
             font-weight: 600;
             line-height: 1.944vw;
             text-align: left;
@@ -43,6 +44,19 @@
             text-align: left;
             margin-bottom: 2.917vw;
             text-transform: capitalize;
+        }
+
+        .heading-btn {
+            padding-top: 8rem;
+            font-family: "Inter", sans-serif;
+            font-size: 1.16vw;
+            font-weight: 600;
+            line-height: 2.153vw;
+            text-align: left;
+            margin-bottom: 2.917vw;
+            text-transform: capitalize;
+            color: #1C3879;
+            cursor: pointer;
         }
 
         .detailed-image {
