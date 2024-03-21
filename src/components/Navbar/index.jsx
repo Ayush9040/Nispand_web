@@ -236,7 +236,7 @@ const Navbar = () => {
                               handleNavigation(7);
                             }}
                           >
-                            Home
+                            Blog
                           </ScrollLink>
                         </p>
                         <p>
