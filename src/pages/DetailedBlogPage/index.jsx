@@ -124,7 +124,7 @@ const DetailedBlogPage = () => {
       <div className='right-sec'>
         <div style={{display: 'flex', justifyContent: 'space-between'}}>
         <p className='heading'>{altTag}</p>
-        <p className='heading-btn' onClick={()=>(navigate('/blog'))}>Go Back</p>
+        <span className='heading-btn' onClick={()=>(navigate('/blog'))}>Go Back</span>
         </div>
         <img src={coverImage} className='detailed-image' />
         {/* <div className='content'>{removeHtmlTags(content)}</div> */}

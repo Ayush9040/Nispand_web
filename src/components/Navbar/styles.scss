@@ -27,7 +27,7 @@ nav.scrolled {
   border-bottom: 1px solid #f2f4f7;
   height: 100%;
   .nav-wrapper {
-    padding: 0 2.222vw;
+    padding: 0 3.222vw;
     justify-content: space-between;
     display: flex;
     align-items: center;
@@ -106,9 +106,9 @@ nav.scrolled {
 }
 
 @media screen and (max-width: 1025px) {
-  nav {
-    height: auto;
-  }
+  // nav {
+  //   height: auto;
+  // }
 }
 
 @media screen and (max-width: 1000px) {

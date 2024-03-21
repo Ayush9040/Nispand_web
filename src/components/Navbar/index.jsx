@@ -116,14 +116,14 @@ const Navbar = () => {
               >
                 Home
               </div>
-              {/* <div
+              <div
                 className={`nav-item ${
                   location.pathname === "/blog" ? "nav-item-active" : ""
                 }`}
                 onClick={() => handleNavigation(7)}
               >
                 Blogs
-              </div> */}
+              </div>
               <div
                 className={`nav-item ${
                   location.pathname === "/about" ? "nav-item-active" : ""
@@ -224,6 +224,19 @@ const Navbar = () => {
                             onClick={handleMain}
                           >
                             Home
+                          </ScrollLink>
+                        </p>
+                        <p>
+                          <ScrollLink
+                            to="home"
+                            smooth={true}
+                            duration={500}
+                            onClick={() => {
+                              handleMain();
+                              handleNavigation(7);
+                            }}
+                          >
+                            Blog
                           </ScrollLink>
                         </p>
                         <p>
