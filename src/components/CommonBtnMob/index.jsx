@@ -11,7 +11,7 @@ const CommonBtnMob = ({ text, btnType, icon, isColor, btnBorder, btnAction, padd
       setWidth(newWidth);
     };
 
-    handleResize(); // Set initial width
+    handleResize(); 
     window.addEventListener('resize', handleResize);
 
     return () => {

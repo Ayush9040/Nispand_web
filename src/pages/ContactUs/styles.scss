@@ -107,9 +107,9 @@
   }
 }
 
-@media screen and (max-width: 600px) {
+@media screen and (max-width: 580px) {
   .wrapper {
-    padding: 30vw 4.071vw 6vw 5.556vw;
+    padding: 30vw 4.071vw 6vw 4.071vw;
     gap: 10.178vw;
     .text-container {
       gap: 2.036vw;
@@ -135,7 +135,7 @@
     }
     .form-container {
       display: flex;
-      width: 89.059vw;
+      width: 80.059vw;
       flex-direction: column;
       .btn {
         height: 12.214vw;
@@ -158,8 +158,73 @@
           height: 32.57vw !important;
         }
         .name {
-          width: 100%;
-          height: 12.214vw;
+          width: 90%;
+          height: 6.214vw;
+          border-radius: 2.036vw;
+          padding: 3.053vw 4.071vw;
+          margin-right: 0;
+          font-size: 4.071vw;
+          line-height: 6.107vw;
+          font-weight: 400;
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .wrapper {
+    padding: 30vw 4.071vw 6vw 1.556vw;
+    gap: 5.178vw;
+    .text-container {
+      gap: 2.036vw;
+      display: flex;
+      flex-direction: column;
+      .sub-head {
+        font-size: 3.562vw;
+        line-height: 4.31vw;
+      }
+      .head-container {
+        gap: 1.018vw;
+        .head {
+          font-weight: 500;
+          font-size: 3.562vw;
+          line-height: 6.107vw;
+        }
+        .main-head {
+          font-size: 6.107vw;
+          line-height: 7.392vw;
+          letter-spacing: 0.509vw;
+        }
+      }
+    }
+    .form-container {
+      display: flex;
+      width: 80.059vw;
+      flex-direction: column;
+      .btn {
+        height: 12.214vw;
+        width: 100%;
+        font-size: 4.071vw;
+        line-height: 6.107vw;
+        border-radius: 2.036vw;
+      }
+      .message-container {
+        margin-bottom: 9.16vw;
+      }
+      p {
+        margin-bottom: 5.089vw;
+      }
+      .name-container {
+        font-size: 3.562vw;
+        line-height: 5.089vw;
+        gap: 1.527vw;
+        .area {
+          height: 32.57vw !important;
+        }
+        .name {
+          width: 88%;
+          height: 4.214vw;
           border-radius: 2.036vw;
           padding: 3.053vw 4.071vw;
           margin-right: 0;

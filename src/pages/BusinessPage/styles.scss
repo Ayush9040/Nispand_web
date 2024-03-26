@@ -253,6 +253,13 @@
         filter: blur(35px);
         z-index: 0;
       }
+      .busi_btn_div {
+        display: none;
+      }
+
+      .busi_btn_div-mob{
+        display: flex;
+      }
 
       .customer_div {
         display: flex;
@@ -374,6 +381,17 @@
         /* 126.667% */
       }
 
+      .jour_heading-mob {
+        display: none;
+        color: var(--Light-Color-Text-02, #0d0d0d);
+        font-family: "Inter", sans-serif;
+        font-size: 30px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 38px;
+        /* 126.667% */
+      }
+
       .jour_subheading {
         color: var(--Light-Color-Brand-primary, #1c3879);
         font-family: "Inter", sans-serif;
@@ -383,7 +401,8 @@
         line-height: 30px;
         /* 150% */
       }
-      .btn-holderMob{
+
+      .btn-holderMob {
         display: none;
       }
     }
@@ -445,19 +464,20 @@
         box-shadow: 0px 18px 36px -18px rgba(0, 0, 0, 0.3),
           0px 30px 60px -12px rgba(50, 50, 93, 0.25);
 
-          
-          .progress_bar {
-            width: 71%;
-            height: 5px;
-            background: rgb(143, 219, 219);
-            cursor: pointer;
-            .progress_bar__thumb[data-lower] {
-              background: url("../../assets/Icons/input-thumb.svg")   
-              }
-          }
 
-          
-          
+        .progress_bar {
+          width: 71%;
+          height: 5px;
+          background: rgb(143, 219, 219);
+          cursor: pointer;
+
+          .progress_bar__thumb[data-lower] {
+            background: url("../../assets/Icons/input-thumb.svg")
+          }
+        }
+
+
+
         .price_amt {
           display: flex;
           // width: 966px;
@@ -515,10 +535,12 @@
           font-size: 15px;
           font-weight: 400;
           letter-spacing: 0.2px;
-          .emp_num{
+
+          .emp_num {
             color: #abb5c5;
           }
-          .emp_charge{
+
+          .emp_charge {
             margin-top: 5px;
             font-weight: 400;
           }
@@ -611,6 +633,7 @@
     .business_welcome {
       .busi_img_sec {
         width: 80%;
+
         .logo_div {
           width: 130%;
           right: -18%;
@@ -654,9 +677,10 @@
         .logo_div {
           width: 143%;
           left: -3%;
+
           .logo_sec {
             margin-right: 15rem;
-        }
+          }
 
         }
       }
@@ -873,16 +897,21 @@
       .meditation_div {
         margin-top: -3rem;
       }
+
       .busi_img_sec {
         width: 740px;
+
         .logo_div {
           margin-left: -56px;
+
           .logo_sec {
             margin-right: 4rem;
+          }
         }
-      }
+
         .busi_img {
-          width:875px;;
+          width: 875px;
+          ;
           left: 0%;
 
           img {
@@ -1284,11 +1313,13 @@
 
     .business_welcome {
       margin-top: 4rem;
+
       .busi_heading {
         font-size: 30px;
         display: none;
       }
-      .busi_heading-mob{
+
+      .busi_heading-mob {
         display: block;
         line-height: 50px;
         font-size: 50px;
@@ -1298,7 +1329,8 @@
         font-size: 12px;
         display: none;
       }
-      .busi_sub_heading-mob{
+
+      .busi_sub_heading-mob {
         display: block;
         line-height: 28px;
         width: 80%;
@@ -1306,16 +1338,9 @@
 
       .busi_btn_div {
         display: none;
-        .demo-btn {
-          height: 5px;
-        }
-
-        .signup-btn {
-          height: 5px;
-        }
       }
 
-      .busi_btn_div-mob{
+      .busi_btn_div-mob {
         display: flex;
       }
 
@@ -1325,7 +1350,7 @@
 
         .busi_img {
           width: 475px;
-          left: 10%;
+          left: 9%;
 
           img {
             width: 475px;
@@ -1345,9 +1370,9 @@
           .logo_sec {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
-      gap: 10px; 
-      margin: 2rem;
-      margin-left: 8rem;
+            gap: 10px;
+            // margin: 2rem;
+            margin-left: 10rem;
 
             .logo_text_div {
               gap: 1rem;
@@ -1379,6 +1404,7 @@
 
       .meditation_div {
         margin-top: 0;
+
         .medi_heading {
           font-size: 16px;
           font-weight: 700;
@@ -1393,7 +1419,7 @@
         }
 
         .medi_img_sec {
-          height: 700px;
+          height: 425px;
           display: flex;
           justify-content: center;
           flex-direction: column;
@@ -1427,7 +1453,7 @@
               font-size: 20px;
               line-height: 20px;
             }
-  
+
             .cust_sub_heading {
               color: var(--Light-Color-Text-06, #8C8C8C);
             }
@@ -1441,7 +1467,14 @@
         flex-direction: column;
 
         .jour_heading {
+          display: none;
           font-size: 30px;
+          font-weight: 600;
+          line-height: 38px;
+        }
+        .jour_heading-mob {
+          display: block;
+          font-size: 25px;
           font-weight: 600;
           line-height: 38px;
         }
@@ -1450,11 +1483,12 @@
           font-size: 20px;
           line-height: 30px;
         }
-        .btn-holder{
+
+        .btn-holder {
           display: none;
         }
 
-        .btn-holderMob{
+        .btn-holderMob {
           display: block;
           margin-top: 1rem;
         }
@@ -1556,12 +1590,13 @@
             font-size: 12px;
             flex-direction: column;
 
-            .emp_count_pp{
+            .emp_count_pp {
               display: flex;
               justify-content: space-between;
               margin-right: 12px;
               column-gap: 15px;
-              .emp_charge{
+
+              .emp_charge {
                 font-weight: 500;
               }
             }

@@ -2,6 +2,7 @@
 import React, { useState } from "react";
 import CommonBtn from "../../components/CommonBtn";
 import CommonBtnMob from "../../components/CommonBtnMob";
+import CommonBtnMobGS from "../../components/CommonBtnMobGS";
 // import Navbar from "../../components/Navbar";
 import "./styles.scss";
 import playBtn from "../../assets/Icons/play-circle.svg";
@@ -243,9 +244,26 @@ const BusinessPage = () => {
               wellness, foster a positive work environment, and cultivate a
               healthy work-life balance.
             </div>
+            <div className="busi_btn_div">
+            <CommonBtn
+              btnType="highlighted"
+              text="Demo"
+              isColor="#fff"
+              icon={playBtn}
+              btnBorder="1px solid #D0D5DD"
+              padding="16px 28px"
+            />
             <CommonBtn
               btnType="solid"
-              text="Get started now"
+              text="Sign up"
+              padding="16px 28px"
+              isColor="#1C3879"
+              btnAction={btnAction}
+            />
+          </div>
+            <CommonBtn
+              btnType="solid"
+              text="Explore More"
               isColor="#0d0d0d"
               btnBorder="1px solid #fff"
               padding="16px 28px"
@@ -326,9 +344,11 @@ const BusinessPage = () => {
               <div className="jour_heading">
                 Start your 30-day journey with us
               </div>
+              <div className="jour_heading-mob">
+                Start your free trial
+              </div>
               <div className="jour_subheading">
-                Join over 100+ organisations already empowering their teams with
-                Nispand.
+                Join over 100+ organisations already empowering their teams with Nispand.
               </div>
             </div>
             <div className="btn-holder">
@@ -340,11 +360,11 @@ const BusinessPage = () => {
               />
             </div>
             <div className="btn-holderMob">
-              <CommonBtnMob
+              <CommonBtnMobGS
                 text="Get started"
                 btnType="solid"
                 isColor="#1C3879"
-                padding="18px 158px"
+                padding="18px 15px"
                 btnAction={btnAction}
               />
             </div>
