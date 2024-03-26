@@ -1,4 +1,4 @@
-import {  useLocation, useNavigate } from "react-router-dom";
+import { useLocation, useNavigate } from "react-router-dom";
 import NispandLogo from "../../assets/Images/NispandLogo.png";
 import "./styles.scss";
 import React, { useState, useEffect } from "react";
@@ -29,7 +29,7 @@ const Navbar = () => {
     return () => {
       window.removeEventListener("scroll", handleScroll);
       import("bootstrap/dist/js/bootstrap.bundle.min.js")
-        .then((bootstrap) => {})
+        .then((bootstrap) => { })
         .catch((error) => {
           console.error("Error loading Bootstrap:", error);
           console.log("Error loading Bootstrap:", error);
@@ -65,7 +65,7 @@ const Navbar = () => {
       case 7:
         navigate("/blog");
         break;
-        case 8:
+      case 8:
         navigate("/contact");
         break;
       default:
@@ -82,7 +82,7 @@ const Navbar = () => {
 
   const handleButtonClick = () => {
     const userAgent = navigator.userAgent || navigator.vendor || window.opera;
-    
+
     if (/android/i.test(userAgent)) {
       window.location.href = "https://play.google.com/store/apps/details?id=com.nispand.com&hl=en_IN&gl=US";
     } else if (/iPad|iPhone|iPod/i.test(userAgent)) {
@@ -93,8 +93,8 @@ const Navbar = () => {
       window.location.href = "https://play.google.com/store/apps/details?id=com.nispand.com&hl=en_IN&gl=US";
     }
   };
-  
-  
+
+
   return (
     <nav className={`${scrolled ? "scrolled" : ""}`}>
       <div className="nav-container">
@@ -109,25 +109,22 @@ const Navbar = () => {
             </div>
             <div className="nav-items">
               <div
-                className={`nav-item ${
-                  location.pathname === "/" ? "nav-item-active" : ""
-                }`}
+                className={`nav-item ${location.pathname === "/" ? "nav-item-active" : ""
+                  }`}
                 onClick={() => handleNavigation(1)}
               >
                 Home
               </div>
               <div
-                className={`nav-item ${
-                  location.pathname === "/blog" ? "nav-item-active" : ""
-                }`}
+                className={`nav-item ${location.pathname === "/blog" ? "nav-item-active" : ""
+                  }`}
                 onClick={() => handleNavigation(7)}
               >
                 Blogs
               </div>
               <div
-                className={`nav-item ${
-                  location.pathname === "/about" ? "nav-item-active" : ""
-                }`}
+                className={`nav-item ${location.pathname === "/about" ? "nav-item-active" : ""
+                  }`}
                 onClick={() => handleNavigation(2)}
               >
                 About Us
@@ -139,18 +136,16 @@ const Navbar = () => {
                 onClick={() => {
                   handleNavigation(6);
                 }}
-                className={`nav-item ${
-                  location.pathname === "/#pricing" ? "nav-item-active" : ""
-                }`}
+                className={`nav-item ${location.pathname === "/#pricing" ? "nav-item-active" : ""
+                  }`}
                 style={{ textDecoration: "none" }}
               >
                 Pricing
               </ScrollLink>
 
               <div
-                className={`nav-item ${
-                  location.pathname === "/business" ? "nav-item-active" : ""
-                }`}
+                className={`nav-item ${location.pathname === "/business" ? "nav-item-active" : ""
+                  }`}
                 onClick={() => handleNavigation(3)}
               >
                 Business
@@ -221,7 +216,10 @@ const Navbar = () => {
                             to="home"
                             smooth={true}
                             duration={500}
-                            onClick={handleMain}
+                            onClick={() => {
+                              handleMain();
+                              handleNavigation(1);
+                            }}
                           >
                             Home
                           </ScrollLink>
@@ -335,6 +333,18 @@ const Navbar = () => {
                       </div>
                     </div>
                   </div>
+
+                  <div className="">
+            <a
+              style={{ textDecoration: "none", marginRight: '25px' }}
+              href="https://business.nispand.com/auth/login"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Partner Login
+            </a>
+            <a className="download-btn" onClick={handleButtonClick}>Download Nispand</a>
+          </div>
                 </div>
                 <div className="accordian5">
                   <div>
@@ -343,9 +353,9 @@ const Navbar = () => {
                         <div className="call-us2">We are social</div>
                       </div>
                       <div className="d-flex pt-16">
-                        <img src={TwitterIcon} alt="Twitter Icon" />
-                        <img src={LinkedInIcon} alt="LinkedInIcon Icon" />
-                        <img src={FacebookIcon} alt="Facebook Icon" />
+                        <img src={TwitterIcon} alt="Twitter Icon" onClick={() => window.open("https://twitter.com/NispandApp", "_blank")} />
+                        <img src={LinkedInIcon} alt="LinkedIn Icon" onClick={() => window.open("https://www.linkedin.com/company/nispand/about/", "_blank")} />
+                        <img src={FacebookIcon} alt="Facebook Icon" onClick={() => window.open("https://www.facebook.com/Nispand.TheYogaInstitute", "_blank")} />
                         <img src={GithubIcon} alt="Github Icon" />
                         <img src={HandsIcon} alt="Hands Icon" />
                         <img src={DribbleIcon} alt="Dribble Icon" />
