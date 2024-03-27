@@ -1,0 +1,196 @@
+.ask-ques {
+    margin: 4.444vw 7.778vw 0 7.778vw;
+
+    .container {
+        padding: 6.222vw;
+        // background-color: #eaeffa;
+        background: var(--Gray-50, #f9fafb);
+        border-radius: 4.267vw;
+        gap: 2.222vw;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        width: 84.444vw;
+
+        img {
+            width: 8.333vw;
+            height: 3.194vw;
+        }
+
+        .heading {
+            color: #101828;
+            font-size: 1.389vw;
+            font-family: "Inter", sans-serif;
+            font-weight: 500;
+            line-height: 2.083vw;
+            word-wrap: break-word;
+        }
+
+        .sub-heading {
+            color: #667085;
+            font-size: 1.25vw;
+            font-family: "Inter", sans-serif;
+            font-weight: 400;
+            line-height: 1.944vw;
+            word-wrap: break-word;
+        }
+    }
+
+    .ques-btn {
+        width: 9.028vw;
+        height: 3.056vw;
+        border: 1px solid #1c3879;
+        border-radius: 8px;
+        background-color: #1c3879;
+        color: white;
+        font-size: 1.111vw;
+        font-weight: 600;
+        font-family: "Inter", sans-serif;
+        line-height: 1.667vw;
+        padding: 0.694vw 0.833vw;
+    }
+}
+
+@media (max-width: 1440px) {
+    .ask-ques {
+        .container {
+          padding: 5%;
+          border-radius: 25px;
+        }
+      }
+}
+
+@media (max-width: 1366px) {
+    .ask-ques {
+        .container {
+          padding: 5%;
+          border-radius: 25px;
+        }
+      }
+}
+
+@media (max-width: 1024px) {
+    .ask-ques {
+        .container {
+          // width: 100%;
+          padding: 5%;
+          border-radius: 25px;
+        }
+      }
+}
+
+@media (max-width: 768px) {
+    .ask-ques {
+        margin: 4.444vw 7.778vw 0 7.778vw;
+
+        .container {
+          padding: 6.222vw;
+          // background-color: #eaeffa;
+          background: var(--Gray-50, #f9fafb);
+          border-radius: 4.267vw;
+          gap: 2.222vw;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          text-align: center;
+          width: 84.444vw;
+
+          img {
+            width: 8.333vw;
+            height: 3.194vw;
+          }
+
+          .heading {
+            color: #101828;
+            font-size: 1.389vw;
+            font-family: "Inter", sans-serif;
+            font-weight: 500;
+            line-height: 2.083vw;
+            word-wrap: break-word;
+          }
+
+          .sub-heading {
+            color: #667085;
+            font-size: 1.25vw;
+            font-family: "Inter", sans-serif;
+            font-weight: 400;
+            line-height: 1.944vw;
+            word-wrap: break-word;
+          }
+        }
+
+        .ques-btn {
+          width: 9.028vw;
+          height: 3.056vw;
+          border: 1px solid #1c3879;
+          border-radius: 8px;
+          background-color: #1c3879;
+          color: white;
+          font-size: 1.111vw;
+          font-weight: 600;
+          font-family: "Inter", sans-serif;
+          line-height: 1.667vw;
+          padding: 0.694vw 0.833vw;
+        }
+      }
+}
+
+@media (max-width: 580px) {
+    .ask-ques {
+        margin: 22.444vw 7.778vw 0 7.778vw;
+
+        .container {
+          padding: 6.222vw;
+          // background-color: #eaeffa;
+          background: var(--Gray-50, #f9fafb);
+          border-radius: 4.267vw;
+          gap: 2.222vw;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          text-align: center;
+          width: 84.444vw;
+
+          img {
+            width: 20.333vw;
+            height: 10.194vw;
+          }
+
+          .heading {
+            color: #101828;
+            font-size: 3.389vw;
+            font-family: "Inter", sans-serif;
+            font-weight: 500;
+            line-height: 6.083vw;
+            word-wrap: break-word;
+          }
+
+          .sub-heading {
+            color: #667085;
+            font-size: 2.25vw;
+            font-family: "Inter", sans-serif;
+            font-weight: 400;
+            line-height: 3.944vw;
+            word-wrap: break-word;
+          }
+        }
+
+        .ques-btn {
+          width: 26.028vw;
+          height: 12.056vw;
+          border: 1px solid #1c3879;
+          border-radius: 8px;
+          background-color: #1c3879;
+          color: white;
+          font-size: 3.111vw;
+          font-weight: 600;
+          font-family: "Inter", sans-serif;
+          line-height: 4.667vw;
+          padding: 0.694vw 0.833vw;
+        }
+      }
+}

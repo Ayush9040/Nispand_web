@@ -1,0 +1,250 @@
+.meditation_div {
+    background: var(--Black-5, #0d0d0d);
+    z-index: 4;
+    width: 100%;
+    margin-top: -10rem;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    min-height: 100%;
+    height: 100%;
+
+
+    .medi_heading {
+        color: var(--base-white, #fff);
+        text-align: center;
+        font-family: "Inter", sans-serif;
+        font-size: 42px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 48px;
+        margin-top: 5rem;
+    }
+
+    .medi_sub_heading {
+        color: var(--Gray-300, #d0d5dd);
+        text-align: center;
+        font-family: "Inter", sans-serif;
+        font-size: 18px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 26px;
+        width: 44%;
+        margin-bottom: 1.5rem;
+    }
+
+    .medi_img_sec {
+        // margin-top:3.5rem;
+        position: relative;
+        // width: 1400px;
+        height: 700px;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        z-index: 3;
+
+        .medi_img {
+            z-index: 2;
+            position: relative;
+
+            img {
+                height: 600px;
+                width: 800px;
+            }
+        }
+    }
+
+    .medi_img_sec:after {
+        margin-left: -3.5rem;
+        content: "";
+        position: absolute;
+        width: 900px;
+        height: 720px;
+        background: linear-gradient(90deg,
+                rgba(68, 188, 255, 0.3) -0.55%,
+                rgba(68, 176, 255, 0.3) 22.86%,
+                rgba(255, 68, 236, 0.3) 48.36%,
+                rgba(255, 68, 236, 0.3) 73.33%,
+                rgba(255, 103, 94, 0.3) 99.34%);
+        box-shadow: 0px 0px 70px rgba(0, 0, 0, 0.3);
+        filter: blur(35px);
+        z-index: 0;
+    }
+
+    .busi_btn_div {
+        display: none;
+    }
+
+    .busi_btn_div-mob {
+        display: flex;
+    }
+
+    .customer_div {
+        display: flex;
+        align-items: center;
+        gap: 32px;
+        width: 75%;
+        margin: 3rem 0 7rem 0;
+
+        .cust_sec {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            flex: 1 0 0;
+
+            .cust_heading {
+                color: var(--Light-Color-Text-01, #fff);
+                text-align: center;
+                font-family: "Inter", sans-serif;
+                font-size: 20px;
+                font-style: normal;
+                font-weight: 500;
+                line-height: 30px;
+
+                /* 150% */
+            }
+
+            .cust_sub_heading {
+                color: var(--Light-Color-Text-06, #8C8C8C);
+                text-align: center;
+                font-family: "Inter", sans-serif;
+                font-size: 16px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: 24px;
+                /* 150% */
+            }
+        }
+    }
+}
+
+@media (max-width: 1024px) {
+    .meditation_div {
+        margin-top: -3rem;
+      }
+}
+
+@media (max-width: 768px) {
+    .meditation_div {
+        margin-top: 0;
+
+        .medi_heading {
+          font-size: 16px;
+          font-weight: 700;
+          margin-top: 7rem;
+        }
+
+        .medi_sub_heading {
+          font-size: 14px;
+          line-height: 26px;
+          width: 60%;
+          margin-bottom: 1.5rem;
+        }
+
+        .medi_img_sec {
+          height: 425px;
+          display: flex;
+          justify-content: center;
+          flex-direction: column;
+          z-index: 3;
+
+          .medi_img {
+            z-index: 2;
+            position: relative;
+
+            img {
+              height: 300px;
+              width: 500px;
+            }
+          }
+        }
+
+        .medi_img_sec:after {
+          height: 330px;
+          width: 580px;
+        }
+
+        .customer_div {
+          flex-direction: column;
+          width: 80%;
+          margin: -1rem 0 1rem 0;
+
+          .cust_sec {
+            height: 200px;
+
+            .cust_heading {
+              font-size: 20px;
+              line-height: 20px;
+            }
+
+            .cust_sub_heading {
+              color: var(--Light-Color-Text-06, #8C8C8C);
+            }
+          }
+        }
+      }
+}
+
+@media (max-width: 580px){
+    .meditation_div {
+        margin-top: 0;
+
+        .medi_heading {
+          font-size: 16px;
+          font-weight: 700;
+          margin-top: 7rem;
+        }
+
+        .medi_sub_heading {
+          font-size: 14px;
+          line-height: 26px;
+          width: 60%;
+          margin-bottom: 1.5rem;
+        }
+
+        .medi_img_sec {
+          height: 425px;
+          display: flex;
+          justify-content: center;
+          flex-direction: column;
+          z-index: 3;
+
+          .medi_img {
+            z-index: 2;
+            position: relative;
+
+            img {
+              height: 300px;
+              width: 500px;
+            }
+          }
+        }
+
+        .medi_img_sec:after {
+          height: 330px;
+          width: 580px;
+        }
+
+        .customer_div {
+          flex-direction: column;
+          width: 80%;
+          margin: -1rem 0 1rem 0;
+
+          .cust_sec {
+            height: 200px;
+
+            .cust_heading {
+              font-size: 20px;
+              line-height: 20px;
+            }
+
+            .cust_sub_heading {
+              color: var(--Light-Color-Text-06, #8C8C8C);
+            }
+          }
+        }
+      }
+}
