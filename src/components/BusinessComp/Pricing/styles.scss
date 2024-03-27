@@ -1,0 +1,464 @@
+.pricing_div {
+    display: flex;
+    width: 100%;
+    height: 648px;
+    flex-direction: column;
+    align-items: center;
+    gap: 48px;
+    padding-top: 40px;
+
+    // background: var(--Light-Color-Background-02, #fbfbfb);
+    // background: rgb(143, 219, 219);
+    .price {
+        color: var(--Primary-Blue-Blue40, #5a80d8);
+        text-align: center;
+        font-family: "Inter", sans-serif;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 4px;
+        letter-spacing: 3.2px;
+        text-transform: uppercase;
+    }
+
+    .price_heading {
+        color: var(--Gray-900, #101828);
+        text-align: center;
+        font-family: "Inter", sans-serif;
+        font-size: 36px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 4px;
+        letter-spacing: -0.72px;
+    }
+
+    .price_subheading {
+        color: var(--Gray-500, #667085);
+        text-align: center;
+        font-family: "Inter", sans-serif;
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 30px;
+        /* 150% */
+    }
+
+    .price_num_sec {
+        width: 70%;
+        height: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        border-radius: 8px;
+        background: #fff;
+        box-shadow: 0px 18px 36px -18px rgba(0, 0, 0, 0.3),
+            0px 30px 60px -12px rgba(50, 50, 93, 0.25);
+
+
+        .progress_bar {
+            width: 71%;
+            height: 5px;
+            background: rgb(143, 219, 219);
+            cursor: pointer;
+
+            // .progress_bar__thumb[data-lower] {
+            //     background: url("../../../assets/Icons/input-thumb.svg")
+            // }
+        }
+
+
+
+        .price_amt {
+            display: flex;
+            // width: 966px;
+            padding: 0px 248.23px 0px 248.22px;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 78px;
+            margin: 2.5rem;
+
+            .amt_div {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 12px;
+
+                .amt {
+                    color: var(--Light-Color-Text-02, #0d0d0d);
+                    text-align: center;
+                    font-family: "Inter", sans-serif;
+                    font-size: 36px;
+                    font-style: normal;
+                    font-weight: 500;
+                    line-height: 33px;
+                    /* 91.667% */
+                    letter-spacing: 0.2px;
+                }
+
+                .amt_text {
+                    color: #425466;
+                    text-align: center;
+                    font-family: "Inter", sans-serif;
+                    font-size: 16px;
+                    font-style: normal;
+                    font-weight: 300;
+                    line-height: normal;
+                    letter-spacing: 0.2px;
+                }
+            }
+
+            .line {
+                width: 1px;
+                height: 66px;
+                flex-shrink: 0;
+                background: #c4ccd8;
+            }
+        }
+
+        .employee_count_div {
+            display: flex;
+            gap: 80px;
+            padding: 30px;
+            color: #0d0d0d;
+            text-align: center;
+            font-family: "Inter", sans-serif;
+            font-size: 15px;
+            font-weight: 400;
+            letter-spacing: 0.2px;
+
+            .emp_num {
+                color: #abb5c5;
+            }
+
+            .emp_charge {
+                margin-top: 5px;
+                font-weight: 400;
+            }
+        }
+    }
+
+    .custom {
+        color: #425466;
+        font-family: "Helvetica Neue", sans-serif;
+        font-size: 15px;
+        // font-style: normal;
+        font-weight: 100;
+        line-height: 24px;
+        /* 160% */
+        letter-spacing: 0.2px;
+        text-align: left;
+        width: 70%;
+
+        span {
+            color: #96f;
+            font-family: "Helvetica Neue", sans-serif;
+            font-size: 15px;
+            // font-style: normal;
+            font-weight: 500;
+            line-height: 24px;
+            letter-spacing: 0.2px;
+        }
+    }
+}
+
+@media (max-width:1440px) {
+    .pricing_div {
+
+        .price_num_sec {
+          .price_amt {
+            .amt_div {
+              width: max-content
+            }
+          }
+
+          .progress_bar {
+            width: 80%;
+            height: 5px;
+            background: rgb(143, 219, 219);
+          }
+        }
+      }
+}
+
+@media (max-width:1366px) {
+    .pricing_div {
+        .price_num_sec {
+          .price_amt {
+            .amt_div {
+              width: max-content
+            }
+          }
+
+          .progress_bar {
+            width: 90%;
+            height: 5px;
+            background: rgb(143, 219, 219);
+          }
+
+          .price_amt {
+            margin: 2.5rem;
+
+            .amt_div {
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              gap: 12px;
+
+              .amt {
+                color: var(--Light-Color-Text-02, #0d0d0d);
+                text-align: center;
+                font-family: "Inter", sans-serif;
+                font-size: 36px;
+                font-style: normal;
+                font-weight: 500;
+                line-height: 33px;
+                /* 91.667% */
+                letter-spacing: 0.2px;
+              }
+
+              .amt_text {
+                color: #425466;
+                text-align: center;
+                font-family: "Inter", sans-serif;
+                font-size: 16px;
+                font-style: normal;
+                font-weight: 300;
+                line-height: normal;
+                letter-spacing: 0.2px;
+              }
+            }
+
+            .line {
+              width: 1px;
+              height: 66px;
+              flex-shrink: 0;
+              background: #c4ccd8;
+            }
+          }
+
+          .employee_count_div {
+            display: flex;
+            gap: 40px;
+            padding: 30px;
+            color: #abb5c5;
+            text-align: center;
+            font-family: "Inter", sans-serif;
+            font-size: 12px;
+            font-weight: 300;
+            letter-spacing: 0.2px;
+          }
+        }
+      }
+}
+
+@media (max-width: 768px) {
+    .pricing_div {
+        width: 100%;
+        height: 648px;
+
+        .price {
+          font-size: 12px;
+        }
+
+        .price_heading {
+          font-size: 36px;
+          line-height: 4px;
+          letter-spacing: -0.72px;
+        }
+
+        .price_subheading {
+          font-size: 14px;
+          line-height: 20px;
+        }
+
+        .price_num_sec {
+          width: 80%;
+          height: 50%;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          flex-direction: column;
+          border-radius: 8px;
+          background: #fff;
+          box-shadow: 0px 18px 36px -18px rgba(0, 0, 0, 0.3),
+            0px 30px 60px -12px rgba(50, 50, 93, 0.25);
+
+          .progress_bar {
+            width: 80%;
+            height: 5px;
+            background: rgb(143, 219, 219);
+          }
+
+
+
+          .price_amt {
+            display: flex;
+            // width: 966px;
+            padding: 0px 248.23px 0px 248.22px;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 78px;
+            margin: 2.5rem;
+
+            .amt_div {
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              gap: 12px;
+
+              .amt {
+                font-size: 22px;
+              }
+
+              .amt_text {
+                font-size: 10px;
+              }
+            }
+
+            .line {
+              width: 1px;
+              height: 66px;
+              flex-shrink: 0;
+              background: #c4ccd8;
+            }
+          }
+
+          .employee_count_div {
+            gap: 20px;
+            font-size: 12px;
+
+          }
+        }
+
+        .custom {
+          color: #425466;
+          font-family: "Helvetica Neue", sans-serif;
+          font-size: 10px;
+          // font-style: normal;
+          font-weight: 100;
+          line-height: 24px;
+          /* 160% */
+          letter-spacing: 0.2px;
+          text-align: left;
+          width: 70%;
+
+          span {
+            color: #96f;
+            font-family: "Helvetica Neue", sans-serif;
+            font-size: 10px;
+            // font-style: normal;
+            font-weight: 500;
+            line-height: 24px;
+            letter-spacing: 0.2px;
+          }
+        }
+      }
+}
+
+@media (max-width: 580px) {
+    .pricing_div {
+        width: 100%;
+        height: 648px;
+
+        .price {
+          font-size: 12px;
+        }
+
+        .price_heading {
+          font-size: 30px;
+          line-height: 4px;
+          letter-spacing: -0.72px;
+        }
+
+        .price_subheading {
+          font-size: 14px;
+          line-height: 20px;
+          width: 50%;
+        }
+
+        .price_num_sec {
+          width: 80%;
+          height: 73%;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+
+          .progress_bar {
+            width: 80%;
+            height: 5px;
+            background: rgb(143, 219, 219);
+          }
+
+
+
+          .price_amt {
+            display: flex;
+            gap: 20px;
+            margin: 1.5rem;
+
+            .amt_div {
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              gap: 12px;
+
+              .amt {
+                font-size: 22px;
+              }
+
+              .amt_text {
+                font-size: 10px;
+              }
+            }
+
+            .line {
+              width: 1px;
+              height: 66px;
+              flex-shrink: 0;
+              background: #c4ccd8;
+            }
+          }
+
+          .employee_count_div {
+            gap: 20px;
+            font-size: 12px;
+            flex-direction: column;
+
+            .emp_count_pp {
+              display: flex;
+              justify-content: space-between;
+              margin-right: 12px;
+              column-gap: 15px;
+
+              .emp_charge {
+                font-weight: 500;
+              }
+            }
+          }
+        }
+
+        .custom {
+          color: #425466;
+          font-family: "Helvetica Neue", sans-serif;
+          font-size: 10px;
+          // font-style: normal;
+          font-weight: 100;
+          line-height: 14px;
+          /* 160% */
+          letter-spacing: 0.2px;
+          text-align: left;
+          width: 70%;
+
+          span {
+            color: #96f;
+            font-family: "Helvetica Neue", sans-serif;
+            font-size: 10px;
+            // font-style: normal;
+            font-weight: 500;
+            line-height: 24px;
+            letter-spacing: 0.2px;
+          }
+        }
+      }
+}

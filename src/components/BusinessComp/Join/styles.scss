@@ -1,0 +1,117 @@
+.join_div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    align-self: stretch;
+    margin-top: 6rem;
+
+    .join_heading {
+        color: var(--Gray-900, #101828);
+        text-align: center;
+        font-family: "Inter", sans-serif;
+        font-size: 36px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 44px;
+        letter-spacing: -0.72px;
+    }
+
+    .join_subheading {
+        color: var(--Gray-500, #667085);
+        text-align: center;
+        font-family: "Inter", sans-serif;
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 30px;
+    }
+
+    .count_sec {
+        display: flex;
+        padding: 0px 32px;
+        align-items: center;
+        gap: 64px;
+        margin-top: 2.5rem;
+
+        .join_num {
+            color: var(--Light-Color-Brand-primary, #1c3879);
+            text-align: center;
+            font-family: "Inter", sans-serif;
+            font-size: 60px;
+            font-style: normal;
+            font-weight: 600;
+            line-height: 72px;
+            /* 120% */
+            letter-spacing: -1.2px;
+        }
+
+        .join_num_text {
+            color: var(--Gray-900, #101828);
+            text-align: center;
+            font-family: "Inter", sans-serif;
+            font-size: 18px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 28px;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .join_div {
+        margin-top: 3rem;
+
+        .join_heading {
+          font-size: 24px;
+        }
+
+        .join_subheading {
+          font-size: 14px;
+        }
+
+        .count_sec {
+          padding: 0px 10px;
+          gap: 32px;
+          margin-top: 0.5rem;
+
+          .join_num {
+            font-size: 40px;
+          }
+
+          .join_num_text {
+            font-size: 14px;
+          }
+        }
+      }
+}
+
+@media (max-width: 580px) {
+    .join_div {
+        margin-top: 3rem;
+
+        .join_heading {
+          font-size: 24px;
+        }
+
+        .join_subheading {
+          font-size: 14px;
+        }
+
+        .count_sec {
+          display: flex;
+          flex-direction: column;
+          padding: 0px 10px;
+          gap: 32px;
+          margin-top: 0.5rem;
+
+          .join_num {
+            font-size: 40px;
+          }
+
+          .join_num_text {
+            font-size: 14px;
+          }
+        }
+      }
+}

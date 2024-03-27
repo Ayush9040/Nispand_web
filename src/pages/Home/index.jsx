@@ -24,7 +24,7 @@ function Home() {
   }, [location.hash]);
 
   return (
-    <>
+    <div style={{overflow: 'hidden'}}>
       <HeroSection />
       <FeaturesSection />
       <DestressSection />
@@ -32,7 +32,7 @@ function Home() {
       <QuoteSection />
       <FAQSection />
       {/* <FooterSection /> */}
-    </>
+    </div>
   );
 }
 
