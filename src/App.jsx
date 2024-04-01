@@ -35,6 +35,7 @@ function App() {
         <Route path="/blog" element={<Blog />} />
         <Route path="/blog/*" element={<DetailedBlogPage />} />
         <Route path="/contact" element={<ContactUs />} />
+        
       </Routes>
       <FooterSection />
     </Router>
