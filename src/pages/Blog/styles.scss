@@ -1,5 +1,5 @@
 .blog-wrapper {
-  padding-top: 5rem;
+  padding-top: 6.1rem;
 
   img {
     width: 100%;
@@ -252,6 +252,7 @@
 
 @media screen and (max-width: 600px) {
   .blog-wrapper {
+    padding-top: 4.6rem;
     .post-and-popular {
       margin: 3rem 4.071vw;
       flex-direction: column;

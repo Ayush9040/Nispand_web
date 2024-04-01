@@ -1,6 +1,5 @@
 import React from 'react';
 import CommonBtn from '../../CommonBtn';
-import playBtn from '../../../assets/Icons/play-circle.svg'
 import meditation from "../../../assets/Images/nisBusi.png";
 import zap from "../../../assets/Icons/zap.svg";
 import mail from "../../../assets/Icons/mail.svg";

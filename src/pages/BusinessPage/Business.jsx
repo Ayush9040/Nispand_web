@@ -1,9 +1,6 @@
-// import React from 'react';
-import React, { useState } from "react";
+import React from "react";
 import CommonBtn from "../../components/CommonBtn";
 import CommonBtnMob from "../../components/CommonBtnMob";
-import CommonBtnMobGS from "../../components/CommonBtnMobGS";
-// import Navbar from "../../components/Navbar";
 import "./styles.scss";
 import playBtn from "../../assets/Icons/play-circle.svg";
 import businessImg from "../../assets/Images/highlight1.png";
@@ -13,22 +10,13 @@ import logo2 from "../../assets/Icons/Logomark2.svg";
 import logo3 from "../../assets/Icons/Logomark3.svg";
 import logo4 from "../../assets/Icons/Logomark4.svg";
 import logo5 from "../../assets/Icons/Logomark5.svg";
-import meditation from "../../assets/Images/nisBusi.png";
-import zap from "../../assets/Icons/zap.svg";
-import mail from "../../assets/Icons/mail.svg";
-import barChart from "../../assets/Icons/bar-chart-2.svg";
-import AvatarImage from "../../assets/Icons/AvatarImage.svg";
 import Meditation from '../../components/BusinessComp/Meditation';
 import Join from '../../components/BusinessComp/Join';
 import Journey from '../../components/BusinessComp/Journey';
 import AskQues from '../../components/BusinessComp/AskQues';
 import Pricing from '../../components/BusinessComp/Pricing'
-// import FooterSection from "../../components/Footer-section";
-import { useNavigate } from "react-router-dom";
 
 const BusinessPage = () => {
-  const navigate = useNavigate();
-
   const btnAction = () => {
     window.location.href = "https://business.nispand.com/auth/login";
   };
