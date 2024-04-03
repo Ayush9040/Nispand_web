@@ -1,16 +1,17 @@
-import React, { useEffect } from "react";
+import React, { Suspense, useEffect } from "react";
 import { BrowserRouter as Router, Route, Routes, Link, useLocation } from "react-router-dom";
-import Home from "./pages/Home";
-import About from "./pages/About";
-// import Business from "./pages/Business";
-import BusinessPage from "./pages/BusinessPage/Business";
-import PrivacyPolicy from "./pages/PrivacyPolicy";
-import Terms from "./pages/TermsOfService";
+import Home from "./Views/Home";
+import About from "./Views/About";
+// import Business from "./Views/Business";
+import BusinessPage from "./Views/Business";
+import PrivacyPolicy from "./Views/PrivacyPolicy";
+import Terms from "./Views/TermsOfService";
 import Navbar from "./components/Navbar/index";
-import ContactUs from "./pages/ContactUs";
+import ContactUs from "./Views/ContactUs";
 import FooterSection from "./components/Footer-section";
-import Blog from './pages/Blog'
-import DetailedBlogPage from './pages/DetailedBlogPage'
+import Blog from './Views/Blog'
+import DetailedBlogPage from './Views/DetailedBlogPage'
+import { MainRoutes } from "./constants/routes";
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -23,19 +24,16 @@ const ScrollToTop = () => {
 function App() {
   return (
     <Router>
-       <ScrollToTop />
+      <ScrollToTop />
       <Navbar />
-      <Routes>
-        <Route path="/about" element={<About />} />
-        <Route path="/business" element={<BusinessPage />} />
-        <Route path="/" element={<Home />} />
-        <Route path="/home" element={<Home />} />
-        <Route path="/privacy" element={<PrivacyPolicy />} />
-        <Route path="/terms" element={<Terms />} />
-        <Route path="/blog" element={<Blog />} />
-        <Route path="/blog/*" element={<DetailedBlogPage />} />
-        <Route path="/contact" element={<ContactUs />} />
-      </Routes>
+      <Suspense fallback={<div>Loading...</div>}>
+        <Routes>
+          {MainRoutes.map(({ Component, path }) => (
+            <Route element={<Component />} path={path} key={path} />
+          ))}
+
+        </Routes>
+      </Suspense>
       <FooterSection />
     </Router>
   );

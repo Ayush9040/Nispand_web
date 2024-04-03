@@ -34,9 +34,9 @@
 
     .right-sec {
         width: 53.542vw;
+        padding-top: 8rem;
 
         .heading {
-            padding-top: 8rem;
             font-family: "Inter", sans-serif;
             font-size: 1.806vw;
             font-weight: 600;
@@ -47,7 +47,6 @@
         }
 
         .heading-btn {
-            padding-top: 8rem;
             font-family: "Inter", sans-serif;
             font-size: 16px;
             font-weight: 600;
@@ -328,7 +327,7 @@ line-height: 29px;
             padding-bottom: 28px;
         }
         .heading {
-            padding-top: 6rem;
+            // padding-top: 6rem;
             font-size: 16px;
             line-height: 24px;
             margin-bottom: 20px;
