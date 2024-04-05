@@ -1,4 +1,4 @@
-export const options = [
+export const countryData = [
     { code: 'AF', name: 'Afghanistan', phone: '+93', flag: '🇦🇫' },
     { code: 'AL', name: 'Albania', phone: '+355', flag: '🇦🇱' },
     { code: 'DZ', name: 'Algeria', phone: '+213', flag: '🇩🇿' },

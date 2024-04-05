@@ -22,8 +22,15 @@ const HeroSection = () => {
           </div>
           <div className="input-field">
             <div className="phone-input">
-              
-              <PhoneInput country={"in"} countryCodeEditable={true} placeholder="Enter your phone number with country code"/>
+
+              <PhoneInput
+                enableSearch={true}
+                country={"in"}
+                // value={phoneNumber}
+                specialLabel={""}
+                // onChange={handleMobile}
+                autocomplete="off"
+              />
               {/* <CustomPhoneInput /> */}
               <p>Enter your phone number with country code</p>
             </div>
