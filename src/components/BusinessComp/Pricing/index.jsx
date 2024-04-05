@@ -1,18 +1,57 @@
 import React, { useState } from 'react';
 import './styles.scss'
+import { Slider } from 'antd';
+
+const marks = {
+    0: {
+        style: {
+            display: 'none',
+        },
+        label: <strong>100°C</strong>,
+    },
+    20: {
+        style: {
+            display: 'none',
+        },
+        label: <strong>100°C</strong>,
+    },
+    40: {
+        style: {
+            display: 'none',
+        },
+        label: <strong>100°C</strong>,
+    },
+    60: {
+        style: {
+            display: 'none',
+        },
+        label: <strong>100°C</strong>,
+    },
+    80: {
+        style: {
+            display: 'none',
+        },
+        label: <strong>100°C</strong>,
+    },
+    100: {
+        style: {
+            display: 'none',
+        },
+        label: <strong>100°C</strong>,
+    },
+};
 
 const Index = () => {
 
-    const [selectedRange, setSelectedRange] = useState(0);
+    const [selectedRange, setSelectedRange] = useState(20);
 
-    const handleRangeChange = (event) => {
-        const value = parseInt(event.target.value, 10);
+    const handleRangeChange = value => {
         setSelectedRange(value);
     };
 
     const renderCharges = () => {
         switch (selectedRange) {
-            case 1:
+            case 20:
                 return (
                     <>
                         <div className="amt_div">
@@ -26,7 +65,7 @@ const Index = () => {
                         </div>
                     </>
                 );
-            case 2:
+            case 40:
                 return (
                     <>
                         <div className="amt_div">
@@ -40,7 +79,7 @@ const Index = () => {
                         </div>
                     </>
                 );
-            case 3:
+            case 60:
                 return (
                     <>
                         <div className="amt_div">
@@ -54,7 +93,7 @@ const Index = () => {
                         </div>
                     </>
                 );
-            case 4:
+            case 80:
                 return (
                     <>
                         <div className="amt_div">
@@ -68,7 +107,7 @@ const Index = () => {
                         </div>
                     </>
                 );
-            case 5:
+            case 100:
                 return (
                     <>
                         <div className="amt_div">
@@ -111,13 +150,10 @@ const Index = () => {
             { label: "5001-50,000", charge: "₹1.008/charge" },
             { label: "50,000+", charge: "₹1.44/charge" },
         ];
-        // {fee: "₹1800 infrastructure fee"}
-
         return ranges.map((range, index) => (
             <div className="emp_count_pp" key={index}>
                 <div className="emp_num">{range?.label}</div>
                 <div className="emp_charge">{range?.charge}</div>
-                {/* <div className="fee">{range?.fee}</div> */}
             </div>
         ));
     };
@@ -132,27 +168,8 @@ const Index = () => {
             </div>
             <div className="price_num_sec">
                 <div className="price_amt">{renderCharges()}</div>
-                <input
-                    type="range"
-                    min="0"
-                    max="5"
-                    step="1"
-                    value={selectedRange}
-                    onChange={handleRangeChange}
-                    className="progress_bar"
-                ></input>
-                {/* <datalist className="datalist" id="steplist">
-                <option className="datalist-options" value="0" />
-                <option className="datalist-options" value="1" />
-                <option className="datalist-options" value="2" />
-                <option className="datalist-options" value="3" />
-                <option className="datalist-options" value="4" />
-                <option className="datalist-options" value="5" />
-              </datalist> */}
-
-                <div className="employee_count_div">{renderEmployeeCount()}
-                    {/* <p>₹1800 infrastructure fee</p> */}
-                </div>
+                <Slider marks={marks} step={null} defaultValue={20} tooltipVisible={false} onChange={handleRangeChange}/>
+                <div className="employee_count_div">{renderEmployeeCount()}</div>
                 <p className="employee_count_div" style={{ padding: "2px" }}>₹1800 infrastructure fee</p>
             </div>
             <div className="custom">
@@ -165,4 +182,4 @@ const Index = () => {
     )
 }
 
-export default Index
+export default Index;
