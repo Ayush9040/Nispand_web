@@ -593,3 +593,69 @@
     }
   }
 }
+
+@media (max-width:480px) {
+
+  .business_page {
+    .business_welcome {
+      .busi_heading {
+        display: none;
+      }
+
+      .busi_sub_heading {
+        display: none;
+      }
+
+      .busi_sub_heading-mob {
+        display: block;
+        line-height: 28px;
+        width: 80%;
+      }
+
+      .busi_btn_div {
+        display: none;
+      }
+
+      .busi_btn_div-mob {
+        display: flex;
+      }
+
+      .busi_img_sec {
+        width: 380px;
+        margin-top: 1rem;
+
+        .busi_img {
+          width: 365px;
+          left: 6%;
+
+          img {
+            width: 365px;
+          }
+        }
+
+        .logo_div {
+          right: -10%;
+          .logo_sec {
+            margin-left: 8rem;
+            .logo_text_div {
+              gap: 1rem;
+              img {
+                height: 2rem;
+              }
+            }
+          }
+        }
+      }
+
+      .busi_img_sec:after {
+        width: 380px;
+        height: 250px;
+        left: 8%;
+      }
+
+      .foot_er {
+        margin-top: 6%;
+      }
+    }
+  }
+}

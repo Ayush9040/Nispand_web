@@ -7,7 +7,7 @@ const CommonBtnMob = ({ text, btnType, icon, isColor, btnBorder, btnAction, padd
   useEffect(() => {
     const handleResize = () => {
       const screenWidth = window.innerWidth;
-      const newWidth = (400 < screenWidth && screenWidth <= 580) ? '450px' : (screenWidth <= 400 ? '200px' : '450px');
+      const newWidth = (500 < screenWidth && screenWidth <= 580) ? '450px' : (screenWidth <= 480 ? '280px' : '450px');
       setWidth(newWidth);
     };
 

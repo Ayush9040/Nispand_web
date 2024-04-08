@@ -96,3 +96,38 @@
         }
       }
 }
+
+@media (max-width:480px) {
+  .journey_div {
+      padding: 32px;
+      margin: 3rem;
+      flex-direction: column;
+
+      .jour_heading {
+        display: none;
+        font-size: 30px;
+        font-weight: 600;
+        line-height: 38px;
+      }
+      .jour_heading-mob {
+        display: block;
+        font-size: 25px;
+        font-weight: 600;
+        line-height: 38px;
+      }
+
+      .jour_subheading {
+        font-size: 20px;
+        line-height: 30px;
+      }
+
+      .btn-holder {
+        display: none;
+      }
+
+      .btn-holderMob {
+        display: block;
+        margin-top: 1rem;
+      }
+    }
+}
