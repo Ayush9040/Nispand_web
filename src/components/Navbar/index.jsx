@@ -193,16 +193,16 @@ const Navbar = () => {
                 <div className="accordion" id="accordionExample">
                   <div className="accordion-item">
                     <h2 className="accordion-header" id="headingOne">
-                      <button
+                      {/* <button
                         className="accordion-button"
                         type="button"
                         data-bs-toggle="collapse"
                         data-bs-target="#collapseOne"
                         aria-expanded="true"
                         aria-controls="collapseOne"
-                      >
+                      > */}
                         Company
-                      </button>
+                      {/* </button> */}
                     </h2>
                     <div
                       id="collapseOne"
@@ -282,16 +282,16 @@ const Navbar = () => {
 
                   <div className="accordion-item">
                     <h2 className="accordion-header" id="headingTwo">
-                      <button
+                      {/* <button
                         className="accordion-button collapsed"
                         type="button"
                         data-bs-toggle="collapse"
                         data-bs-target="#collapseTwo"
                         aria-expanded="false"
                         aria-controls="collapseTwo"
-                      >
+                      > */}
                         Policies
-                      </button>
+                      {/* </button> */}
                     </h2>
                     <div
                       id="collapseTwo"
@@ -336,10 +336,11 @@ const Navbar = () => {
 
                   <div className="">
             <a
-              style={{ textDecoration: "none", marginRight: '25px' }}
+              style={{ textDecoration: "none", marginRight: '25px'}}
               href="https://business.nispand.com/auth/login"
               target="_blank"
               rel="noopener noreferrer"
+              className="partner-login"
             >
               Partner Login
             </a>

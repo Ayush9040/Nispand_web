@@ -85,6 +85,9 @@ nav.scrolled {
         font-family: "Inter", sans-serif;
         align-items: center;
         display: flex;
+        // :visited{
+          text-decoration: none;
+        // }
       }
       .download-btn {
         font-weight: 600;
@@ -173,7 +176,7 @@ nav.scrolled {
 }
 
 .sidenav {
-  padding: 6.4vw 5.333vw;
+  padding: 6.4vw 0vw;
   background: #ffffff;
   height: 100%;
   width: 100%;
@@ -253,9 +256,10 @@ nav.scrolled {
           padding-bottom: 1.932vw;
           .accordion-button {
             width: 53.333vw;
-            padding: 2vw 5.797vw;
+            padding: 2vw 2.797vw;
             font-size: 3.865vw;
             font-weight: 600;
+            border-radius: 5px;
           }
           .accordion-button::after {
             width: 5.25vw;
