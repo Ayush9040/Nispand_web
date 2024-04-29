@@ -42,8 +42,10 @@ const ContactUs = () => {
         }
         break;
       case "textArea":
-        if (value.trim().split(/\s+/).length < 30) {
-          error = "Message must contain at least 30 words";
+        if (value.trim().split(/\s+/).length < 10) {
+          error = "Message must contain at least 10 words";
+        }else if (value.trim().split(/\s+/).length > 50) {
+          error = "Message cannot exceed 50 words";
         }
         break;
       default:
@@ -100,7 +102,7 @@ const ContactUs = () => {
       </div>
       <form className="form-container" onSubmit={handleSubmit}>
         <p className={`name-container${errors.firstname ? ' error' : ''}`}>
-          First name *
+          First Name *
           <input
             type="text"
             placeholder="First Name"
@@ -113,7 +115,7 @@ const ContactUs = () => {
           {errors.firstname && <span className="error-msg" style={{ color: 'red', fontWeight: 'bold', fontSize: '12px' }}>{errors.firstname}</span>}
         </p>
         <p className={`name-container${errors.lastname ? ' error' : ''}`}>
-          Last name *
+          Last Name *
           <input
             type="text"
             name="lastname"
@@ -139,7 +141,7 @@ const ContactUs = () => {
           {errors.email && <span className="error-msg" style={{ color: 'red', fontWeight: 'bold', fontSize: '12px' }}>{errors.email}</span>}
         </p>
         <p className={`phone-container email-container name-container${errors.phone ? ' error' : ''}`}>
-          Phone number *
+          Phone Number *
           <input
             type="text"
             name="phone"

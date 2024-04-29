@@ -235,7 +235,20 @@
     }
   }
 }
+@media (max-width: 1492px){ 
+  // dsdgsdgsdgsdg
+  .about{
+    .history{
+      .history-desc{
+        p {
+          font-size: 2.9em;
+          line-height: 3rem;
+        }
+      }
+    }
 
+  }
+}
 @media (max-width: 1366px) {
   .about {
     .legacy {
