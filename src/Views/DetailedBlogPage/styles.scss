@@ -203,7 +203,7 @@ color: #0D0D0D;
     }
 }
 
-@media screen and (max-width:400px){
+@media screen and (max-width:427px){
     .details-container{ 
         padding: 16px;
         width: 100%;
@@ -212,6 +212,7 @@ color: #0D0D0D;
         }
     .right-sec {
         width: 100%;
+        padding-top: 1rem;
         .related-blog {
             font-family: "Inter", sans-serif;
             font-size: 2.083vw;
@@ -257,10 +258,14 @@ line-height: 29px;
             padding-bottom: 28px;
         }
         .heading {
-            padding-top: 6rem;
+            padding-top: 2rem;
             font-size: 16px;
             line-height: 24px;
             margin-bottom: 20px;
+        }
+        .heading-btn{
+            width: 24%;
+            padding-top: 3.5rem;
         }
         .detailed-image {
             width: 100%;

@@ -89,6 +89,7 @@
         gap: 1.111vw;
         display: flex;
         flex-direction: column;
+        text-align: justify;
         .head {
           color: #0d0d0d;
           font-size: 2.083vw;
@@ -104,6 +105,7 @@
           font-weight: 400;
           line-height: 1.944vw;
           word-wrap: break-word;
+          text-align: justify;
         }
       }
     }
@@ -138,6 +140,7 @@
         font-weight: 400;
         line-height: 1.944vw;
         word-wrap: break-word;
+        text-align: justify;
       }
     }
     .right-sec {

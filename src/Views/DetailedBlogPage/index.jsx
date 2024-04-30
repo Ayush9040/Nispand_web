@@ -6,7 +6,6 @@ import { getAllBlogs, getBlogById } from './detailedBlogApi';
 
 const DetailedBlogPage = () => {
   const location = useLocation();
-
   const [spanContents, setSpanContents] = useState([]);
   const [numbers, setNumbers] = useState([]);
   const [clickedIndex, setClickedIndex] = useState(null);
@@ -26,9 +25,6 @@ const DetailedBlogPage = () => {
     };
     getBlogDet();
   }, [location.state.itemId]);
-
-  console.log(location.state.itemId)
-  console.log(blogDataById)
 
   const removeHtmlTags = (htmlString) => {
     const tempElement = document.createElement("div");
@@ -61,16 +57,15 @@ const DetailedBlogPage = () => {
     const doc = parser.parseFromString(blogDataById.content, 'text/html');
     const removeStyles = (element) => {
       if (element.hasAttribute('style')) {
-        element.removeAttribute('style');
+        element.removeAttribute('style')
       }
-
       for (let child of element.children) {
-        removeStyles(child);
+        removeStyles(child)
       }
-    };
+    }
 
     const extractSpanContents = (element) => {
-      if (element.tagName.toLowerCase() === 'strong' && /^\d/.test(element.innerText.trim())) {
+      if (element.tagName.toLowerCase() === 'h6' && /^\d/.test(element.innerText.trim())) {
         const contentWithoutNumber = element.innerText.trim().replace(/[\d.,()]/g, '');
         const number = element.innerText.trim().match(/^\d+/)[0]; // Extract the number
         setSpanContents((prevContents) => [...prevContents, contentWithoutNumber]);
@@ -84,25 +79,13 @@ const DetailedBlogPage = () => {
           extractSpanContents(child);
         }
       }
-    };
-    // const fetchData = async () => {
-    //   try {
-    //     const response1 = await axios.get(
-    //       "https://back-end-preprod.nispand.com/v2/blogs/getall"
-    //     );
-    //     setData1(response1.data.data);
-    //   } catch (error) {
-    //     console.error("Error fetching data:", error);
-    //   }
-    // };
+    }
+   
+    extractSpanContents(doc.body)
+    removeStyles(doc.body)
 
-    // fetchData();
-    // console.log(data1, 'data1')
-    extractSpanContents(doc.body);
-    removeStyles(doc.body);
-
-    setSanitizedContent(doc.body.innerHTML);
-  }, [blogDataById.content]);
+    setSanitizedContent(doc.body.innerHTML)
+  }, [blogDataById.content])
 
   const getBlogs = async () => {
     try {
@@ -113,6 +96,7 @@ const DetailedBlogPage = () => {
       console.log(err, 'err')
     }
   }
+
   useEffect(() => {
     getBlogs()
   }, [])
@@ -120,11 +104,10 @@ const DetailedBlogPage = () => {
 
   return (
 
-
     <div className='details-container'>
       <div className='left-sec'>
         <div className='head' style={{ color: clickedIndex === null ? '#1C3879' : '#8C8C8C' }} >Summary</div>
-        {spanContents.slice(0, 3).map((content, index) => (
+        {spanContents.map((content, index) => (
           <div key={index} className={`span-content ${clickedIndex === index ? 'clicked' : ''}`} id={`spanContent-${index}`}
             onClick={() => scrollToContent(numbers[index], index)} >{content}</div>
         ))}
@@ -140,8 +123,9 @@ const DetailedBlogPage = () => {
           <div className='head'>Related Blog</div>
           <div className="daily-blogs">
             {filteredBlogs.slice(0, 4).map((item) => (
-              <Link to={`/blog/${item._id}`} state={{ itemId: item._id }} style={{ textDecoration: 'none' }}>
-                <div className="blogs-sec" key={item._id}  >
+              <Link to={`/blog/${item._id}`} state={{ itemId: item._id }} style={{ textDecoration: 'none' }}   onClick={(e) => {
+                      setTimeout(() => window.location.reload(), 100)}}>
+                <div className="blogs-sec" key={item._id} >
                   <img
                     src={item.coverImage}
                     alt="Featured images"
