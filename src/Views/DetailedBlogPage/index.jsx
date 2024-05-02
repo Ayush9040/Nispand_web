@@ -32,6 +32,7 @@ const DetailedBlogPage = () => {
     return tempElement.textContent || tempElement.innerText || "";
   };
   const [sanitizedContent, setSanitizedContent] = useState('');
+  
   const formatDate = (dateString) => {
     const dateObject = new Date(dateString);
     return dateObject.toLocaleDateString("en-US", {
@@ -46,7 +47,6 @@ const DetailedBlogPage = () => {
     setClickedIndex(index);
     for (let element of elements) {
       if (element.innerText.includes(number)) {
-        console.log(number)
         element.scrollIntoView({ behavior: 'smooth' });
         break;
       }
@@ -99,6 +99,7 @@ const DetailedBlogPage = () => {
 
   useEffect(() => {
     getBlogs()
+    
   }, [])
   const filteredBlogs = blogs.filter(item => item._id !== location.state.itemId);
 
