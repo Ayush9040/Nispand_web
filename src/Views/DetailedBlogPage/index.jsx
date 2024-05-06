@@ -13,6 +13,7 @@ const DetailedBlogPage = () => {
 
   const [blogDataById, setBlogDataById] = useState([])
   const [blogs, setBlogs] = useState([])
+  const [sanitizedContent, setSanitizedContent] = useState('');
 
   useEffect(() => {
     const getBlogDet = async () => {
@@ -31,7 +32,6 @@ const DetailedBlogPage = () => {
     tempElement.innerHTML = htmlString;
     return tempElement.textContent || tempElement.innerText || "";
   };
-  const [sanitizedContent, setSanitizedContent] = useState('');
   
   const formatDate = (dateString) => {
     const dateObject = new Date(dateString);
@@ -42,16 +42,17 @@ const DetailedBlogPage = () => {
     });
   };
   const scrollToContent = (number, index) => {
-    const elements = document.getElementsByClassName('blog-content');
-    console.log(elements)
+    const elements = document.querySelectorAll('.blog-content h6'); 
     setClickedIndex(index);
-    for (let element of elements) {
+  
+    elements.forEach((element) => {
       if (element.innerText.includes(number)) {
-        element.scrollIntoView({ behavior: 'smooth' });
-        break;
+        element.scrollIntoView({ behavior: 'smooth', block: 'center' }); 
+        
       }
-    }
+    });
   };
+  
   useEffect(() => {
     const parser = new DOMParser();
     const doc = parser.parseFromString(blogDataById.content, 'text/html');
@@ -67,19 +68,26 @@ const DetailedBlogPage = () => {
     const extractSpanContents = (element) => {
       if (element.tagName.toLowerCase() === 'h6' && /^\d/.test(element.innerText.trim())) {
         const contentWithoutNumber = element.innerText.trim().replace(/[\d.,()]/g, '');
-        const number = element.innerText.trim().match(/^\d+/)[0]; // Extract the number
-        setSpanContents((prevContents) => [...prevContents, contentWithoutNumber]);
-        setNumbers((prevNumbers) => [...prevNumbers, number]);
-      } else {
+        const number = element.innerText.trim().match(/^\d+/)[0];
+      if (!spanContents.includes(contentWithoutNumber)) {
+      setSpanContents((prevContents) => [...prevContents, contentWithoutNumber]);
+    }
+      if (number && !numbers.includes(number)) {
+      setNumbers((prevNumbers) => [...prevNumbers, number]);
+    }
+  
+      } else 
         if (element.hasAttribute('style')) {
           element.removeAttribute('style');
         }
 
         for (let child of element.children) {
           extractSpanContents(child);
+          
         }
-      }
+      
     }
+   
    
     extractSpanContents(doc.body)
     removeStyles(doc.body)
