@@ -15,8 +15,10 @@ import Join from '../../components/BusinessComp/Join';
 import Journey from '../../components/BusinessComp/Journey';
 import AskQues from '../../components/BusinessComp/AskQues';
 import Pricing from '../../components/BusinessComp/Pricing'
+import {useNavigate} from 'react-router-dom'
 
 const BusinessPage = () => {
+  const navigate = useNavigate()
   const btnAction = () => {
     window.location.href = "https://business.nispand.com/auth/login";
   };
@@ -45,6 +47,7 @@ const BusinessPage = () => {
               icon={playBtn}
               btnBorder="1px solid #D0D5DD"
               padding="16px 28px"
+              btnAction={()=>navigate("/contact")}
             />
             <CommonBtn
               btnType="solid"

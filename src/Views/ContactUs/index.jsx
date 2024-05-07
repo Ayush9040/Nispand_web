@@ -2,6 +2,10 @@ import "./styles.scss";
 import { useState } from "react";
 import { ToastContainer, toast } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
+import { bookDemo } from "./Api";
+import { notification } from "antd";
+
+
 
 const ContactUs = () => {
   const [formData, setFormData] = useState({
@@ -19,6 +23,16 @@ const ContactUs = () => {
     phone: false,
     textArea: false,
   });
+  const openNotification = () => {
+    notification.open({
+      message: 'We will contact you soon!',
+      // description: 'The download link has been sent to the provided phone number.Please check',
+      style: {
+        backgroundColor: 'lightgreen', 
+         
+      }
+    });
+  };
 
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -65,13 +79,21 @@ const ContactUs = () => {
   const notify = () => toast.success("We will contact you soon!");
   const notifyError = () => toast.error("Please enter all fields correctly")
 
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    if (Object.values(errors).some((error) => error)) {
-      notifyError()
-      return;
+  const handleSubmit = async () => {
+    try {
+       await bookDemo({
+        firstName:formData.firstname,
+        lastName:formData.lastname,
+        email:formData.email,
+        phoneNumber:formData.phone,
+        message:formData.textArea,
+        countryCode:"+91"
+      })
+      toast.success('Successfully submitted!');
+    } catch (error) {
+      toast.error("Please enter all fields correctly")
+      console.log(error)
     }
-    console.log(formData);
     setFormData({
       firstname: "",
       lastname: "",
@@ -86,7 +108,7 @@ const ContactUs = () => {
       phone: false,
       textArea: false,
     });
-    notify()
+    // openNotification()
   };
 
   return (
@@ -100,7 +122,7 @@ const ContactUs = () => {
           We’d love to hear from you. Please fill out this form.
         </div>
       </div>
-      <form className="form-container" onSubmit={handleSubmit}>
+      <form className="form-container" >
         <p className={`name-container${errors.firstname ? ' error' : ''}`}>
           First Name *
           <input
@@ -165,7 +187,7 @@ const ContactUs = () => {
           ></textarea>
           {errors.textArea && <span className="error-msg" style={{ color: 'red', fontWeight: 'bold', fontSize: '12px' }}>{errors.textArea}</span>}
         </p>
-        <button className="btn" type="submit">
+        <button className="btn" type="button" onClick={()=>handleSubmit()}>
           Send message
         </button>
         <ToastContainer />
