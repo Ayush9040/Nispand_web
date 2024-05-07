@@ -83,6 +83,10 @@ line-height: 2.083vw;
 text-align: left;
 color: #0D0D0D;
             }
+            h6{
+                font-size: 2rem;
+            }
+            
             span strong{
                 color: #0D0D0D;
             }
@@ -248,14 +252,17 @@ color: #0D0D0D;
                 }
             }
             .head{
-font-size: 24px;
-line-height: 29px;
+             font-size: 24px;
+             line-height: 29px;
             }
         }
         .blog-content {
             font-size: 14px;
             line-height: 20px;
             padding-bottom: 28px;
+            h6 {
+               font-size: 0.9rem;
+             }
         }
         .heading {
             padding-top: 2rem;
@@ -272,6 +279,8 @@ line-height: 29px;
             height: 160px;
             border-radius: 4px;
             margin-bottom: 20px;
+            width: 23.542vw;
+            
         }
     }
 }
@@ -330,6 +339,9 @@ line-height: 29px;
             font-size: 14px;
             line-height: 20px;
             padding-bottom: 28px;
+            h6 {
+                font-size: 0.9rem;
+              }
         }
         .heading {
             // padding-top: 6rem;

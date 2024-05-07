@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import React, { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { getAllBlogs, getBlogById } from './detailedBlogApi';
+import BackButton from '../../assets/Icons/arrow-back.png'
 
 const DetailedBlogPage = () => {
   const location = useLocation();
@@ -124,7 +125,7 @@ const DetailedBlogPage = () => {
       <div className='right-sec'>
         <div style={{ display: 'flex', justifyContent: 'space-between' }}>
           <p className='heading'>{blogDataById.title}</p>
-          <span className='heading-btn' onClick={() => (navigate('/blog'))}>Go Back</span>
+          <span className='heading-btn' onClick={() => (navigate('/blog'))}><img src={BackButton}/></span>
         </div>
         <img src={blogDataById.coverImage} className='detailed-image' />
         <div className='blog-content' dangerouslySetInnerHTML={{ __html: sanitizedContent }} />

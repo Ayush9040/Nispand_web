@@ -5,13 +5,12 @@ import PhoneInput from "react-phone-input-2";
 import mobHeroScreen from "../../assets/Icons/mob-heroScreen.svg";
 import { useState } from "react";
 import { tryForFree } from "./Api";
-import { Modal, Button,notification } from "antd";
-
-
+import { toast, ToastContainer } from 'react-toastify';
+import 'react-toastify/dist/ReactToastify.css';
+ 
 const HeroSection = () => {
   const [phoneNumber, setPhoneNumber] = useState("");
   const [countryCode, setCountryCode] = useState("");
-  const [freeConfirm, setFreeConfirm] = useState(false);
 
   const handlePhoneChange = (value, country) => {
     setCountryCode(country.dialCode);
@@ -24,16 +23,7 @@ const HeroSection = () => {
       return phoneNumber;
     }
   };
-  const openNotification = () => {
-    notification.open({
-      message: 'Sent successfully',
-      // description: 'The download link has been sent to the provided phone number.Please check',
-      style: {
-        backgroundColor: 'lightgreen', 
-         
-      }
-    });
-  };
+
   const handleSubmit = async () => {
     try {
       const cleanedPhoneNumber = removeCountryCode(phoneNumber, countryCode);
@@ -41,11 +31,12 @@ const HeroSection = () => {
         countryCode: "+" + countryCode,
         phoneNumber: cleanedPhoneNumber,
       });
+      toast.success('Successfully submitted!');
+      setPhoneNumber("");
     } catch (error) {
+      toast.error('Please enter your mobile number');
       console.log(error);
     }
-    setPhoneNumber("");
-    openNotification()
   };
 
   return (
@@ -113,7 +104,7 @@ const HeroSection = () => {
           </div>
         </div>
       </div>
-      
+      <ToastContainer />
     </>
   );
 };

@@ -89,7 +89,9 @@ const ContactUs = () => {
         message:formData.textArea,
         countryCode:"+91"
       })
+      toast.success('Successfully submitted!');
     } catch (error) {
+      toast.error("Please enter all fields correctly")
       console.log(error)
     }
     setFormData({
@@ -106,7 +108,7 @@ const ContactUs = () => {
       phone: false,
       textArea: false,
     });
-    openNotification()
+    // openNotification()
   };
 
   return (

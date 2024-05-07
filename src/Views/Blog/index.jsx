@@ -50,8 +50,8 @@ const Blog = () => {
   }
 
   useEffect(() => {
-    getBlogs()
-    getPopularBlogs()
+    getBlogs();
+    getPopularBlogs();
   }, [])
 
   return (
