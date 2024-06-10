@@ -64,7 +64,7 @@ const HeroSection = () => {
                 {/* <CustomPhoneInput /> */}
                 <p>Enter your phone number with country code</p>
               </div>
-              <button onClick={() => handleSubmit()}>Try for Free</button>
+              <button onClick={() => handleSubmit()}>Begin now</button>
             </div>
           </div>
           <img
