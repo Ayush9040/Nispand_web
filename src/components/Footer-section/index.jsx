@@ -57,8 +57,7 @@ const FooterSection = () => {
         <div className="left-sec">
           <img src={NispandLogo} alt="Nispand Logo" onClick={()=>handleNavigation(7)}/>
           <div className="text">
-            Join Nispand and begin your transformative journey towards
-            self-awareness, mindfulness, and personal growth.
+          Join Nispand and begin the journey of your dreams! We empower you to make your health goals a reality. Peacefully at your own pace.
           </div>
         </div>
         <div className="right-sec">
