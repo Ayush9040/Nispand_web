@@ -15,9 +15,9 @@ const FeaturesSection = () => {
         <div className="content-container">
           <div className="content">
             <div className="heading">Features</div>
-            <div className="sub-head">Unlock Yourself</div>
+            <div className="sub-head">Unlock your best self.</div>
             <div className="para">
-              Embrace the power of Nispand on your fingertips and embark on your journey of <br/>self-discovery today
+            Experience the power of Nispand on your fingertips as you embrace holistic living  <br/>in your daily life
             </div>
           </div>
         </div>
@@ -31,22 +31,24 @@ const FeaturesSection = () => {
         <div className="holistic-right-sec">
           <img src={FeatureIcon} alt="Feature Icon" />
           <div className="holistic-content">
-            <div className="head">Holistic Meditations for Inner Peace</div>
+            <div className="head">Meditations for everyday life.</div>
             <div className="para">
-              Immerse yourself in a collection of soothing guided meditations
-              that cater to various aspects of your well-being.
+            Immerse yourself in 1000+ meditations suited for every aspect of your well-being:
               <ul>
                 <li>
-                  Whether you seek stress relief, improved focus, or emotional
-                  healing, our expertly crafted meditations will guide you to a
-                  state of deep relaxation.
+                Ancient techniques of pranayama and mantras.
                 </li>
                 <li>
-                  Connect with your inner self, tap into your intuition, and
-                  cultivate a peaceful mindset through our diverse range of
-                  meditation practices.
+                Scientific methods of solfeggio frequencies and binaural beats for inner calm.
+                </li>
+                <li>
+                Sleep better with our short stories and nature soundtrack.
+                </li>
+                <li>
+                Improve your relationships, career or personal growth with curated tracks.
                 </li>
               </ul>
+              Whether you seek stress relief, improved focus, or emotional healing, our expertly crafted meditations will guide you to a state of deep relaxation and mental clarity.
             </div>
           </div>
         </div>
@@ -54,19 +56,26 @@ const FeaturesSection = () => {
       <div className="body-sec">
         <div className="left-sec">
           <img src={BodyIcon} alt="Body Icon" />
-          <div className="head">Energise with Daily Yoga Asanas</div>
+          <div className="head">Asanas for your body, mind and soul</div>
           <div className="para">
-            Dive into the world of yoga with a dedicated section on the Nispand
-            App.
+          Experience the transformative power of ancient yogic postures, right at your fingertips.<br/> 
+          Dive into the world of yoga with a dedicated section on the Nispand App offering:
+
             <ul>
               <li>
-                Experience the transformative power of ancient yogic postures,
-                right at your fingertips.
+              Goal-based daily program
               </li>
               <li>
-                From beginner-friendly sequences to advanced poses, our app
-                offers a comprehensive library of curated asana practices to
-                suit all levels and goals.
+              Beginner friendly asanas
+              </li>
+              <li>
+              Courses for in-depth practice
+              </li>
+              <li>
+              Curated exercises to combat lifestyle illnesses
+              </li>
+              <li>
+              Sessions to boost skin, hair and gut health
               </li>
             </ul>
           </div>
@@ -87,22 +96,17 @@ const FeaturesSection = () => {
           <img src={CounsellingIcon} alt="Counselling Icon" />
           <div className="holistic-content">
             <div className="head">
-              Kickstart Your Wellness Journey With Nutri-Clinic and Counselling
-              Services
+            We believe in hyper personalisation to craft a health journey that’s uniquely yours 
             </div>
             <div className="para">
               Experience the convenience of comprehensive wellness support right
               at your fingertips.
               <ul>
                 <li>
-                  Our app provides a seamless platform that combines live
-                  consultations, a diet clinic, and easy booking for
-                  masterclasses and home sessions.
+                Nispand enables you to book live consultations, a diet and nutrition clinic, masterclasses and home yoga sessions.
                 </li>
                 <li>
-                  Elevate your well-being through personalized guidance, expert
-                  advice, and immersive experiences, all within a single,
-                  user-friendly interface.
+                Elevate your well-being through personalized guidance, therapy, counseling and more…
                 </li>
               </ul>
             </div>
@@ -112,19 +116,26 @@ const FeaturesSection = () => {
       <div className="body-sec">
         <div className="left-sec">
           <img src={DailyProgramIcon} alt="Body Icon" />
-          <div className="head">Elevate Your Daily Practice</div>
+          <div className="head">Habit building with Nispand</div>
           <div className="para">
-            Unlock a journey of self-care with customised asanas, meditations,
-            and sffirmations every day.
+          Our offering is to help you live a healthy life, everyday through:
             <ul>
               <li>
-                Embrace the power of Nispand and embark on your journey of
-                self-discovery today.
+              Curated daily program
               </li>
               <li>
-                Hold yourself accountable by daily trackers and reminders to
-                ensure you don’t miss out on your regular practice.
+              Daily live sessions
               </li>
+              <li>
+              Accountability reminders
+              </li>
+              <li>
+              Journaling and emotional check-in
+              </li>
+              <li>
+              Goals and awards to celebrate small victories!
+              </li>
+              
             </ul>
           </div>
         </div>

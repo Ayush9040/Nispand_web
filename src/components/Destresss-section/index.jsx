@@ -15,11 +15,10 @@ const DestressSection = () => {
             <span className="focus">Enhance Focus</span>
           </div>
           <div className="para">
-            Empower your organisation with the transformative power of
-            meditation and fitness through our 1000+ audio video libraries. We
-            offer science based meditation programs designed to enhance
-            productivity, well-being, and collaboration within your business
-            environment.
+          Empower your workforce with tools they deserve. Productivity,reduced stress and better focus are a few clicks away
+
+          Invest in your future with the transformative power of meditation and fitness through our 1000+ audio - video libraries. We offer scientifically curated wellness programs designed to enhance productivity, well-being, and collaboration within your business environment. 
+
           </div>
           <a href="https://business.nispand.com/auth/login" target="_blank">
           <button className="explore-btn">Explore More</button>

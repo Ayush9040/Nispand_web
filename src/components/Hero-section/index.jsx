@@ -46,14 +46,10 @@ const HeroSection = () => {
           <div className="hero-sec-left">
             <div className="hero-head">Welcome to Nispand</div>
             <div className="hero-main-head">
-              Mindfulness Practices for Daily Life
+            Where you practice wellness, everyday.
             </div>
             <div className="hero-para">
-              Join Nispand and begin your transformative journey towards
-              self-awareness, mindfulness, and personal growth. Uncover the
-              immense potential within you and create a life filled with
-              harmony, purpose, and serenity. Are you ready to awaken your true
-              self?{" "}
+            Join Nispand and begin the journey of your dreams! 10 mins/day is all it takes to transform your life. Serenity, flexibility and inner harmony await you on the other side…{" "}
             </div>
             <div className="input-field">
               <div className="phone-input">
