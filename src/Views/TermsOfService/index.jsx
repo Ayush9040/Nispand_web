@@ -27,18 +27,19 @@ const TermsOfService = () => {
         <div className="head">Terms of Service</div>
         {[
           "Becoming a member",
-          "After becoming a member",
-          "Membership",
-          "Changing fees and charges",
-          "Cancellation by you",
-          "Cancellation by us",
           "Prohibited use of the services",
-          "Privacy policy",
-          "Other information",
+          "Materials offered through the services",
+          "Medical disclaimer",
+          "End user license",
+          "Assignment By Nispand Private Limited",
+          "Indemnity by you",
+          "Warranties and limitations",
+          "Notices",
+          "Entire agreement"
         ].map((item, index) => (
           <div
             key={index}
-            className={`span-content ${
+            className={`span-content1 ${
               selectedItem === item ? "selected" : ""
             }`}
             onClick={() => handleItemClick(item)}

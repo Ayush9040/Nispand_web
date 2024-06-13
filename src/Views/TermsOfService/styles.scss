@@ -1,13 +1,13 @@
-.policy-section1 {
+.policy-section {
   padding: 13.417vw 7.778vw 0;
   gap: 4.514vw;
   display: flex;
-  .left-sec1 {
-    width: 138%;
+  .left-sec {
+    min-width: 20%;
     border-right: 1px solid #8c8c8c;
-    .span-content {
+    .span-content1 {
       font-family: "Inter", sans-serif;
-      font-size: 1.667vw;
+      font-size: 28px ;
       font-weight: 400;
       line-height: 1.944vw;
       text-align: left;
