@@ -10,13 +10,7 @@ import DetailedBlogPage from "../Views/DetailedBlogPage";
 
 
 export const MainRoutes = [
-  // {
-  //   Component: Login,
-  //   path: "/login",
-  //   exact: true,
-  //   id: "authLogin",
-  //   route: "/login",
-  // },
+  
   {
     Component: Home,
     path: "/",
