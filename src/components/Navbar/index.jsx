@@ -54,10 +54,10 @@ const Navbar = () => {
         navigate("/business");
         break;
       case 4:
-        navigate("/terms");
+        navigate("/terms-condition");
         break;
       case 5:
-        navigate("/privacy");
+        navigate("/privacy-policy");
         break;
       case 6:
         navigate("/#pricing");

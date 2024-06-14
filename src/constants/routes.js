@@ -68,16 +68,16 @@ export const MainRoutes = [
   // },
   {
     Component: TermsOfService,
-    path: "/terms",
+    path: "/terms-condition",
     exact: true,
-    route: "/terms",
+    route: "/terms-condition",
     name: "terms-condition",
   },
   {
     Component: Privacy,
-    path: "/privacy",
+    path: "/privacy-policy",
     exact: true,
-    route: "/privacy",
-    name: "privacy",
+    route: "/privacy-policy",
+    name: "privacy-policy",
   },
 ];
