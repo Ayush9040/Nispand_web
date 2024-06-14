@@ -25,11 +25,11 @@ const FooterSection = () => {
         // window.scrollTo(0, 0);
         break;
       case 3:
-        navigate("/privacy");
+        navigate("/privacy-policy");
         // window.scrollTo(0, 0);
         break;
       case 4:
-        navigate("/terms");
+        navigate("/terms-condition");
         // window.scrollTo(0, 0);
         break;
         case 6:

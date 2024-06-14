@@ -282,8 +282,8 @@ const TermsOfService = () => {
           the Services without our express written consent.
         </div>
 
-        <div className="head1" id="Other information">
-          MATERIALS OFFERED THROUGH THE SERVICES
+        <div className="head1" id="Materials offered through the services">
+        Materials offered through the services
         </div>
         <div className="head1" id="Copyright">
           Copyright
@@ -592,8 +592,8 @@ const TermsOfService = () => {
           NISPAND or its licensors and your use of them must be in accordance
           with these Terms.
         </div>
-        <div className="head1" id="ASSIGNMENT BY Nispand Private Limited">
-          ASSIGNMENT BY Nispand Private Limited
+        <div className="head1" id="Assignment By Nispand Private Limited">
+        Assignment By Nispand Private Limited
         </div>
         <div className="text">
           Nispand Private Limited may transfer its rights and obligations under
