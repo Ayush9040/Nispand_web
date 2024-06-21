@@ -7,6 +7,7 @@ import TermsOfService from '../Views/TermsOfService'
 import Privacy from "../Views/PrivacyPolicy";
 import BusinessPage from "../Views/Business";
 import DetailedBlogPage from "../Views/DetailedBlogPage";
+import Disclaimer from "../Views/UserDeletionDisclaimer";
 
 
 export const MainRoutes = [
@@ -73,5 +74,12 @@ export const MainRoutes = [
     exact: true,
     route: "/privacy-policy",
     name: "privacy-policy",
+  },
+  {
+    Component: Disclaimer,
+    path: "/user-deletion-disclaimer",
+    exact: true,
+    route: "/user-deletion-disclaimer",
+    name: "Disclaimer",
   },
 ];

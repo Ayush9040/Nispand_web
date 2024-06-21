@@ -38,7 +38,7 @@ const FAQSection = () => {
       ques: "Will money be auto-debited from my account every month?",
       ans: [
         {
-          text: "If you have paid annually, there is no auto-debit option monthly. If you are on a monthly plan, it will be set to auto-renew on the next billing date. You can cancel auto-renewal by going to Profile &gt; Subscription and Payments &gt; Cancel Subscription.",
+          text: "If you have paid annually, there is no auto-debit option monthly. If you are on a monthly plan, it will be set to auto-renew on the next billing date. You can cancel auto-renewal by going to Profile Subscription and Payments Cancel Subscription.",
         },
       ],
     },
