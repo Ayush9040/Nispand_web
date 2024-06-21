@@ -18,17 +18,24 @@
     align-items: center;
     justify-content: center;
     display: flex;
-    flex-direction: column;
+    // flex-direction: column;
+    gap: 30px;
     transition: transform 0.3s ease-in-out;
 
     .para {
       color: #101828;
-      font-size: 2.778vw;
+      font-size: 1.25vw;
       font-family: "Inter", sans-serif;
       font-weight: 500;
-      line-height: 4.167vw;
+      line-height: 35px;
       word-wrap: break-word;
       margin-bottom: 2.222vw;
+    }
+    .testimonial-img {
+      width: 250px; 
+      height: 300px;
+      border-radius: 5%; 
+      margin-bottom: 10px; 
     }
 
     .author {
@@ -69,15 +76,19 @@
       }
 
       .author {
-        font-size: 4.8vw;
-        line-height: 7.467vw;
+        font-size: 2.8vw;
+        line-height: 7.5vw;
         margin-bottom: 1.067vw;
       }
 
       .para {
-        font-size: 6vw;
-        line-height: 10.133vw;
-        margin-bottom: 8.533vw;
+        font-size: 2vw;
+        line-height: 5.133vw;
+        margin-bottom: 5.533vw;
+      }
+      .testimonial-img{
+        width: 150px; // Adjust as needed
+      height: 150px;
       }
     }
 
