@@ -81,10 +81,6 @@ const PricingSection = () => {
               <img src={CheckIcon} alt="Check Icon" />
               <div className="text">24x7 all round support via email</div>
             </div>
-            <div className="content-item">
-              <img src={CheckIcon} alt="Check Icon" />
-              <div className="text">24x7 all round support via email</div>
-            </div>
           </div>
           <div className="card-btn-container">
           <a href="https://business.nispand.com/auth/login" target="_blank">
