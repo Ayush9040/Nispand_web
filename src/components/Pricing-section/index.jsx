@@ -49,7 +49,7 @@ const PricingSection = () => {
           </div>
           <div className="card-btn-container">
           <a href="https://business.nispand.com/auth/login" target="_blank">
-          <button className="btn">7 Day Free Trial</button>
+          <button className="btn">30 Day Free Trial</button>
           </a>
           </div>
         </div>
