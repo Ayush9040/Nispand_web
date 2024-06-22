@@ -22,29 +22,29 @@ const PricingSection = () => {
           <div className="header">
             <img src={CardIcon} alt="Card Icon" />
             <div className="head">Free Trial</div>
-            <div className="price">$0/mth</div>
-            <div className="desc">Upto 7 days from sign up date.</div>
+            <div className="price">INR 0/mth</div>
+            <div className="desc">(30days from free signup)</div>
           </div>
           <div className="card-content">
             <div className="content-item">
               <img src={CheckIcon} alt="Check Icon" />
-              <div className="text">Access to all basic features</div>
+              <div className="text">Access all features for 30 days</div>
             </div>
             <div className="content-item">
               <img src={CheckIcon} alt="Check Icon" />
-              <div className="text">View unlimited content</div>
+              <div className="text">View unlimited content for 30 days</div>
             </div>
             <div className="content-item">
               <img src={CheckIcon} alt="Check Icon" />
-              <div className="text">Access to personalised features</div>
+              <div className="text">Join unlimited courses for 30 days</div>
             </div>
             <div className="content-item">
               <img src={CheckIcon} alt="Check Icon" />
-              <div className="text">24x7 all round support via email</div>
+              <div className="text">No commitment during free trial</div>
             </div>
             <div className="content-item">
               <img src={CheckIcon} alt="Check Icon" />
-              <div className="text">Join unlimited courses</div>
+              <div className="text">Easy subscription options post-trial</div>
             </div>
           </div>
           <div className="card-btn-container">
@@ -57,13 +57,13 @@ const PricingSection = () => {
           <div className="header">
             <img src={CardIcon} alt="Card Icon" />
             <div className="head">All-Access Pass</div>
-            <div className="price">$9/mth</div>
-            <div className="desc">Billed annually.</div>
+            <div className="price">INR 75/mth</div>
+            <div className="desc">(Billed annually)</div>
           </div>
           <div className="card-content">
             <div className="content-item">
               <img src={CheckIcon} alt="Check Icon" />
-              <div className="text">Access to all basic features</div>
+              <div className="text">Access to entire range of features</div>
             </div>
             <div className="content-item">
               <img src={CheckIcon} alt="Check Icon" />
@@ -71,7 +71,11 @@ const PricingSection = () => {
             </div>
             <div className="content-item">
               <img src={CheckIcon} alt="Check Icon" />
-              <div className="text">Access to personalised features</div>
+              <div className="text">60-minute live yoga session every day</div>
+            </div>
+            <div className="content-item">
+              <img src={CheckIcon} alt="Check Icon" />
+              <div className="text">Join unlimited courses</div>
             </div>
             <div className="content-item">
               <img src={CheckIcon} alt="Check Icon" />
@@ -79,7 +83,7 @@ const PricingSection = () => {
             </div>
             <div className="content-item">
               <img src={CheckIcon} alt="Check Icon" />
-              <div className="text">Join unlimited courses</div>
+              <div className="text">24x7 all round support via email</div>
             </div>
           </div>
           <div className="card-btn-container">
@@ -94,7 +98,7 @@ const PricingSection = () => {
             <img src={CardIcon} alt="Card Icon" />
             <div className="head">Nispand Business</div>
             <div className="price">Get in touch</div>
-            <div className="desc">Billed annually.</div>
+            <div className="desc">(Billed annually.)</div>
           </div>
           <div className="card-content">
             <div className="content-item">
@@ -111,7 +115,7 @@ const PricingSection = () => {
             </div>
             <div className="content-item">
               <img src={CheckIcon} alt="Check Icon" />
-              <div className="text">Unlimited courses</div>
+              <div className="text">Unlimited access to entire content and featues</div>
             </div>
             <div className="content-item">
               <img src={CheckIcon} alt="Check Icon" />
