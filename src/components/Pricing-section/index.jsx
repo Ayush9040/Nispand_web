@@ -98,7 +98,7 @@ const PricingSection = () => {
             <img src={CardIcon} alt="Card Icon" />
             <div className="head">Nispand Business</div>
             <div className="price">Get in touch</div>
-            <div className="desc">(Billed annually.)</div>
+            <div className="desc">(Billed annually)</div>
           </div>
           <div className="card-content">
             <div className="content-item">
