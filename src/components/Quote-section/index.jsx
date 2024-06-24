@@ -6,6 +6,10 @@ import ChevronLeftMob from "../../assets/Icons/chevronLeftMob.svg";
 import React, { useState } from "react";
 import mal from "../../assets/Images/mal.jpeg"
 import chiru from "../../assets/Images/chiru.jpg"
+import kavita from '../../assets/Images/kavita.jpg'
+import kelly from '../../assets/Images/Kelly.jpg'
+import rohit from '../../assets/Images/Rohit.jpg'
+import alesia from '../../assets/Images/Alesia.jpg'
 
 const QuoteSection = () => {
   const [currentTestimonialIndex, setCurrentTestimonialIndex] = useState(0);
@@ -21,9 +25,31 @@ const QuoteSection = () => {
       content: "The Nispand app has become my go-to wellness companion. It offers everything from guided meditations to asana and pranayama sessions, diet consultations, a mood checker, and journaling. This app has truly transformed my life for the better. I am now more organized, productive, calm, and patient, positively impacting both my personal and professional life. ",
       author: "Chiranshi Baxi",
       img:chiru
-      
     },
-
+    {
+      content:
+        "Nispand has been a game-changer. The guided meditations and pranayama sessions have reduced my stress and boosted productivity. Reminders and mood check-ins keep me on track with my wellness goals, creating a healthier work environment.",
+      author: "Kavita Rayirath",
+      img:kavita
+    },
+    {
+      content:
+        "Balancing work and personal life is challenging. Nispand’s wellness workshops and journaling provide practical tools for well-being, boosting my focus, happiness, and balance.",
+      author: "Kelly Mason",
+      img:kelly
+    },
+    {
+      content:
+        "Nispand has transformed my fitness journey. The asana and pranayama session, goal tracking and diet consultations have improved my physical & mental health and sleep patterns. With structured routines and health tracking, I feel more energized and healthier daily.",
+      author: "Rohit Patil",
+      img:rohit
+    },
+    {
+      content:
+        "This wellness app has made me calmer and more balanced. The guided meditations and mood check-ins have reduced my stress, improving my patience and relationships. Nispand is essential for a harmonious personal life.",
+      author: "Alesia Rubanova ",
+      img:alesia
+    },
    
   ];
 

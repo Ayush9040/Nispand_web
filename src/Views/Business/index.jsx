@@ -4,12 +4,9 @@ import CommonBtnMob from "../../components/CommonBtnMob";
 import "./styles.scss";
 import playBtn from "../../assets/Icons/play-circle.svg";
 import businessImg from "../../assets/Images/highlight1.png";
-import logo from "../../assets/Icons/Logomark.svg";
-import logo1 from "../../assets/Icons/Logomark1.svg";
-import logo2 from "../../assets/Icons/Logomark2.svg";
-import logo3 from "../../assets/Icons/Logomark3.svg";
-import logo4 from "../../assets/Icons/Logomark4.svg";
-import logo5 from "../../assets/Icons/Logomark5.svg";
+import adfactorLogo from '../../assets/Images/CompanyLogos/adfactorLogo.jpeg'
+import capgemini from '../../assets/Images/CompanyLogos/capgemini.png'
+import siemens from '../../assets/Images/CompanyLogos/siemens.png'
 import Meditation from '../../components/BusinessComp/Meditation';
 import Join from '../../components/BusinessComp/Join';
 import Journey from '../../components/BusinessComp/Journey';
@@ -85,14 +82,19 @@ const BusinessPage = () => {
                 Join 4,000+ companies already growing
               </div>
               <div className="logo_sec">
-                <div className="logo_text_div">
-                  <img src={logo} alt="logo" />
-                  <div className="logo_text">Layers</div>
+              <div className="logo_text_div">
+                  <img src={adfactorLogo} alt="logo" />
+                  <div className="logo_text">Adfactor</div>
                 </div>
                 <div className="logo_text_div">
-                  <img src={logo1} alt="logo1" />
-                  <div className="logo_text">Sisypus</div>
+                  <img src={capgemini} alt="logo" />
+                  <div className="logo_text">Capgemini</div>
                 </div>
+                <div className="logo_text_div">
+                  <img src={siemens} alt="logo1" />
+                  <div className="logo_text">Siemens</div>
+                </div>
+                {/*
                 <div className="logo_text_div">
                   <img src={logo2} alt="logo2" />
                   <div className="logo_text">Cirooles</div>
@@ -108,7 +110,7 @@ const BusinessPage = () => {
                 <div className="logo_text_div">
                   <img src={logo5} alt="logo5" />
                   <div className="logo_text">Hourglass</div>
-                </div>
+                </div> */}
               </div>
             </div>
           </div>
