@@ -12,7 +12,7 @@ const Index = () => {
             </div>
             <div className="join_heading">Join the movement</div>
             <div className="join_subheading">
-                Everything you need to convert, engage, and retain more users.
+            Empower your workforce with Nispand Wellness SuperApp.
             </div>
             <div className="count_sec">
                 <div>
@@ -20,12 +20,12 @@ const Index = () => {
                     <div className="join_num_text">Companies</div>
                 </div>
                 <div>
-                    <div className="join_num">40K</div>
+                    <div className="join_num">10K+</div>
                     <div className="join_num_text">Total Employee Count</div>
                 </div>
                 <div>
-                    <div className="join_num">50K</div>
-                    <div className="join_num_text">minutes of mindfulness </div>
+                    <div className="join_num">2500 hrs/day</div>
+                    <div className="join_num_text">Hours Practiced</div>
                 </div>
             </div>
         </div>

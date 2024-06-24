@@ -55,17 +55,31 @@ const Index = () => {
                 return (
                     <>
                         <div className="amt_div">
+                            <div className="amt">50</div>
+                            <div className="amt_text">Charges per month</div>
+                        </div>
+                        <div className="line"></div>
+                        <div className="amt_div">
+                            <div className="amt">₹879</div>
+                            <div className="amt_text">Estimated Yearly Cost per Employee</div>
+                        </div>
+                    </>
+                );
+            case 40:
+                return (
+                    <>
+                        <div className="amt_div">
                             <div className="amt">500</div>
                             <div className="amt_text">Charges per month</div>
                         </div>
                         <div className="line"></div>
                         <div className="amt_div">
-                            <div className="amt">₹720.00</div>
-                            <div className="amt_text">Estimated monthly cost</div>
+                            <div className="amt">₹859</div>
+                            <div className="amt_text">Estimated Yearly Cost per Employee</div>
                         </div>
                     </>
                 );
-            case 40:
+            case 60:
                 return (
                     <>
                         <div className="amt_div">
@@ -74,12 +88,26 @@ const Index = () => {
                         </div>
                         <div className="line"></div>
                         <div className="amt_div">
-                            <div className="amt">₹3,096.00</div>
-                            <div className="amt_text">Estimated monthly cost</div>
+                            <div className="amt">₹839</div>
+                            <div className="amt_text">Estimated Yearly Cost per Employee</div>
                         </div>
                     </>
                 );
-            case 60:
+            case 80:
+                return (
+                    <>
+                        <div className="amt_div">
+                            <div className="amt">2500</div>
+                            <div className="amt_text">Charges per month</div>
+                        </div>
+                        <div className="line"></div>
+                        <div className="amt_div">
+                            <div className="amt">₹819</div>
+                            <div className="amt_text">Estimated Yearly Cost per Employee</div>
+                        </div>
+                    </>
+                );
+            case 100:
                 return (
                     <>
                         <div className="amt_div">
@@ -88,36 +116,8 @@ const Index = () => {
                         </div>
                         <div className="line"></div>
                         <div className="amt_div">
-                            <div className="amt">₹5,760.00</div>
-                            <div className="amt_text">Estimated monthly cost</div>
-                        </div>
-                    </>
-                );
-            case 80:
-                return (
-                    <>
-                        <div className="amt_div">
-                            <div className="amt">50,000</div>
-                            <div className="amt_text">Charges per month</div>
-                        </div>
-                        <div className="line"></div>
-                        <div className="amt_div">
-                            <div className="amt">₹50,400.00</div>
-                            <div className="amt_text">Estimated monthly cost</div>
-                        </div>
-                    </>
-                );
-            case 100:
-                return (
-                    <>
-                        <div className="amt_div">
-                            <div className="amt">50,000 +</div>
-                            <div className="amt_text">Charges per month</div>
-                        </div>
-                        <div className="line"></div>
-                        <div className="amt_div">
-                            <div className="amt">₹60,000</div>
-                            <div className="amt_text">Estimated monthly cost</div>
+                            <div className="amt">₹799</div>
+                            <div className="amt_text">Estimated Yearly Cost per Employee</div>
                         </div>
                     </>
                 );
@@ -131,7 +131,7 @@ const Index = () => {
                         <div className="line"></div>
                         <div className="amt_div">
                             <div className="amt">-</div>
-                            <div className="amt_text">Estimated monthly cost</div>
+                            <div className="amt_text">Estimated Yearly Cost per Employee</div>
                         </div>
                     </>
                 );
@@ -140,15 +140,15 @@ const Index = () => {
 
     const renderEmployeeCount = () => {
         const ranges = [
-            { label: "0-500", charge: "₹1.44/charge" },
+            { label: "0-50", charge: "₹73.25/charge" },
             {
-                label: "501-1000",
-                charge: "₹1.296/charge",
+                label: "50-500",
+                charge: "₹71.58/charge",
 
             },
-            { label: "1001-5000", charge: "₹1.152/charge" },
-            { label: "5001-50,000", charge: "₹1.008/charge" },
-            { label: "50,000+", charge: "₹1.44/charge" },
+            { label: "500-1000", charge: "₹69.9/charge" },
+            { label: "1000-2500", charge: "₹68.25/charge" },
+            { label: "2500-5000", charge: "₹66.5/charge" },
         ];
         return ranges.map((range, index) => (
             <div className="emp_count_pp" key={index}>
@@ -170,7 +170,7 @@ const Index = () => {
                 <div className="price_amt">{renderCharges()}</div>
                 <Slider marks={marks} step={null} defaultValue={20} tooltipVisible={false} onChange={handleRangeChange}/>
                 <div className="employee_count_div">{renderEmployeeCount()}</div>
-                <p className="employee_count_div" style={{ padding: "2px" }}>₹1800 infrastructure fee</p>
+                {/* <p className="employee_count_div" style={{ padding: "2px" }}>₹1800 infrastructure fee</p> */}
             </div>
             <div className="custom">
                 Custom pricing is available for companies with large payments
