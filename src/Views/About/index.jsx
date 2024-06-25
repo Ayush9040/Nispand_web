@@ -24,7 +24,7 @@ const imgData = [
     image: Yogendra,
     name: "Shri Yogendra Ji",
     designation: "Founder, The Yoga Institute",
-    description: "In 1918, Shri Yogendra ji, the Father of Modern Yoga Renaissance, founded The Yoga Institute in Mumbai to bring powerful Yogic techniques to householders."
+    description: "In 1918, Shri Yogendra ji, the Father of Modern Yoga Renaissance,founded The Yoga Institute in Mumbai to bring powerful Yogic techniques to householders. His teachings that help establish a connection with one’s true nature, and his well- researched techniques have inspired inception of the Nispand App."
   },
 ];
 
@@ -35,11 +35,12 @@ const readMoreClick = () => {
 
 const About = () => {
 
-  // const [selectedImage, setSelectedImage] = useState(null);
+  const [selectedMember, setSelectedMember] = useState(null);
 
-  // const handleImageClick = (index) => {
-  //   setSelectedImage(index === selectedImage ? null : index);
-  // };
+  const handleMemberClick = (index) => {
+    setSelectedMember(index);
+  };
+
 
   return (
     <div className="about">
@@ -95,13 +96,10 @@ const About = () => {
 
         <div className="team-imgs">
           {imgData.map((item, index) => (
-            <div className="team-img" key={item.name} >
+            <div className="team-img" key={item.name} onClick={() => handleMemberClick(index)}>
               <img src={item.image} alt={item.name} className="team-photo" />
               <p className="team-name">{item.name}</p>
               <p className="team-designation">{item.designation}</p>
-              <div className="description">
-                <p>{item.description}</p>
-              </div>
 
             </div>
           ))}
@@ -127,27 +125,49 @@ const About = () => {
       </div>
 
       <div className="about-founder">
-        <div className="founder-info">
-          <p className="about-name">Shri Yogendra Ji</p>
-          <p className="about-desig">founder and our inspiration</p>
-          <p className="about-article">
-            In 1918, Shri Yogendra ji, the Father of Modern Yoga Renaissance,
-            founded The Yoga Institute in Mumbai to bring powerful Yogic
-            techniques to householders. His teachings that help establish a
-            connection with one’s true nature, and his well- researched
-            techniques have inspired inception of the Nispand App.
-          </p>
-          <div className="read-more-btn" style={{ cursor: 'pointer' }} >
-            <p className="text" onClick={readMoreClick}>Read More</p>
-            <img src={ArrowIcon} alt="arrow icon" onClick={readMoreClick} />
+        {selectedMember !== null ? (
+          <div className="founder-info">
+            <p className="about-name">{imgData[selectedMember].name}</p>
+            <p className="about-desig">{imgData[selectedMember].designation}</p>
+            <p className="about-article">{imgData[selectedMember].description}</p>
+            <div className="read-more-btn" style={{ cursor: 'pointer' }}>
+              <p className="text" onClick={readMoreClick}>Read More</p>
+              <img src={ArrowIcon} alt="arrow icon" onClick={readMoreClick} />
+            </div>
           </div>
-        </div>
-        <div className="founder-img">
-          <img className="img" src={Founder} alt="founder-yogendra" />
-          <p>Shri Yogendra Ji</p>
-          <div class="black-blur"></div>
-        </div>
+        ) : (
+          <div className="founder-info">
+            <p className="about-name">Shri Yogendra Ji</p>
+            <p className="about-desig">Founder and our inspiration</p>
+            <p className="about-article">
+              In 1918, Shri Yogendra ji, the Father of Modern Yoga Renaissance,
+              founded The Yoga Institute in Mumbai to bring powerful Yogic
+              techniques to householders. His teachings that help establish a
+              connection with one’s true nature, and his well-researched
+              techniques have inspired the inception of the Nispand App.
+            </p>
+            <div className="read-more-btn" style={{ cursor: 'pointer' }}>
+              <p className="text" onClick={readMoreClick}>Read More</p>
+              <img src={ArrowIcon} alt="arrow icon" onClick={readMoreClick} />
+            </div>
+          </div>
+        )}
+
+        {selectedMember !== null ? (
+          <div className="founder-img">
+            <img className="img" src={imgData[selectedMember].image} alt={imgData[selectedMember].name} />
+            <p>{imgData[selectedMember].name}</p>
+            <div className="black-blur"></div>
+          </div>
+        ) : (
+          <div className="founder-img">
+            <img className="img" src={Founder} alt="founder-yogendra" />
+            <p>Shri Yogendra Ji</p>
+            <div className="black-blur"></div>
+          </div>
+        )}
       </div>
+
     </div>
   );
 };

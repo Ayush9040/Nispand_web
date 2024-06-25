@@ -79,7 +79,7 @@ const BusinessPage = () => {
             </div>
             <div className="logo_div">
               <div className="company">
-                Join 4,000+ companies already growing
+                Join 100+ companies already growing 
               </div>
               <div className="logo_sec">
               <div className="logo_text_div">
