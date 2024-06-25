@@ -1,13 +1,13 @@
-import Home from "../Views/Home";
-import AboutUs from "../Views/About";
-// import BusinessPage from "../Views/Business";
-import Blog from "../Views/Blog";
-import Contact from '../Views/ContactUs';
-import TermsOfService from '../Views/TermsOfService'
-import Privacy from "../Views/PrivacyPolicy";
-import BusinessPage from "../Views/Business";
-import DetailedBlogPage from "../Views/DetailedBlogPage";
-import Disclaimer from "../Views/UserDeletionDisclaimer";
+import React, { Suspense, lazy } from "react";
+const Disclaimer = lazy(() => import('../Views/UserDeletionDisclaimer'));
+const DetailedBlogPage = lazy(() => import('../Views/DetailedBlogPage'));
+const BusinessPage = lazy(() => import('../Views/Business'));
+const Privacy = lazy(() => import('../Views/PrivacyPolicy'));
+const TermsOfService = lazy(() => import('../Views/TermsOfService'));
+const Contact = lazy(() => import('../Views/ContactUs'));
+const Blog = lazy(() => import('../Views/Blog'));
+const AboutUs = lazy(() => import('../Views/About'));
+const Home = lazy(() => import('../Views/Home'));
 
 
 export const MainRoutes = [
