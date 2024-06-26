@@ -12,35 +12,37 @@ const imgData = [
     image: Hansaji,
     name: "Pujya Maa Dr. Hansaji",
     designation: "Co-founder, Mentor",
-    description: "Dr. Hansaji Yogendra is a globally acclaimed Spiritual Yoga Guru and the Director of The Yoga Institute. She has mentored millions and conducted over 50,000 impactful sessions on yoga, wellness, and mental health. Dr. Hansa Ji has distilled her 50 years of experience in training minds into curating the Science of Nispand."
+    description: "Dr. Hansaji Yogendra is a globally acclaimed Spiritual Yoga Guru and the Director of The Yoga Institute. She has mentored millions and conducted over 50,000 impactful sessions on yoga, wellness, and mental health. Dr. Hansa Ji has distilled her 50 years of experience in training minds into curating the Science of Nispand.",
+    profileLink: "https://theyogainstitute.org/our-legacy/dr-hansaji-yogendra"
   },
   {
     image: Hrishi,
     name: "Hrishi Yogendra",
     designation: "Founder, Director",
-    description: "Hrishi J Yogendra stands at the forefront of guiding The Yoga Institute in its noble mission, continuing its impressive 105-year legacy. As a modern spiritualist, visionary thought leader, and dedicated mentor, he has founded the Nispand App, with the aim of making health and wellness accessible to everyone."
+    description: "Hrishi J Yogendra stands at the forefront of guiding The Yoga Institute in its noble mission, continuing its impressive 105-year legacy. As a modern spiritualist, visionary thought leader, and dedicated mentor, he has founded the Nispand App, with the aim of making health and wellness accessible to everyone.",
+    profileLink: "https://theyogainstitute.org/our-legacy/hrishi-ji"
   },
   {
     image: Yogendra,
     name: "Shri Yogendra Ji",
     designation: "Founder, The Yoga Institute",
-    description: "In 1918, Shri Yogendra ji, the Father of Modern Yoga Renaissance,founded The Yoga Institute in Mumbai to bring powerful Yogic techniques to householders. His teachings that help establish a connection with one’s true nature, and his well- researched techniques have inspired inception of the Nispand App."
-  },
+    description: "In 1918, Shri Yogendra ji, the Father of Modern Yoga Renaissance, founded The Yoga Institute in Mumbai to bring powerful Yogic techniques to householders. His teachings that help establish a connection with one’s true nature, and his well-researched techniques have inspired inception of the Nispand App.",
+    profileLink: "https://theyogainstitute.org/our-legacy/shree-yogendra-ji"
+  }
 ];
 
-
-const readMoreClick = () => {
-  window.location.href = "https://theyogainstitute.org/our-legacy/shree-yogendra-ji";
-};
-
 const About = () => {
-
   const [selectedMember, setSelectedMember] = useState(null);
 
   const handleMemberClick = (index) => {
     setSelectedMember(index);
   };
 
+  const readMoreClick = () => {
+    if (selectedMember !== null) {
+      window.location.href = imgData[selectedMember].profileLink;
+    }
+  };
 
   return (
     <div className="about">
@@ -100,28 +102,9 @@ const About = () => {
               <img src={item.image} alt={item.name} className="team-photo" />
               <p className="team-name">{item.name}</p>
               <p className="team-designation">{item.designation}</p>
-
             </div>
           ))}
         </div>
-
-        {/* <div className='team-imgs'>
-          <div className="team-img">
-            <img src={Hansaji} alt="Pujya Maa Dr. Hansaji" />
-            <p className='team-name'>Pujya Maa Dr. Hansaji</p>
-            <p className='team-designation'>Co-founder, Mentor</p>
-          </div>
-          <div className="team-img">
-            <img src={Hrishi} alt="Hrishi Yogendra" />
-            <p className='team-name'>Hrishi Yogendra</p>
-            <p className='team-designation'>Director</p>
-          </div>
-          <div className="team-img">
-            <img src={Yogendra} alt="Yogendra" />
-            <p className='team-name'>Shri Yogendra Ji</p>
-            <p className='team-designation'>Founder</p>
-          </div>
-        </div> */}
       </div>
 
       <div className="about-founder">
@@ -167,7 +150,6 @@ const About = () => {
           </div>
         )}
       </div>
-
     </div>
   );
 };

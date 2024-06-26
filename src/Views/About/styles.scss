@@ -1,5 +1,6 @@
 .about {
   padding-top: 8rem;
+
   .legacy {
     display: flex;
     flex-direction: column;
@@ -90,6 +91,7 @@
 
   .team {
     margin-top: 2rem;
+
     .team-headers {
       display: flex;
       flex-direction: column;
@@ -125,6 +127,17 @@
 
       .team-img {
         cursor: pointer;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        .team-photo {
+          width: 384px;
+          height: 296px;
+          border-radius: 16px;
+          object-fit: cover;
+        }
+
         .team-name {
           color: #101828;
           font-family: "Inter", sans-serif;
@@ -143,19 +156,10 @@
           line-height: 1.5rem;
           margin-left: 0.5rem;
         }
-        .team-photo {
-          width: 384px;
-          height: 296px;
-          gap: 0px;
-          border-radius: 16px;
-          opacity: 0px;       
-          object-fit: cover;   
-        }
-
-        
       }
     }
   }
+
   bottom: 1rem;
 
   .about-founder {
@@ -187,7 +191,6 @@
 
       .about-desig {
         color: #5a80d8;
-        // font-variant-numeric: lining-nums proportional-nums;
         font-family: "Inter", sans-serif;
         font-size: 0.75em;
         font-weight: 600;
@@ -206,13 +209,14 @@
     }
 
     .founder-img {
-      position: relative;
       display: inline-block;
 
       .img {
         display: block;
-        // box-shadow: inset 0px 5px 10px 0px rgba(0, 0, 0, 0.5);
-        // box-shadow: inset -6px -6px 10px 0 rgba(12, 12, 12, 0.5);
+        width: 480px;
+        height: 384px;
+        border-radius: 16px;
+        object-fit: cover;
       }
       .black-blur {
         position: absolute;
@@ -225,7 +229,7 @@
           rgba(0, 0, 0, 0),
           rgba(0, 0, 0, 0.7)
         );
-          font-weight: 600;
+        font-weight: 600;
         border-bottom-left-radius: 20px;
         border-bottom-right-radius: 20px;
       }
@@ -246,20 +250,20 @@
     }
   }
 }
-@media (max-width: 1808px){ 
-  // dsdgsdgsdgsdg
-  .about{
-    .history{
-      .history-desc{
+
+@media (max-width: 1808px) {
+  .about {
+    .history {
+      .history-desc {
         p {
           font-size: 2.9vw;
           line-height: 3rem;
         }
       }
     }
-
   }
 }
+
 @media (max-width: 1366px) {
   .about {
     .legacy {
@@ -350,81 +354,6 @@
       margin-top: 2rem;
       .team-headers {
         .team-head {
-          font-size: 3.5em;
-        }
-
-        .team-desc {
-          width: 50%;
-        }
-      }
-
-      .team-imgs {
-        padding: 0 0 0 3rem;
-        .team-img {
-          img {
-            width: 90%;
-          }
-        }
-      }
-    }
-    .about-founder {
-      padding: 4rem 4rem;
-      .founder-info {
-        width: 45%;
-      }
-      .founder-img {
-        .img {
-          width: 95%;
-          margin: 1rem 3rem;
-        }
-        p {
-          bottom: 3rem;
-          left: 4rem;
-        }
-      }
-    }
-  }
-}
-
-@media (max-width: 768px) {
-  .about {
-    .legacy {
-      padding: 0rem;
-      h1 {
-        font-size: 3em;
-      }
-
-      .legacy-content {
-        padding: 0 2rem;
-      }
-    }
-    .history {
-      padding: 4rem 2rem;
-      .history-desc {
-        h4 {
-          font-size: 1em;
-        }
-        p {
-          font-size: 1.5em;
-          line-height: 2rem;
-        }
-        .achievements {
-          .achievement-item {
-            h1 {
-              font-size: 2em;
-              line-height: 3rem;
-            }
-            p {
-              font-size: 1.1em;
-            }
-          }
-        }
-      }
-    }
-    .team {
-      margin-top: 2rem;
-      .team-headers {
-        .team-head {
           font-size: 3em;
           line-height: 1rem;
         }
@@ -435,84 +364,52 @@
       }
 
       .team-imgs {
-        padding: 0 2rem;
+        padding: 0 3rem;
         .team-img {
-          img {
-            width: 90%;
-          }
-          .team-name {
-            // font-size: 1.1em;
-            line-height: 1rem;
-          }
-
-          .team-designation {
-            line-height: 0.5rem;
+          .team-photo {
+            width: 288px;
+            height: 222px;
           }
         }
       }
     }
     .about-founder {
-      padding: 4rem 2rem;
-      flex-direction: column-reverse;
-      margin-top: 1rem;
-      .founder-info {
-        width: 100%;
-      }
-
-      .founder-img {
-        .img {
-          width: 85%;
-        }
-        p {
-          left: 4rem;
-        }
-      }
+      padding: 4rem 4rem;
     }
   }
 }
 
-@media (max-width: 580px) {
+@media (max-width: 768px) {
   .about {
     .legacy {
       padding: 0rem;
-      h1 {
-        font-size: 2.5em;
-      }
 
       .legacy-content {
         padding: 0 2rem;
-        font-size: 16px;
       }
     }
     .history {
-      padding: 1rem 1rem;
       flex-direction: column-reverse;
-      align-items: center;
-      img {
-        width: 90%;
-      }
+      padding: 4rem 2rem;
       .history-desc {
-        width: 80%;
+        width: 100%;
         h4 {
           font-size: 1em;
         }
         p {
-          font-size: 2em;
-          line-height: 2rem;
+          font-size: 1.5em;
+          line-height: 3rem;
         }
         .achievements {
-          display: block;
-          text-align: center;
-          margin-top: 5rem;
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+
           .achievement-item {
-            margin: 3.5rem 0 0 0;
             h1 {
               font-size: 3em;
-              line-height: 1rem;
             }
             p {
-              font-size: 1.1em;
-              // line-height: 2rem;
+              font-size: 1.2em;
             }
           }
         }
@@ -527,52 +424,106 @@
         }
 
         .team-desc {
-          width: 80%;
-          font-size: 1em;
+          width: 70%;
         }
       }
-      bottom: 1rem;
 
       .team-imgs {
+        padding: 0 2rem;
         flex-direction: column;
-        padding: 0 0 0 2rem;
-
+        align-items: center;
         .team-img {
-          img{
-
-            margin: 16px -16px;
-          }
-          .team-name {
-            font-size: 18px;
-            
-          }
-          .team-designation {
-            font-size: 16px;
+          .team-photo {
+            width: 288px;
+            height: 222px;
           }
         }
       }
     }
     .about-founder {
-      padding: 2rem;
+      padding: 4rem 2rem;
       flex-direction: column;
-      margin-top: 1rem;
+      align-items: center;
       .founder-info {
         width: 100%;
-        .read-more-btn{
-          .text{
-            font-size: 3vw;
+      }
+      .founder-img {
+        .img {
+          width: 288px;
+          height: 222px;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .about {
+    .legacy {
+      padding: 0rem;
+
+      .legacy-content {
+        padding: 0 1rem;
+      }
+    }
+    .history {
+      padding: 2rem 1rem;
+      .history-desc {
+        width: 100%;
+        h4 {
+          font-size: 0.75em;
+        }
+        p {
+          font-size: 1.25em;
+          line-height: 2rem;
+        }
+        .achievements {
+          display: grid;
+          grid-template-columns: 1fr;
+
+          .achievement-item {
+            h1 {
+              font-size: 2em;
+            }
+            p {
+              font-size: 1em;
+            }
           }
         }
       }
+    }
+    .team {
+      margin-top: 1rem;
+      .team-headers {
+        .team-head {
+          font-size: 1.5em;
+          line-height: 1rem;
+        }
 
+        .team-desc {
+          width: 90%;
+        }
+      }
+
+      .team-imgs {
+        padding: 0 1rem;
+        .team-img {
+          .team-photo {
+            width: 192px;
+            height: 148px;
+          }
+        }
+      }
+    }
+    .about-founder {
+      padding: 2rem 1rem;
+      .founder-info {
+        width: 100%;
+      }
       .founder-img {
         .img {
-          width: 100%;
-          margin: 0;
-        }
-        p {
-          left: 2rem;
-          bottom: 1rem;
+          width: 192px;
+          height: 148px;
         }
       }
     }
