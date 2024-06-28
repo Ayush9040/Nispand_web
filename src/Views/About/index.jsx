@@ -61,7 +61,7 @@ const About = () => {
       </div>
 
       <div className="history">
-        <img src={History} alt="History-group" />
+        <img src={History} alt="History-group" style={{width:"700px"}} />
         <div className="history-desc">
           <h4>
             Gain wisdom from a century-old institute leading the way in yoga.
@@ -139,14 +139,14 @@ const About = () => {
         {selectedMember !== null ? (
           <div className="founder-img">
             <img className="img" src={imgData[selectedMember].image} alt={imgData[selectedMember].name} />
-            <p>{imgData[selectedMember].name}</p>
-            <div className="black-blur"></div>
+            {/* <p style={{color:"#2563eb"}}>{imgData[selectedMember].name}</p> */}
+            {/* <div className="black-blur"></div> */}
           </div>
         ) : (
           <div className="founder-img">
             <img className="img" src={Founder} alt="founder-yogendra" />
             <p>Shri Yogendra Ji</p>
-            <div className="black-blur"></div>
+            {/* <div className="black-blur"></div> */}
           </div>
         )}
       </div>
