@@ -1,15 +1,15 @@
-import "./styles.scss";
+import React, { useState, useEffect } from "react";
 import ChevronRight from "../../assets/Icons/chevronRight.svg";
 import ChevronLeft from "../../assets/Icons/chevronLeft.svg";
 import ChevronRightMob from "../../assets/Icons/chevronRightMob.svg";
 import ChevronLeftMob from "../../assets/Icons/chevronLeftMob.svg";
-import React, { useState } from "react";
-import mal from "../../assets/Images/mal.jpeg"
-import chiru from "../../assets/Images/chiru.jpg"
-import kavita from '../../assets/Images/kavita.jpg'
-import kelly from '../../assets/Images/Kelly.jpg'
-import rohit from '../../assets/Images/Rohit.jpg'
-import alesia from '../../assets/Images/Alesia.jpg'
+import mal from "../../assets/Images/mal.jpeg";
+import chiru from "../../assets/Images/chiru.jpg";
+import kavita from "../../assets/Images/kavita.jpg";
+import kelly from "../../assets/Images/Kelly.jpg";
+import rohit from "../../assets/Images/Rohit.jpg";
+import alesia from "../../assets/Images/Alesia.jpg";
+import "./styles.scss";
 
 const QuoteSection = () => {
   const [currentTestimonialIndex, setCurrentTestimonialIndex] = useState(0);
@@ -17,41 +17,53 @@ const QuoteSection = () => {
   const testimonials = [
     {
       content:
-        "I recently discovered the Nispand app, and it has become an essential part of my daily routine. I’ve been diligently following the 10-minute guided meditations, and they have profoundly transformed my mindset and breathing. Each session leaves me feeling calm and stress-free. In just 10 minutes, my worries disappear, and I find a sense of tranquillity.",
-      author: "Malgorzata Laczna",
-      img:mal
-    },
-    {
-      content: "The Nispand app has become my go-to wellness companion. It offers everything from guided meditations to asana and pranayama sessions, diet consultations, a mood checker, and journaling. This app has truly transformed my life for the better. I am now more organized, productive, calm, and patient, positively impacting both my personal and professional life. ",
-      author: "Chiranshi Baxi",
-      img:chiru
+        "Nispand has transformed my fitness journey. The asana and pranayama session, goal tracking and diet consultations have improved my physical & mental health and sleep patterns. With structured routines and health tracking, I feel more energized and healthier daily.",
+      author: "Rohit Patil",
+      img: rohit,
     },
     {
       content:
-        "Nispand has been a game-changer. The guided meditations and pranayama sessions have reduced my stress and boosted productivity. Reminders and mood check-ins keep me on track with my wellness goals, creating a healthier work environment.",
-      author: "Kavita Rayirath",
-      img:kavita
+        "The Nispand app has become my go-to wellness companion. It offers everything from guided meditations to asana and pranayama sessions, diet consultations, a mood checker, and journaling. This app has truly transformed my life for the better. I am now more organized, productive, calm, and patient, positively impacting both my personal and professional life. ",
+      author: "Chiranshi Baxi",
+      img: chiru,
     },
     {
       content:
         "Balancing work and personal life is challenging. Nispand’s wellness workshops and journaling provide practical tools for well-being, boosting my focus, happiness, and balance.",
       author: "Kelly Mason",
-      img:kelly
+      img: kelly,
     },
     {
       content:
-        "Nispand has transformed my fitness journey. The asana and pranayama session, goal tracking and diet consultations have improved my physical & mental health and sleep patterns. With structured routines and health tracking, I feel more energized and healthier daily.",
-      author: "Rohit Patil",
-      img:rohit
+        "Nispand has been a game-changer. The guided meditations and pranayama sessions have reduced my stress and boosted productivity. Reminders and mood check-ins keep me on track with my wellness goals, creating a healthier work environment.",
+      author: "Kavita Rayirath",
+      img: kavita,
+    },
+    {
+      content:
+        "I recently discovered the Nispand app, and it has become an essential part of my daily routine. I’ve been diligently following the 10-minute guided meditations, and they have profoundly transformed my mindset and breathing. Each session leaves me feeling calm and stress-free. In just 10 minutes, my worries disappear, and I find a sense of tranquillity.",
+      author: "Malgorzata Laczna",
+      img: mal,
     },
     {
       content:
         "This wellness app has made me calmer and more balanced. The guided meditations and mood check-ins have reduced my stress, improving my patience and relationships. Nispand is essential for a harmonious personal life.",
       author: "Alesia Rubanova ",
-      img:alesia
+      img: alesia,
     },
-   
   ];
+
+  useEffect(() => {
+    // Auto scroll to the next testimonial every 5 seconds
+    const interval = setInterval(() => {
+      setCurrentTestimonialIndex((prevIndex) =>
+        prevIndex === testimonials.length - 1 ? 0 : prevIndex + 1
+      );
+    }, 4000); // Adjust the interval (in milliseconds) as needed
+
+    // Clear the interval on component unmount to prevent memory leaks
+    return () => clearInterval(interval);
+  }, []); // Empty dependency array ensures this effect runs only once on mount
 
   const handleChevronLeftClick = () => {
     setCurrentTestimonialIndex((prevIndex) =>
@@ -73,32 +85,29 @@ const QuoteSection = () => {
         className="chevron-left"
         onClick={handleChevronLeftClick}
       />
-     <div className="content-container">
-      <div className="text-content">
-        <div className="para">{testimonials[currentTestimonialIndex].content}</div>
+      <div className="content-container">
+        <div className="text-content">
+          <div className="para">
+            {testimonials[currentTestimonialIndex].content}
+          </div>
+        </div>
+        <div className="author-container">
+          <img
+            src={testimonials[currentTestimonialIndex].img}
+            alt={`${testimonials[currentTestimonialIndex].author}'s picture`}
+            className="testimonial-img"
+          />
+          <div className="author">{testimonials[currentTestimonialIndex].author}</div>
+        </div>
       </div>
-      <div className="author-container">
-        <img
-          src={testimonials[currentTestimonialIndex].img}
-          alt={`${testimonials[currentTestimonialIndex].author}'s picture`}
-          className="testimonial-img"
-        />
-        <div className="author">{testimonials[currentTestimonialIndex].author}</div>
-      </div>
-    </div>
       <img
         src={ChevronRight}
         alt="Chevron Right"
         className="chevron-right"
         onClick={handleChevronRightClick}
       />
-      {/* <img
-        src={ChevronRight}
-        alt="Chevron Right Mob"
-        className="chevron-right"
-        onClick={handleChevronRightClick}
-      /> */}
     </div>
   );
 };
+
 export default QuoteSection;

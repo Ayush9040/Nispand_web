@@ -121,7 +121,7 @@ const About = () => {
         ) : (
           <div className="founder-info">
             <p className="about-name">Shri Yogendra Ji</p>
-            <p className="about-desig">Founder and our inspiration</p>
+            <p className="about-desig">Our inspiration</p>
             <p className="about-article">
               In 1918, Shri Yogendra ji, the Father of Modern Yoga Renaissance,
               founded The Yoga Institute in Mumbai to bring powerful Yogic
