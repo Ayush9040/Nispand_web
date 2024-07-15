@@ -25,7 +25,7 @@ const imgData = [
   {
     image: Yogendra,
     name: "Shri Yogendra Ji",
-    designation: "Founder, The Yoga Institute",
+    designation: "Our Inspiration",
     description: "In 1918, Shri Yogendra ji, the Father of Modern Yoga Renaissance, founded The Yoga Institute in Mumbai to bring powerful Yogic techniques to householders. His teachings that help establish a connection with one’s true nature, and his well-researched techniques have inspired inception of the Nispand App.",
     profileLink: "https://theyogainstitute.org/our-legacy/shree-yogendra-ji"
   }
@@ -61,7 +61,7 @@ const About = () => {
       </div>
 
       <div className="history">
-        <img src={History} alt="History-group" style={{width:"700px"}} />
+        <img src={History} alt="History-group" className="history-img" />
         <div className="history-desc">
           <h4>
             Gain wisdom from a century-old institute leading the way in yoga.

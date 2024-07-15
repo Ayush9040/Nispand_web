@@ -42,8 +42,12 @@
     padding: 4rem 11rem;
     justify-content: space-between;
     gap: 20px;
-    .history-desc {
+    .history-img{
       width: 50%;
+      object-fit: cover;
+    }
+    .history-desc {
+      width: 45%;
       h4 {
         color: #5a80d8;
         font-family: "Inter", sans-serif;
@@ -254,6 +258,10 @@
 @media (max-width: 1808px) {
   .about {
     .history {
+      .history-img{
+        width: "45rem";
+        object-fit: cover;
+      }
       .history-desc {
         p {
           font-size: 2.9vw;
@@ -391,6 +399,10 @@
     .history {
       flex-direction: column-reverse;
       padding: 4rem 2rem;
+      .history-img{
+        width: 80%;
+        object-fit: cover;
+      }
       .history-desc {
         width: 100%;
         h4 {
@@ -467,7 +479,7 @@
       }
     }
     .history {
-      padding: 2rem 1rem;
+      padding: 2rem 0rem;
       .history-desc {
         width: 100%;
         h4 {
