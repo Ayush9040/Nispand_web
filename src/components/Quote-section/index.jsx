@@ -3,12 +3,12 @@ import ChevronRight from "../../assets/Icons/chevronRight.svg";
 import ChevronLeft from "../../assets/Icons/chevronLeft.svg";
 import ChevronRightMob from "../../assets/Icons/chevronRightMob.svg";
 import ChevronLeftMob from "../../assets/Icons/chevronLeftMob.svg";
-import mal from "../../assets/Images/mal.jpeg";
+import noa from "../../assets/Images/Noa.jpeg";
 import chiru from "../../assets/Images/chiru.jpg";
 import kavita from "../../assets/Images/kavita.jpg";
 import kelly from "../../assets/Images/Kelly.jpg";
 import rohit from "../../assets/Images/Rohit.jpg";
-import alesia from "../../assets/Images/Alesia.jpg";
+import newnew from "../../assets/Images/newnew.jpeg";
 import "./styles.scss";
 
 const QuoteSection = () => {
@@ -41,15 +41,15 @@ const QuoteSection = () => {
     },
     {
       content:
-        "I recently discovered the Nispand app, and it has become an essential part of my daily routine. I’ve been diligently following the 10-minute guided meditations, and they have profoundly transformed my mindset and breathing. Each session leaves me feeling calm and stress-free. In just 10 minutes, my worries disappear, and I find a sense of tranquillity.",
-      author: "Malgorzata Laczna",
-      img: mal,
+        "This wellness app has made me calmer and more balanced. The guided meditations and mood check-ins have reduced my stress, improving my patience and relationships. Nispand is essential for a harmonious personal life.",
+      author: "Noa Deisadze",
+      img: noa,
     },
     {
       content:
-        "This wellness app has made me calmer and more balanced. The guided meditations and mood check-ins have reduced my stress, improving my patience and relationships. Nispand is essential for a harmonious personal life.",
-      author: "Alesia Rubanova ",
-      img: alesia,
+        "I recently discovered the Nispand app, and it has become an essential part of my daily routine. I’ve been diligently following the 10-minute guided meditations, and they have profoundly transformed my mindset and breathing. Each session leaves me feeling calm and stress-free. In just 10 minutes, my worries disappear, and I find a sense of tranquillity.",
+      author: "Salma Sandoval Gratta",
+      img: newnew,
     },
   ];
 
