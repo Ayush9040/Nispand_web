@@ -11,21 +11,21 @@ const imgData = [
   {
     image: Hansaji,
     name: "Pujya Maa Dr. Hansaji",
-    designation: "Co-founder, Mentor",
+    designation: "Co-Founder, Mentor",
     description: "Dr. Hansaji Yogendra is a globally acclaimed Spiritual Yoga Guru and the Director of The Yoga Institute. She has mentored millions and conducted over 50,000 impactful sessions on yoga, wellness, and mental health. Dr. Hansa Ji has distilled her 50 years of experience in training minds into curating the Science of Nispand.",
     profileLink: "https://theyogainstitute.org/our-legacy/dr-hansaji-yogendra"
   },
   {
     image: Hrishi,
     name: "Hrishi Yogendra",
-    designation: "Founder, Director",
+    designation: "Director",
     description: "Hrishi J Yogendra stands at the forefront of guiding The Yoga Institute in its noble mission, continuing its impressive 105-year legacy. As a modern spiritualist, visionary thought leader, and dedicated mentor, he has founded the Nispand App, with the aim of making health and wellness accessible to everyone.",
     profileLink: "https://theyogainstitute.org/our-legacy/hrishi-ji"
   },
   {
     image: Yogendra,
     name: "Shri Yogendra Ji",
-    designation: "Our Inspiration",
+    designation: "Founder",
     description: "In 1918, Shri Yogendra ji, the Father of Modern Yoga Renaissance, founded The Yoga Institute in Mumbai to bring powerful Yogic techniques to householders. His teachings that help establish a connection with one’s true nature, and his well-researched techniques have inspired inception of the Nispand App.",
     profileLink: "https://theyogainstitute.org/our-legacy/shree-yogendra-ji"
   }
@@ -66,23 +66,23 @@ const About = () => {
           <h4>
             Gain wisdom from a century-old institute leading the way in yoga.
           </h4>
-          <p>105 Years of making a profound impact on people's lives.</p>
+          <p>100 year old rich history on yoga education.</p>
           <div className="achievements">
             <div className="achievement-item">
-              <h1>10 Million+</h1>
-              <p>Lives Transformed</p>
+              <h1>400+</h1>
+              <p>Courses completed</p>
             </div>
             <div className="achievement-item">
-              <h1>2 Lakh+</h1>
-              <p> Teachers Trained</p>
+              <h1>600%</h1>
+              <p>Graduation rate</p>
             </div>
             <div className="achievement-item">
-              <h1>50+ </h1>
-              <p>Transformative Courses</p>
+              <h1>10k+</h1>
+              <p>Students</p>
             </div>
             <div className="achievement-item">
-              <h1>5M+</h1>
-              <p>Social Media Followers</p>
+              <h1>200+</h1>
+              <p>5-star reviews</p>
             </div>
           </div>
         </div>
@@ -90,9 +90,9 @@ const About = () => {
 
       <div className="team">
         <div className="team-headers">
-          <h1 className="team-head">Know Our Visionaries.</h1>
+          <h1 className="team-head">Meet our team</h1>
           <p className="team-desc">
-            Know the great minds dedicated to transforming lives and fostering holistic well-being for all.
+          Get acquainted with our exceptional team of experts, dedicated to guiding you on your journey towards holistic well-being.
           </p>
         </div>
 
@@ -121,7 +121,7 @@ const About = () => {
         ) : (
           <div className="founder-info">
             <p className="about-name">Shri Yogendra Ji</p>
-            <p className="about-desig">Our inspiration</p>
+            <p className="about-desig">founder and our inspiration</p>
             <p className="about-article">
               In 1918, Shri Yogendra ji, the Father of Modern Yoga Renaissance,
               founded The Yoga Institute in Mumbai to bring powerful Yogic
@@ -139,14 +139,14 @@ const About = () => {
         {selectedMember !== null ? (
           <div className="founder-img">
             <img className="img" src={imgData[selectedMember].image} alt={imgData[selectedMember].name} />
-            {/* <p style={{color:"#2563eb"}}>{imgData[selectedMember].name}</p> */}
-            {/* <div className="black-blur"></div> */}
+            <p>{imgData[selectedMember].name}</p>
+            <div className="black-blur"></div>
           </div>
         ) : (
           <div className="founder-img">
             <img className="img" src={Founder} alt="founder-yogendra" />
             <p>Shri Yogendra Ji</p>
-            {/* <div className="black-blur"></div> */}
+            <div className="black-blur"></div>
           </div>
         )}
       </div>
