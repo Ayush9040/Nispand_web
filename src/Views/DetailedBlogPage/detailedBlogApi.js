@@ -8,3 +8,6 @@ export const getAllBlogs = ()=> {
 export const getBlogById = (itemId) => {
     return axios.get(`${authBaseDomain}${stage}/blogs/getById/${itemId}`)
 }
+export const getBlogBySlug = (itemId) => {
+    return axios.get(`${authBaseDomain}${stage}/blogs/${itemId}`)
+}

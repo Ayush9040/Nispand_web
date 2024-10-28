@@ -65,7 +65,7 @@ const Blog = () => {
         <hr />
         <div className="featured-posts">
           {blogs.slice(0, 2).map((item) => (
-            <Link to={`/blog/${item._id}`} state={{ itemId: item._id }} style={{ textDecoration: 'none' }}>
+            <Link to={`/blog/${item.slug}`} state={{ itemId: item.slug }} style={{ textDecoration: 'none' }}>
               <div key={item._id}>
                 <img
                   src={item.coverImage}
@@ -87,7 +87,7 @@ const Blog = () => {
           <hr />
           <div className="daily-blogs">
             {blogs.slice(0, visibleItems).map((item) => (
-              <Link to={`/blog/${item._id}`} state={{ itemId: item._id }} style={{ textDecoration: 'none' }}>
+              <Link to={`/blog/${item.slug}`} state={{ itemId: item.slug }} style={{ textDecoration: 'none' }}>
                 <div className="blogs-sec" key={item._id}>
                   <img
                     src={item.coverImage}
@@ -115,7 +115,7 @@ const Blog = () => {
               // .reverse()
               .slice(0, visibleItems)
               .map((item) => (
-                <Link to={`/blog/${item._id}`} state={{ itemId: item._id }} style={{ textDecoration: 'none' }}>
+                <Link to={`/blog/${item.slug}`} state={{ itemId: item.slug }} style={{ textDecoration: 'none' }}>
                   <div className="blogs-sec" key={item._id}>
                     <div className="content1">
                       <div className="feature-head">{item.title}</div>
