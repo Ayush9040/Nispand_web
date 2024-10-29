@@ -8,7 +8,7 @@ import FAQSection from "../../components/FAQ-section";
 import "./styles.scss";
 import { useLocation } from "react-router-dom";
 import { scroller } from "react-scroll";
-
+import { Helmet } from 'react-helmet';
 function Home() {
 
   const location = useLocation();
@@ -23,7 +23,11 @@ function Home() {
   }, [location.hash]);
 
   return (
-    <div style={{overflow: 'hidden'}}>
+    <div style={{ overflow: 'hidden' }}>
+      <Helmet>
+        <title>Nispand: Wellness Superapp</title>
+        <meta name="description" content="A wellness super-app with 1000+ mediation clips and Asana practice videos. It is scientifically curated to help you take charge of your overall health." />
+      </Helmet>
       <HeroSection />
       <FeaturesSection />
       <DestressSection />

@@ -6,7 +6,7 @@ import Hrishi from "../../assets/Images/AboutImages/Hrishi.png";
 import Yogendra from "../../assets/Images/AboutImages/Yogendra.png";
 import Founder from "../../assets/Images/AboutImages/Founder.png";
 import ArrowIcon from "../../assets/Icons/ArrowIcon.svg";
-
+import { Helmet } from 'react-helmet';
 const imgData = [
   {
     image: Hansaji,
@@ -46,6 +46,10 @@ const About = () => {
 
   return (
     <div className="about">
+      <Helmet>
+        <title>Our Visionaries - Nispand: Wellness Superapp</title>
+        <meta name="description" content="Produced from the expertise of 105-year old legacy & tradition of The Yoga Institute, Mumbai, using the cutting-edge research in spirituality & neuro-science." />
+      </Helmet>
       <div className="legacy">
         <div className="legacy-head">About Us</div>
         <h1>Our Legacy</h1>
@@ -92,7 +96,7 @@ const About = () => {
         <div className="team-headers">
           <h1 className="team-head">Meet our team</h1>
           <p className="team-desc">
-          Get acquainted with our exceptional team of experts, dedicated to guiding you on your journey towards holistic well-being.
+            Get acquainted with our exceptional team of experts, dedicated to guiding you on your journey towards holistic well-being.
           </p>
         </div>
 

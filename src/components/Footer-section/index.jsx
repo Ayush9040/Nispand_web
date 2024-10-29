@@ -87,7 +87,7 @@ const FooterSection = () => {
             <div className="sub-head" onClick={() => handleNavigation(3)}>
               Privacy Policy
             </div>
-            <div className="sub-head">Terms of Use</div>
+            {/* <div className="sub-head">Terms of Use</div> */}
           </div>
           <div className="buttons">
             <img src={AppStore} alt="App Store Logo" onClick={()=>window.open("https://apps.apple.com/in/app/nispand-meditation-and-sleep/id1609608907")}/>
@@ -98,11 +98,11 @@ const FooterSection = () => {
       <div className="link-sec">
         <div className="text">© {currentYear} Nispand All rights reserved.</div>
         <div className="social-icons">
-          <img src={TwitterIcon} alt="Twitter Icon" onClick={()=>window.open("https://twitter.com/NispandApp", "_blank")} />
-          <img src={LinkedInIcon} alt="LinkedIn Icon" onClick={()=>window.open("https://www.linkedin.com/company/nispand/about/", "_blank")}/>
-          <img src={FacebookIcon} alt="Facebook Icon" onClick={()=>window.open("https://www.facebook.com/Nispand.TheYogaInstitute", "_blank")}/>
+          <img src={TwitterIcon} alt="Twitter Icon" onClick={()=>window.open("https://x.com/NispandApp", "_blank")} />
+          <img src={LinkedInIcon} alt="LinkedIn Icon" onClick={()=>window.open("https://www.linkedin.com/company/nispand/", "_blank")}/>
+          <img src={FacebookIcon} alt="Facebook Icon" onClick={()=>window.open("https://www.facebook.com/NispandWellnessSuperApp", "_blank")}/>
           <img src={youtubeIcon} alt="yt Icon" onClick={()=>window.open("https://www.youtube.com/@NispandWellnessSuperApp", "_blank")}/>
-          <img src={instaIcon} alt="Hands Icon" onClick={()=>window.open("https://www.instagram.com/nispand.app?igsh=MTdvb2V4YTFqNHFvMA==", "_blank")}/>
+          <img src={instaIcon} alt="Hands Icon" onClick={()=>window.open("https://www.instagram.com/nispand-wellnes-superapp", "_blank")}/>
           {/* <img src={DribbleIcon} alt="Dribble Icon" /> */}
         </div>
       </div>

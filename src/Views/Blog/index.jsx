@@ -2,7 +2,7 @@ import "./styles.scss";
 import { useState, useEffect } from "react";
 import { Link, useNavigate } from 'react-router-dom';
 import { getAllBlogs } from "./blogApi";
-
+import { Helmet } from 'react-helmet';
 const Blog = () => {
   const [visibleItems, setVisibleItems] = useState(4);
   const [blogs, setBlogs] = useState([])
@@ -56,6 +56,10 @@ const Blog = () => {
 
   return (
     <div className="blog-wrapper">
+      <Helmet>
+        <title>Nispand Blogs - Get deeper Insights</title>
+        <meta name="description" content="Get daily inspiration, wisdom, and deeper insights into health and wellbeing." />
+      </Helmet>
       <div className="head-container">
         <div className="main-head">BLOG</div>
         <div className="sub-head">Yoga insights, inspiration and wisdom</div>

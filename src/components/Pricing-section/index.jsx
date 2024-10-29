@@ -3,18 +3,22 @@ import CardIcon from "../../assets/Icons/CardIcon.svg";
 import CheckIcon from "../../assets/Icons/CheckIcon.svg";
 import { useNavigate } from "react-router-dom";
 import { useRef } from "react";
-
+// import { Helmet } from 'react-helmet';
 const PricingSection = () => {
   const navigate = useNavigate();
   const pricingSectionRef = useRef(null);
 
   return (
     <div className="pricing-sec" id="pricing" ref={pricingSectionRef}>
+      {/* <Helmet>
+        <title>Start with 30 days free trial - Nispand: Wellness Superapp </title>
+        <meta name="description" content="No Prior payment required. Free trial for 30 days Nispand Wellness Superapp. " />
+      </Helmet> */}
       <div className="heading-sec">
         <div className="head">Pricing Plans</div>
         <div className="sub-head">Invest In Your Well-Being</div>
         <div className="para">
-          Pricing That Fits Your Practice. Start with 7-Day Free Trial
+          Pricing That Fits Your Practice. Start with 30-Days Free Trial
         </div>
       </div>
       <div className="card-container">

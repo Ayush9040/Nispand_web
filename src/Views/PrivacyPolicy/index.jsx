@@ -1,7 +1,7 @@
 import "./styles.scss";
 // import "bootstrap/dist/css/bootstrap.min.css";
 import React, { useState } from "react";
-
+import { Helmet } from 'react-helmet';
 const PrivacyPolicy = () => {
   const [selectedItem, setSelectedItem] = useState(null);
   const handleItemClick = (item) => {
@@ -23,6 +23,10 @@ const PrivacyPolicy = () => {
   };
   return (
     <div className="policy-section">
+      <Helmet>
+        <title>Privacy Policy - Nispand Wellness Superapp</title>
+        <meta name="description" content="Privacy Policy - Nispand Wellness Superapp" />
+      </Helmet>
       <div className="left-sec">
         <div className="head">Privacy Policy</div>
         {[

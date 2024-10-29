@@ -320,7 +320,7 @@ const Navbar = () => {
                             Privacy Policy
                           </ScrollLink>
                         </p>
-                        <p>
+                        {/* <p>
                           <ScrollLink
                             to="contact"
                             smooth={true}
@@ -329,7 +329,7 @@ const Navbar = () => {
                           >
                             Terms of Use
                           </ScrollLink>
-                        </p>
+                        </p> */}
                       </div>
                     </div>
                   </div>
@@ -354,9 +354,9 @@ const Navbar = () => {
                         <div className="call-us2">We are social</div>
                       </div>
                       <div className="d-flex pt-16">
-                        <img src={TwitterIcon} alt="Twitter Icon" onClick={() => window.open("https://twitter.com/NispandApp", "_blank")} />
-                        <img src={LinkedInIcon} alt="LinkedIn Icon" onClick={() => window.open("https://www.linkedin.com/company/nispand/about/", "_blank")} />
-                        <img src={FacebookIcon} alt="Facebook Icon" onClick={() => window.open("https://www.facebook.com/Nispand.TheYogaInstitute", "_blank")} />
+                        <img src={TwitterIcon} alt="Twitter Icon" onClick={() => window.open("https://x.com/NispandApp", "_blank")} />
+                        <img src={LinkedInIcon} alt="LinkedIn Icon" onClick={() => window.open("https://www.linkedin.com/company/nispand/", "_blank")} />
+                        <img src={FacebookIcon} alt="Facebook Icon" onClick={() => window.open("https://www.facebook.com/NispandWellnessSuperApp", "_blank")} />
                         <img src={GithubIcon} alt="Github Icon" />
                         <img src={HandsIcon} alt="Hands Icon" />
                         <img src={DribbleIcon} alt="Dribble Icon" />

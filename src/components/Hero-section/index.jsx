@@ -1,5 +1,5 @@
 import "./styles.scss";
-import iphoneScreen from "../../assets/Icons/homeSS.png";
+import iphoneScreen from "../../assets/Icons/homeSS.webp";
 import "react-phone-input-2/lib/style.css";
 import PhoneInput from "react-phone-input-2";
 import mobHeroScreen from "../../assets/Icons/mob-heroScreen.svg";

@@ -1,6 +1,6 @@
 import "./styles.scss";
 import React, { useState } from "react";
-
+import { Helmet } from 'react-helmet';
 const TermsOfService = () => {
   const [selectedItem, setSelectedItem] = useState(null);
 
@@ -23,6 +23,10 @@ const TermsOfService = () => {
   };
   return (
     <div className="policy-section">
+      <Helmet>
+        <title>Terms and Condition - Nispand Wellness Superapp</title>
+        <meta name="description" content="Terms and Condition - Nispand Wellness Superapp" />
+      </Helmet>
       <div className="left-sec">
         <div className="head">Terms of Service</div>
         {[

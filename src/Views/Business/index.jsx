@@ -13,7 +13,7 @@ import Journey from '../../components/BusinessComp/Journey';
 import AskQues from '../../components/BusinessComp/AskQues';
 import Pricing from '../../components/BusinessComp/Pricing'
 import {useNavigate} from 'react-router-dom'
-
+import { Helmet } from 'react-helmet';
 const BusinessPage = () => {
   const navigate = useNavigate()
   const btnAction = () => {
@@ -21,6 +21,10 @@ const BusinessPage = () => {
   };
   return (
     <>
+    <Helmet>
+        <title>Business packages - Nispand: Wellness Superapp </title>
+        <meta name="description" content="Our tailored programs empower organizations to enhance employee wellness, foster a positive work environment, and cultivate a healthy work-life balance." />
+      </Helmet>
       <div className="business_page">
         <section className="business_welcome">
           <div className="busi_heading">Welcome to Nispand Business</div>

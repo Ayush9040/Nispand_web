@@ -164,6 +164,18 @@
         width: 25.347vw;
         height: 31.667vw;
       }
+      .img-container-bdy {
+        width: 46.667vw;
+        height: 35.556vw;
+        display: flex;
+        justify-content: flex-end;
+        img {
+          width: 25.347vw;
+          height: 31.667vw;
+          margin-top: 3.889vw;
+          margin-right: 7.361vw;
+        }
+      }
     }
   }
 }
@@ -228,8 +240,9 @@
         .img-container {
           width: 100%;
           height: 100%;
+          text-align: center;
           img {
-            width: 100%;
+            width: auto;//100%;
             height: 56.533vw;
             margin-left: 0;
           }
@@ -270,6 +283,17 @@
             width: 100%;
             height: 56.533vw;
             margin-left: 0;
+          }
+        }
+        .img-container-bdy {
+          width: 100%;
+          height: 100%;
+          justify-content: center;
+          img {
+            width: 60%;
+            height: 56.533vw;
+            margin-left: 10%;
+           
           }
         }
       }

@@ -1,8 +1,8 @@
 import "./styles.scss";
 import FeatureIcon from "../../assets/Icons/FeatureIcon.svg";
-import HolisticScreen from "../../assets/Icons/holisticScreen.svg";
+import HolisticScreen from "../../assets/Icons/holisticScreen.webp";
 import BodyIcon from "../../assets/Icons/BodyIcon.svg";
-import BodyScreen from "../../assets/Icons/iPhoneBodyScreen.svg";
+import BodyScreen from "../../assets/Icons/iPhoneBodyScreen.jpg";
 import CounsellingIcon from "../../assets/Icons/counsellingIcon.svg";
 import CounsellingScreen from "../../assets/Icons/iPhoneCounsellingScreen.svg";
 import DailyProgramIcon from "../../assets/Icons/dailyProgramIcon.svg";
@@ -81,7 +81,7 @@ const FeaturesSection = () => {
           </div>
         </div>
         <div className="right-sec">
-          <div className="img-container">
+          <div className="img-container-bdy">
             <img src={BodyScreen} alt="IPhone Body Screen" />
           </div>
         </div>
