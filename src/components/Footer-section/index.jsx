@@ -102,7 +102,7 @@ const FooterSection = () => {
           <img src={LinkedInIcon} alt="LinkedIn Icon" onClick={()=>window.open("https://www.linkedin.com/company/nispand/", "_blank")}/>
           <img src={FacebookIcon} alt="Facebook Icon" onClick={()=>window.open("https://www.facebook.com/NispandWellnessSuperApp", "_blank")}/>
           <img src={youtubeIcon} alt="yt Icon" onClick={()=>window.open("https://www.youtube.com/@NispandWellnessSuperApp", "_blank")}/>
-          <img src={instaIcon} alt="Hands Icon" onClick={()=>window.open("https://www.instagram.com/nispand-wellnes-superapp", "_blank")}/>
+          <img src={instaIcon} alt="Hands Icon" onClick={()=>window.open("https://www.instagram.com/nispand.app/", "_blank")}/>
           {/* <img src={DribbleIcon} alt="Dribble Icon" /> */}
         </div>
       </div>

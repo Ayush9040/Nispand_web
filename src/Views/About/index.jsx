@@ -54,13 +54,7 @@ const About = () => {
         <div className="legacy-head">About Us</div>
         <h1>Our Legacy</h1>
         <article className="legacy-content">
-          Nispand encompasses the futuristic vision of the 105 years old ‘The Yoga Institute’, headquartered in Mumbai, India. The vision is to help every person live a better life and sustain an ailment-free body by elucidating powerful, ancient Yogic techniques to achieve excellent physical, mental, and emotional harmony.
-          <br />
-          <br />
-          The institute’s activities address all aspects of human wellbeing. As a recognition of its contribution to society, it received the Indian Prime Minister’s Award in the year 2018-19. Its internationally popular online and on-campus teacher training programs equip participants with the experience of depth and dimensions of Yoga.
-          <br />
-          <br />
-          Nispand is the future and new vision of this rich legacy. Nispand signifies balance. “Ni” means to stop and “Spand” means vibrations (thoughts). Our minds continuously generate thoughts which prevent us from attaining that balance. The App helps you maintain a positive and equanimous state of mind, wherever you are.
+        "Nispand reflects the progressive vision of the 105-year-old 'The Yoga Institute,' based in Mumbai, India. Drawing from the ancient science of Yoga, The Yoga Institute aims to promote a healthy, ailment-free, wellness-based lifestyle that harmonises the body, mind, and emotions. The Yoga Institute’s initiatives and programmes address a wide spectrum of human and societal health, including physical fitness, mental clarity, emotional resilience, stress management, lifestyle disorders, and spiritual well-being. Additionally, its outreach programs focus on family wellness, community building, and ethical living, ensuring a holistic approach to improving overall well-being. As a result of its impactful work, the Institute was honoured with the Prime Minister’s Award in 2018-19."
         </article>
       </div>
 

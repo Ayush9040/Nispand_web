@@ -15,30 +15,30 @@ const QuoteSection = () => {
   const [currentTestimonialIndex, setCurrentTestimonialIndex] = useState(0);
 
   const testimonials = [
-    // {
-    //   content:
-    //     "Nispand has transformed my fitness journey. The asana and pranayama session, goal tracking and diet consultations have improved my physical & mental health and sleep patterns. With structured routines and health tracking, I feel more energized and healthier daily.",
-    //   author: "Rohit Patil",
-    //   img: rohit,
-    // },
-    // {
-    //   content:
-    //     "The Nispand app has become my go-to wellness companion. It offers everything from guided meditations to asana and pranayama sessions, diet consultations, a mood checker, and journaling. This app has truly transformed my life for the better. I am now more organized, productive, calm, and patient, positively impacting both my personal and professional life. ",
-    //   author: "Chiranshi Baxi",
-    //   img: chiru,
-    // },
-    // {
-    //   content:
-    //     "Balancing work and personal life is challenging. Nispand’s wellness workshops and journaling provide practical tools for well-being, boosting my focus, happiness, and balance.",
-    //   author: "Kelly Mason",
-    //   img: kelly,
-    // },
-    // {
-    //   content:
-    //     "Nispand has been a game-changer. The guided meditations and pranayama sessions have reduced my stress and boosted productivity. Reminders and mood check-ins keep me on track with my wellness goals, creating a healthier work environment.",
-    //   author: "Kavita Rayirath",
-    //   img: kavita,
-    // },
+    {
+      content:
+        "Nispand has transformed my fitness journey. The asana and pranayama session, goal tracking and diet consultations have improved my physical & mental health and sleep patterns. With structured routines and health tracking, I feel more energized and healthier daily.",
+      author: "Rohit Patil",
+      img: rohit,
+    },
+    {
+      content:
+        "The Nispand app has become my go-to wellness companion. It offers everything from guided meditations to asana and pranayama sessions, diet consultations, a mood checker, and journaling. This app has truly transformed my life for the better. I am now more organized, productive, calm, and patient, positively impacting both my personal and professional life. ",
+      author: "Chiranshi Baxi",
+      img: chiru,
+    },
+    {
+      content:
+        "Balancing work and personal life is challenging. Nispand’s wellness workshops and journaling provide practical tools for well-being, boosting my focus, happiness, and balance.",
+      author: "Kelly Mason",
+      img: kelly,
+    },
+    {
+      content:
+        "Nispand has been a game-changer. The guided meditations and pranayama sessions have reduced my stress and boosted productivity. Reminders and mood check-ins keep me on track with my wellness goals, creating a healthier work environment.",
+      author: "Kavita Rayirath",
+      img: kavita,
+    },
     {
       content:
         "After struggling with anxiety and sleepless nights, I found Nispand. The guided meditations and solfeggio frequencies brought me peace almost instantly. The asana sessions are now part of my daily routine, and the music and stories help me wind down after a long day. Nispand has transformed my wellness journey, offering a holistic approach to mental and physical well-being. Highly recommended for anyone seeking an all-in-one wellness solution.",
