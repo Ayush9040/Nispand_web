@@ -16,11 +16,21 @@ const DetailedBlogPage = () => {
   const [blogDataById, setBlogDataById] = useState([])
   const [blogs, setBlogs] = useState([])
   const [sanitizedContent, setSanitizedContent] = useState('');
+  const getpath = (path) => {//on new tab
+    if (path) {
+      const newPath = path.replace('/blog/', '');
+      return newPath
+    }
+    else {
+      return ''
+    }
+  }
 
   useEffect(() => {
+
     const getBlogDet = async () => {
       try {
-        const { data } = await getBlogBySlug(location.state.itemId);
+        const { data } = await getBlogBySlug(location.state?.itemId ? location.state?.itemId : getpath(location?.pathname));
         setBlogDataById(data.data);
         console.log(blogDataById);
 
@@ -28,12 +38,14 @@ const DetailedBlogPage = () => {
         console.log(err, "err");
       }
     };
+    // if (location?.state?.itemId) {
     getBlogDet();
-  }, [location.state.itemId]);
+    // }
+  }, [location.state?.itemId]);
   let text = ''
 
   const setMetaTags = useCallback((data = '', title) => {
-   
+
     let headers = {
       title: '',
       links: [],
@@ -71,7 +83,7 @@ const DetailedBlogPage = () => {
     text = headers?.title.trim()
     return <Helmet title={`${headers?.title.trim()}`} meta={headers?.metaData} />
 
-  }, [location.state.itemId])
+  }, [location.state?.itemId])
 
   const removeHtmlTags = (htmlString) => {
     const tempElement = document.createElement("div");
@@ -155,7 +167,7 @@ const DetailedBlogPage = () => {
     getBlogs()
 
   }, [])
-  const filteredBlogs = blogs.filter(item => item._id !== location.state.itemId);
+  const filteredBlogs = blogs.filter(item => item._id !== location.state?.itemId);
 
   return (
     <>
