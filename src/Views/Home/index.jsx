@@ -24,10 +24,10 @@ function Home() {
 
   return (
     <div style={{ overflow: 'hidden' }}>
-      <Helmet>
+      {/* <Helmet>
         <title>Nispand: Wellness Superapp</title>
         <meta name="description" content="A wellness super-app with 1000+ mediation clips and Asana practice videos. It is scientifically curated to help you take charge of your overall health." />
-      </Helmet>
+      </Helmet> */}
       <HeroSection />
       <FeaturesSection />
       <DestressSection />

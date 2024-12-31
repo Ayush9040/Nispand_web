@@ -21,10 +21,10 @@ const BusinessPage = () => {
   };
   return (
     <>
-    <Helmet>
+    {/* <Helmet>
         <title>Business packages - Nispand: Wellness Superapp </title>
         <meta name="description" content="Our tailored programs empower organizations to enhance employee wellness, foster a positive work environment, and cultivate a healthy work-life balance." />
-      </Helmet>
+      </Helmet> */}
       <div className="business_page">
         <section className="business_welcome">
           <div className="busi_heading">Welcome to Nispand Business</div>

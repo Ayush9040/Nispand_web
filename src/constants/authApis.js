@@ -1,4 +1,4 @@
-export const authBaseDomain = 'https://api-uat.nispand.com'
+export const authBaseDomain = 'https://back-end-preprod.nispand.com'
 
 export const stage = '/v2'
 

@@ -23,10 +23,10 @@ const TermsOfService = () => {
   };
   return (
     <div className="policy-section">
-      <Helmet>
+      {/* <Helmet>
         <title>Terms and Condition - Nispand Wellness Superapp</title>
         <meta name="description" content="Terms and Condition - Nispand Wellness Superapp" />
-      </Helmet>
+      </Helmet> */}
       <div className="left-sec">
         <div className="head">Terms of Service</div>
         {[

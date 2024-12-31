@@ -56,10 +56,10 @@ const Blog = () => {
 
   return (
     <div className="blog-wrapper">
-      <Helmet>
+      {/* <Helmet>
         <title>Nispand Blogs - Get deeper Insights</title>
         <meta name="description" content="Get daily inspiration, wisdom, and deeper insights into health and wellbeing." />
-      </Helmet>
+      </Helmet> */}
       <div className="head-container">
         <div className="main-head">BLOG</div>
         <div className="sub-head">Yoga insights, inspiration and wisdom</div>

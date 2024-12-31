@@ -46,10 +46,10 @@ const About = () => {
 
   return (
     <div className="about">
-      <Helmet>
+      {/* <Helmet>
         <title>Our Visionaries - Nispand: Wellness Superapp</title>
         <meta name="description" content="Produced from the expertise of 105-year old legacy & tradition of The Yoga Institute, Mumbai, using the cutting-edge research in spirituality & neuro-science." />
-      </Helmet>
+      </Helmet> */}
       <div className="legacy">
         <div className="legacy-head">About Us</div>
         <h1>Our Legacy</h1>

@@ -23,10 +23,10 @@ const PrivacyPolicy = () => {
   };
   return (
     <div className="policy-section">
-      <Helmet>
+      {/* <Helmet>
         <title>Privacy Policy - Nispand Wellness Superapp</title>
         <meta name="description" content="Privacy Policy - Nispand Wellness Superapp" />
-      </Helmet>
+      </Helmet> */}
       <div className="left-sec">
         <div className="head">Privacy Policy</div>
         {[

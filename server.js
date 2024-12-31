@@ -5,8 +5,8 @@ const path = require('path')
 const fs = require('fs')
 const axios = require('axios')
 // const metaDataObj = require('./src/Constants/metaData.json')
-const cmsBaseDomain = 'https://back-end-preprod.nispand.com/v2/blogs'
-//import { cmsBaseDomain } from './src/Constants/appSettings' 
+const basepath = 'https://back-end-preprod.nispand.com'
+// const basepath = 'https://api-uat.nispand.com'
 
 const PORT = 5500
 
@@ -30,45 +30,56 @@ const options = {
 
 const getMetaData = async (path) => {
     let pathName = path.slice(1)
-    // try {
-    //     const res = await axios.get(
-    //         `${cmsBaseDomain}/seometatags/?pagePath=${pathName}`
-    //     )
-    //     let data = res.data.data.meta
-    //     let headers = {
-    //         title: '',
-    //         links: [],
-    //         metaData: [],
-    //         script: '',
-    //     }
+    try {
+        const res = await axios.get(
+            `${basepath}/v1/seometatags/?pagePath=${pathName ? `/${pathName}` : '/'}`
+        )
+        let data = res.data.data.meta
 
-    //     data = data.replace(/\\n/g, '')
-    //     data = data.split('\n')
-    //     data.forEach((el) => {
-    //         if (el.includes('<meta') || el.includes('<link')) {
-    //             let obj = {}
-    //             let regExp = /(\S+)="[^"]*/g
-    //             let regexMatches = el.match(regExp)
+        const he = require('he'); // Import the he library
 
-    //             regexMatches.map((el) => {
-    //                 let partition = el.split('="')
-    //                 obj[partition[0]] = partition[1].replace(/"/g, '')
-    //             })
+        let headers = {
+            title: '',
+            links: [],
+            metaData: [],
+            script: '',
+        }
 
-    //             if (el.includes('<meta')) headers.metaData.push(obj)
-    //             if (el.includes('<link')) headers.links.push(obj)
-    //         } else if (el.includes('<title')) {
-    //             headers.title = el.replace('<title>', '').replace('</title>', '')
-    //         }
-    //         else if (el.includes('<script')) headers.script = el
-    //     })
-    //     return { ...headers, h1Tag: metaDataObj?.[path]?.h1Tag, h2Tags: metaDataObj?.[path?.h2Tags], pTag: res.data.data?.pTag, aTag: res.data.data?.relatedCourses }
-    // } catch (err) {
-    //     if (metaDataObj[path]) return metaDataObj[path]
+        // Decode HTML entities first
+        data = he.decode(data);
+
+        // Now, process the decoded HTML
+        data = data.replace(/\\n/g, '').split('\n');
+        data.forEach((el) => {
+            if (el.includes('<meta') || el.includes('<link')) {
+                let obj = {};
+                let regExp = /(\S+)="[^"]*/g;
+                let regexMatches = el.match(regExp);
+
+                regexMatches?.map((el) => {
+                    let partition = el.split('="');
+                    obj[partition[0]] = partition[1].replace(/"/g, '');
+                });
+
+                if (el.includes('<meta')) headers.metaData.push(obj);
+                if (el.includes('<link')) headers.links.push(obj);
+            } else if (el.includes('<title')) {
+                headers.title = el.replace('<title>', '').replace('</title>', '');
+            } else if (el.includes('<script')) {
+                headers.script = el;
+            }
+        });
+
+        return { ...headers, pTag: res.data.data?.pTag }
+
+        // h1Tag: metaDataObj?.[path]?.h1Tag, h2Tags: metaDataObj?.[path?.h2Tags],
+        // , aTag: res.data.data?.relatedCourses
+    } catch (err) {
+        // if (metaDataObj[path]) return metaDataObj[path]
         try {
             const blogPath = path.split('/').pop()//get only last path to fetch blogs detail
 
-            const res = await axios.get(`${cmsBaseDomain}/${blogPath}`)
+            const res = await axios.get(`${basepath}/v2/blogs/${blogPath}`)
             let data = res.data.data.meta
             let headers = {
                 title: '',
@@ -110,10 +121,10 @@ const getMetaData = async (path) => {
         } catch (err) {
             // console.log(err)
         }
-    // }
+    }
 }
 const getBogLinks = async () => {
-    const { data } = await axios.get(`${cmsBaseDomain}/misc/urlsarray`)
+    const { data } = await axios.get(`${basepath}misc/urlsarray`)
     return data.data
 }
 
