@@ -21,7 +21,7 @@ const Index = () => {
                 </div>
                 <div>
                     <div className="join_num">10K+</div>
-                    <div className="join_num_text">Total Employee Count</div>
+                    <div className="join_num_text">Total Employee Benefitted</div>
                 </div>
                 <div>
                     <div className="join_num">2500 hrs/day</div>
