@@ -3,6 +3,7 @@
   background-repeat: no-repeat;
   background-size: cover;
 }
+
 .lines::before {
   content: "";
   position: absolute;
@@ -13,15 +14,32 @@
   height: 56.319vw;
   background: radial-gradient(60% 60%, rgba(255, 255, 255, 0) 50%, white 80%);
 }
+
 .hero-section {
   display: flex;
   height: 50vw;
   margin-left: 7.778vw;
   position: relative;
   gap: 8.611vw;
+
   img {
     display: none;
   }
+
+  .buttons_store {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+
+    .store-img {
+      display: block;
+    }
+  }
+
+  .buttons_store_mobile {
+    display: none;
+  }
+
   .hero-sec-left {
     display: flex;
     justify-content: center;
@@ -29,6 +47,7 @@
     font-family: "Inter", sans-serif;
     width: 44.444vw;
     flex-direction: column;
+
     .hero-head {
       width: 9.931vw;
       height: 1.806vw;
@@ -47,6 +66,7 @@
       line-height: 1.25vw;
       word-wrap: break-word;
     }
+
     .hero-main-head {
       margin-top: 0.278vw;
       color: black;
@@ -56,6 +76,7 @@
       line-height: 5vw;
       word-wrap: break-word;
     }
+
     .hero-para {
       margin-top: 1.667vw;
       color: #8c8c8c;
@@ -65,14 +86,17 @@
       line-height: 2.083vw;
       word-wrap: break-word;
     }
+
     .input-field {
       gap: 0.833vw;
       display: flex;
       margin-top: 2.5vw;
+
       .phone-input {
         gap: 0.417vw;
         display: flex;
         flex-direction: column;
+
         .react-tel-input {
           .form-control {
             box-shadow: 0px 1px 2px rgba(16, 24, 40, 0.05);
@@ -82,6 +106,7 @@
             width: 22.222vw;
             padding-left: 4.792vw;
           }
+
           .flag-dropdown {
             border: 1px solid #d0d5dd;
             box-shadow: 0px 1px 2px rgba(16, 24, 40, 0.05);
@@ -90,17 +115,20 @@
             background-color: white;
             border-right: none;
           }
+
           .selected-flag {
             padding: 0.694vw 0.833vw 0.694vw 0.972vw;
             border-radius: 8px;
             width: 3.819vw;
-    justify-content: space-evenly;
-    display: flex;
+            justify-content: space-evenly;
+            display: flex;
           }
+
           .country-list {
             width: 22.222vw;
           }
         }
+
         p {
           margin: 0;
           color: #667085;
@@ -111,6 +139,7 @@
           word-wrap: break-word;
         }
       }
+
       button {
         border-radius: 8px;
         width: 8.819vw;
@@ -126,15 +155,18 @@
       }
     }
   }
+
   .hero-sec-right {
     display: flex;
     width: 39.167vw;
     align-items: center;
     justify-content: center;
+
     .shadow {
       width: 39vw;
       height: 32.431vw;
     }
+
     .screen {
       top: 3.16vw;
       width: 16.944vw;
@@ -152,6 +184,7 @@
 @media screen and (max-width: 600px) {
   .lines {
     background-image: none;
+
     .hero-section {
       flex-direction: column;
       padding-top: 36.267vw;
@@ -159,20 +192,38 @@
       margin-left: 0;
       height: auto;
       gap: 0;
+
       img {
         display: flex;
       }
+
+      .buttons_store {
+        display: none;
+      }
+      .buttons_store_mobile {
+        display: flex;
+        gap: 1rem;
+        margin-top: 1.5rem;
+        flex-direction: column;
+    
+        .store-img {
+          display: block;
+        }
+      }
+
       .hero-sec-left {
         gap: 4.267vw;
         align-items: center;
         width: 100%;
         padding: 0 4.267vw;
         text-align: center;
+
         .hero-main-head {
           margin-top: 0;
           font-size: 8.533vw;
           line-height: 11.733vw;
         }
+
         .hero-head {
           width: 37.067vw;
           height: 6.933vw;
@@ -181,37 +232,46 @@
           font-size: 3.2vw;
           line-height: 4.8vw;
         }
+
         .hero-para {
           margin-top: 0;
           font-size: 4.8vw;
           line-height: 7.467vw;
         }
+
         .input-field {
           flex-direction: column;
           gap: 3.2vw;
           margin-top: 4.267vw;
+
           .phone-input {
             gap: 1.6vw;
+
             .react-tel-input {
               font-size: 4.267vw;
+
               .flag-dropdown {
                 width: 18.4vw;
               }
+
               .form-control {
                 height: 11.733vw;
                 width: 85.333vw;
                 padding-left: 18.667vw;
               }
+
               .selected-flag {
                 padding: 2.667vw 3.2vw 2.667vw 3.733vw;
               }
             }
+
             p {
               font-size: 3.733vw;
               line-height: 5.333vw;
               text-align: left;
             }
           }
+
           button {
             width: 85.333vw;
             height: 11.733vw;
@@ -221,10 +281,11 @@
           }
         }
       }
+
       .hero-sec-right {
         display: none;
 
-        .screen{
+        .screen {
           margin-top: 1px;
         }
       }

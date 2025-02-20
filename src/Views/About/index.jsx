@@ -17,7 +17,7 @@ const imgData = [
   },
   {
     image: Hrishi,
-    name: "Hrishi Yogendra",
+    name: "Hrishi J Yogendra",
     designation: "Founder, Director",
     description: "Hrishi J Yogendra stands at the forefront of guiding The Yoga Institute in its noble mission, continuing its impressive 105-year legacy. As a modern spiritualist, visionary thought leader, and dedicated mentor, he has founded the Nispand App, with the aim of making health and wellness accessible to everyone.",
     profileLink: "https://theyogainstitute.org/our-legacy/hrishi-ji"
@@ -64,14 +64,14 @@ const About = () => {
           <h4>
             Gain wisdom from a century-old institute leading the way in yoga.
           </h4>
-          <p>105 Years of making a profound impact on people's lives.</p>
+          <p>105+ Years of making a profound impact on people's lives.</p>
           <div className="achievements">
             <div className="achievement-item">
-              <h1>10 Million +</h1>
+              <h1>10 Million+</h1>
               <p>Lives Transformed</p>
             </div>
             <div className="achievement-item">
-              <h1>2 Lakh +</h1>
+              <h1>2 Lakh+</h1>
               <p>Teachers Trained</p>
             </div>
             <div className="achievement-item">

@@ -3,6 +3,7 @@ import { BrowserRouter as Router, Route, Routes, useLocation } from "react-route
 import Navbar from "./components/Navbar/index";
 import FooterSection from "./components/Footer-section";
 import { MainRoutes } from "./constants/routes";
+import Shrimmer from "./components/Shrimmer/homeLoader";
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -17,7 +18,7 @@ function App() {
     <Router>
       <ScrollToTop />
       <Navbar />
-      <Suspense fallback={<div>Loading...</div>}>
+      <Suspense fallback={<Shrimmer />}>
         <Routes>
           {MainRoutes.map(({ Component, path }) => (
             <Route element={<Component />} path={path} key={path} />

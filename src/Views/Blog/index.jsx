@@ -61,7 +61,7 @@ const Blog = () => {
         <meta name="description" content="Get daily inspiration, wisdom, and deeper insights into health and wellbeing." />
       </Helmet> */}
       <div className="head-container">
-        <div className="main-head">BLOG</div>
+        <div className="main-head">BLOGS</div>
         <div className="sub-head">Yoga insights, inspiration and wisdom</div>
       </div>
       <div className="posts-sec">
