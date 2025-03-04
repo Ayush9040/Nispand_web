@@ -192,7 +192,7 @@ const DetailedBlogPage = () => {
             <div className='head'>Related Blog</div>
             <div className="daily-blogs">
               {filteredBlogs.slice(0, 4).map((item) => (
-                <Link to={`/blog/${item._id}`} state={{ itemId: item._id }} style={{ textDecoration: 'none' }} onClick={(e) => {
+                <Link to={`/blog/${item.slug}`} state={{ itemId: item.slug }} style={{ textDecoration: 'none' }} onClick={(e) => {
                   setTimeout(() => window.location.reload(), 100)
                 }}>
                   <div className="blogs-sec" key={item._id} >
