@@ -106,7 +106,8 @@ const HeroSection = () => {
               Where you practice wellness, everyday.
             </div>
             <div className="hero-para">
-              Join Nispand and begin the journey of your dreams! 10 mins/day is all it takes to transform your life. Serenity, flexibility and inner harmony await you on the other side…{" "}
+              Nispand offers over 1000+ guided meditations, 500+ yogasanas, daily live yoga classes, and personalized 1-on-1 consultations with dieticians, and yoga gurus.
+{" "}
             </div>
             <div className="input-field">
               <div className="phone-input">
